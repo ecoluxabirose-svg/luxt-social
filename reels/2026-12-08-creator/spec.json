@@ -1,0 +1,6 @@
+{"voice": "am_eric", "speed": 1.12, "scenes": [
+ {"type": "hook", "text": "10K followers. Zero sales. Here's why.", "say": "You've got followers, but nobody's buying? It's usually not your content. It's what happens after the tap."},
+ {"type": "screen", "shot": "shots/creator.png", "from": 2100, "to": 3600, "label": "Creator Signal Report", "say": "First, your profile and link in bio. One clear next step beats a list of twelve links. Every time."},
+ {"type": "screen", "shot": "shots/creator.png", "from": 3600, "to": 5600, "label": "6 checks, done by a person", "say": "Then the money part. Is there an offer they can actually buy? A pixel tracking which posts sell? An email list you own, and follow-up after they sign up?"},
+ {"type": "cta", "keyword": "CREATOR", "offer": "Free Creator Signal Report", "sub": "Free. A real person checks it.", "say": "Comment CREATOR and I'll send you a free report on your page. Three fixes. No pitch."}
+]}
