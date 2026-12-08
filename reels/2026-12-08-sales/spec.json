@@ -1,0 +1,7 @@
+{"voice": "am_eric", "speed": 1.12, "scenes": [
+ {"type": "hook", "text": "Hate your job? Learn the skill every business needs.", "say": "Hate your job? Cool. Learn the one skill every business on earth needs."},
+ {"type": "screen", "shot": "shots/sales.png", "from": 2300, "to": 4400, "label": "The LUXT sales path", "say": "Starting conversations with business owners and booking the next step. That's a setter. Businesses can't grow without one."},
+ {"type": "screen", "shot": "shots/sales.png", "from": 4200, "to": 7400, "label": "5 call skills", "say": "We train you first. Five call skills, a real script, and practice calls with an AI coach before you ever talk to a client."},
+ {"type": "screen", "shot": "shots/sales.png", "from": 11900, "to": 12300, "label": "Remote · your schedule", "say": "Remote. Part-time or full-time, on a schedule you set with us. Commission-based. You never pay to train or get hired."},
+ {"type": "cta", "keyword": "SALES", "offer": "Free Setter Starter guide", "sub": "Free. Commission-based role.", "say": "Comment SALES and I'll send you the free Setter Starter guide."}
+]}

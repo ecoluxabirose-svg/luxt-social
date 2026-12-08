@@ -1,0 +1,42 @@
+{
+ "voice": "am_eric",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Love tech. Hate sales. Build with AI.",
+   "say": "Love tech, but sales isn't your thing? Good. Learn to build with AI instead."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/lesson.png",
+   "from": 0,
+   "to": 1500,
+   "label": "Free lesson: brief to page",
+   "say": "Here's a real lesson from our Academy. Write a short brief, then have Claude build your landing page one section at a time."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 5600,
+   "to": 9800,
+   "label": "The prompts we use",
+   "say": "Then copy the exact prompts our team uses every day. Brief, build, review."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 11100,
+   "to": 11500,
+   "label": "Reviewed by a senior engineer",
+   "say": "Finish a practice project, a senior engineer reviews it, and you're on the build path. No coding background needed. You never pay to apply."
+  },
+  {
+   "type": "cta",
+   "keyword": "BUILD",
+   "offer": "Free Build with AI lesson",
+   "sub": "Free lesson + prompt library.",
+   "say": "Comment BUILD and I'll send you the free lesson."
+  }
+ ]
+}
