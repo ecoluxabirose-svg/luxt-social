@@ -6,24 +6,24 @@
    "type": "screen",
    "shot": "shots/build.png",
    "from": 5600,
-   "to": 6100,
+   "to": 6000,
    "label": "Love tech, but not sales?",
-   "say": "Love tech, but sales isn't your thing? This is the exact prompt our builders use to make real pages with Claude."
+   "say": "Love tech, but not sales? Most people never see how this is actually done."
   },
   {
    "type": "screen",
    "shot": "shots/build.png",
    "from": 3300,
-   "to": 3800,
+   "to": 3700,
    "label": "Reviewed by a senior engineer",
-   "say": "Build one section at a time, check it like a pro, and a senior engineer reviews your work."
+   "say": "One section at a time. Checked on every screen. Reviewed by a senior engineer."
   },
   {
    "type": "cta",
    "keyword": "BUILD",
    "offer": "Free Build with AI lesson",
    "sub": "Free. No coding needed.",
-   "say": "Comment BUILD for the free lesson."
+   "say": "Comment BUILD to see the rest."
   }
  ]
 }
