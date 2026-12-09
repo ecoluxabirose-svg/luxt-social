@@ -1,0 +1,34 @@
+{
+ "voice": "am_eric",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Your leads aren't gone. They're scattered.",
+   "say": "You're not short on leads. They're just scattered across your phone, your DMs, your inbox and a form nobody checks."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/scorecard.png",
+   "from": 6800,
+   "to": 7500,
+   "label": "Systems Readiness Scorecard",
+   "say": "So we built a scorecard. First question: where do new inquiries actually land? If the answer is everywhere, that's your leak."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/scorecard.png",
+   "from": 8300,
+   "to": 8800,
+   "label": "How fast do you reply?",
+   "say": "Second: how fast does a real person reply? A few days is a long time when someone's ready to book today."
+  },
+  {
+   "type": "cta",
+   "keyword": "SCORE",
+   "offer": "Free Systems Scorecard",
+   "sub": "Free. Two minutes. Plain answers.",
+   "say": "Comment SCORE and I'll send you the scorecard. Find your leak in two minutes."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "voice": "am_eric",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Don't launch with ads. Presell first.",
+   "say": "Creators, stop launching with paid ads. Presell to the audience you already have first."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/gp.png",
+   "from": 2850,
+   "to": 3150,
+   "label": "How we launch creators",
+   "say": "Design the offer. Build a simple launch page and an email list. Then sell it to your own people before you spend a dollar on ads."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/gp.png",
+   "from": 4750,
+   "to": 4950,
+   "label": "Everything in your name",
+   "say": "And everything stays yours. Ad account, pixel, domain, email list, CRM. If someone else owns your list, you don't have a business."
+  },
+  {
+   "type": "cta",
+   "keyword": "CREATOR",
+   "offer": "Free Creator Signal Report",
+   "sub": "Free. A real person checks it.",
+   "say": "Comment CREATOR and I'll send you a free report on what to fix before you launch."
+  }
+ ]
+}
