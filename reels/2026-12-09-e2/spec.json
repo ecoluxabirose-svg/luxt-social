@@ -1,0 +1,29 @@
+{
+ "voice": "am_eric",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 5600,
+   "to": 6100,
+   "label": "Love tech, but not sales?",
+   "say": "Love tech, but sales isn't your thing? This is the exact prompt our builders use to make real pages with Claude."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 3300,
+   "to": 3800,
+   "label": "Reviewed by a senior engineer",
+   "say": "Build one section at a time, check it like a pro, and a senior engineer reviews your work."
+  },
+  {
+   "type": "cta",
+   "keyword": "BUILD",
+   "offer": "Free Build with AI lesson",
+   "sub": "Free. No coding needed.",
+   "say": "Comment BUILD for the free lesson."
+  }
+ ]
+}
