@@ -1,11 +1,11 @@
 {
  "voice": "am_eric",
- "speed": 1.12,
+ "speed": 1.15,
  "scenes": [
   {
    "type": "hook",
-   "text": "Don't launch with ads. Presell first.",
-   "say": "Creators, stop launching with paid ads. Presell to the audience you already have first."
+   "text": "The step most creators skip before launch.",
+   "say": "There's one step most creators skip before they launch. It's why the launch goes quiet."
   },
   {
    "type": "screen",
@@ -13,7 +13,7 @@
    "from": 2850,
    "to": 3150,
    "label": "How we launch creators",
-   "say": "Design the offer. Build a simple launch page and an email list. Then sell it to your own people before you spend a dollar on ads."
+   "say": "Build the offer. A simple launch page. An email list. Then presell to your own people before a single ad."
   },
   {
    "type": "screen",
@@ -21,14 +21,14 @@
    "from": 4750,
    "to": 4950,
    "label": "Everything in your name",
-   "say": "And everything stays yours. Ad account, pixel, domain, email list, CRM. If someone else owns your list, you don't have a business."
+   "say": "And own everything. Ad account. Pixel. Domain. List. If someone else owns your list, you don't have a business."
   },
   {
    "type": "cta",
    "keyword": "CREATOR",
    "offer": "Free Creator Signal Report",
    "sub": "Free. A real person checks it.",
-   "say": "Comment CREATOR and I'll send you a free report on what to fix before you launch."
+   "say": "Comment CREATOR and I'll show you what to fix first."
   }
  ]
 }
