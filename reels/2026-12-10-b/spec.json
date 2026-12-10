@@ -1,0 +1,29 @@
+{
+ "voice": "am_eric",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/blueprint.png",
+   "from": 500,
+   "to": 900,
+   "label": "Guessing what to fix first?",
+   "say": "Guessing what to fix first in your business? That's how money disappears."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/blueprint.png",
+   "from": 3000,
+   "to": 3500,
+   "label": "LUXT Blueprint",
+   "say": "Blueprint maps your systems and workflows, finds the real gaps, then hands you a prioritized plan with clear acceptance tests."
+  },
+  {
+   "type": "cta",
+   "keyword": "BLUEPRINT",
+   "offer": "Start with Blueprint",
+   "sub": "A real plan before any build.",
+   "say": "Comment BLUEPRINT and I'll send you how it works."
+  }
+ ]
+}

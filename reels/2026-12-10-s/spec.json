@@ -1,0 +1,29 @@
+{
+ "voice": "am_eric",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/sales.png",
+   "from": 3950,
+   "to": 4200,
+   "label": "The first 30 seconds",
+   "say": "Most people lose a sales call in the first thirty seconds. Here's what the pros do instead."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/sales.png",
+   "from": 5500,
+   "to": 5750,
+   "label": "Handle \u201cnot now\u201d calmly",
+   "say": "Ask permission. One question, then silence. When they say not now, agree first. Then ask one more question."
+  },
+  {
+   "type": "cta",
+   "keyword": "SALES",
+   "offer": "Free Setter Starter guide",
+   "sub": "Free. Remote. Training first.",
+   "say": "Comment SALES for the full playbook."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "voice": "am_eric",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 8000,
+   "to": 8300,
+   "label": "You're using AI wrong",
+   "say": "Most people use AI like a search bar. Builders give it a job, rules and a finish line."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 9150,
+   "to": 9400,
+   "label": "Then it checks itself",
+   "say": "Then they make it review its own work like a senior engineer. Pass or fail, line by line."
+  },
+  {
+   "type": "cta",
+   "keyword": "BUILD",
+   "offer": "Free Build with AI lesson",
+   "sub": "Free. No coding needed.",
+   "say": "Comment BUILD to get every prompt."
+  }
+ ]
+}
