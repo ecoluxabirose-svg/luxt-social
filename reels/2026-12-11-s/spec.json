@@ -1,0 +1,37 @@
+{
+ "voice": "am_eric",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/sales.png",
+   "from": 550,
+   "to": 800,
+   "label": "Ready to learn sales for real?",
+   "say": "Ready to learn sales for real? Here's how you start with LUXT."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/sales.png",
+   "from": 10250,
+   "to": 10500,
+   "label": "Training first",
+   "say": "Short lessons. Practice calls with an AI coach. Live huddles and call reviews. Real calls only after you pass."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/sales.png",
+   "from": 11800,
+   "to": 12050,
+   "label": "How to apply",
+   "say": "Remote, part-time or full-time on a schedule you set with us. Commission-based. You never pay to train or be hired."
+  },
+  {
+   "type": "cta",
+   "keyword": "SALES",
+   "offer": "Apply for the sales path",
+   "sub": "Free to apply. Training first.",
+   "say": "Comment SALES and I'll send you how to apply."
+  }
+ ]
+}

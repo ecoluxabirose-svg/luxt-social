@@ -1,0 +1,37 @@
+{
+ "voice": "am_eric",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 550,
+   "to": 800,
+   "label": "Ready to build for real?",
+   "say": "Ready to build for real? Here's how you join the LUXT build path."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 3300,
+   "to": 3600,
+   "label": "One section at a time",
+   "say": "Learn to build with AI one section at a time, checked on every screen."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/build.png",
+   "from": 11050,
+   "to": 11300,
+   "label": "How to apply",
+   "say": "Finish a practice project, a senior engineer reviews it, and you apply. No coding background needed. You never pay to apply."
+  },
+  {
+   "type": "cta",
+   "keyword": "BUILD",
+   "offer": "Apply for the build path",
+   "sub": "Free to apply. No coding needed.",
+   "say": "Comment BUILD and I'll send you how to start."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "voice": "am_eric",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "type": "screen",
+   "shot": "shots/creator.png",
+   "from": 2050,
+   "to": 2300,
+   "label": "Your followers aren't customers. Yet.",
+   "say": "Your followers aren't customers. Yet. Here's the part most creators never set up."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/creator.png",
+   "from": 3800,
+   "to": 4100,
+   "label": "Do you know which posts sell?",
+   "say": "Do you know which posts actually sell? With no tracking on your sales page, you're guessing."
+  },
+  {
+   "type": "screen",
+   "shot": "shots/creator.png",
+   "from": 5050,
+   "to": 5300,
+   "label": "Then what happens?",
+   "say": "And when someone signs up, does anything happen next? Or does it just stop there?"
+  },
+  {
+   "type": "cta",
+   "keyword": "CREATOR",
+   "offer": "Free Creator Signal Report",
+   "sub": "Free. A real person checks it.",
+   "say": "Comment CREATOR and I'll show you where yours leaks."
+  }
+ ]
+}
