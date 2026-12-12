@@ -1,0 +1,15 @@
+{
+ "title": "AI Picks You v5",
+ "keyword": "SIGNAL",
+ "beats": [
+  {"id":"hook",    "text":"Ask AI for the best spot near you,", "prop":"chat", "pose":"point", "accent":"AI"},
+  {"id":"three",   "text":"and it names three businesses.", "prop":"results", "pose":"point", "accent":"three"},
+  {"id":"notyou",  "text":"Yours isn't one of them.", "prop":"stamp", "pose":"shock", "accent":"isn't"},
+  {"id":"why",     "text":"Here's why, brah.", "prop":"whip", "pose":"shaka", "accent":"why"},
+  {"id":"reads",   "text":"AI only recommends what it can actually understand.", "prop":"scan", "pose":"point", "accent":"understand"},
+  {"id":"fix1",    "text":"Fix one: answer real customer questions right on your site.", "prop":"faq", "pose":"build", "accent":"questions"},
+  {"id":"fix2",    "text":"Fix two: same name, same hours, same info everywhere.", "prop":"sync", "pose":"build", "accent":"everywhere"},
+  {"id":"fix3",    "text":"Fix three: keep fresh reviews rolling in.", "prop":"reviews", "pose":"build", "accent":"fresh"},
+  {"id":"cta",     "text":"Want to see what AI sees about you? Comment SIGNAL for your free Signal Report.", "prop":"report", "pose":"shaka", "accent":"SIGNAL"}
+ ]
+}

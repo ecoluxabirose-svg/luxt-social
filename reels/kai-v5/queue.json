@@ -9,17 +9,91 @@
   "BUILD": "Here's your free LUXT Build with AI lesson + prompt library: https://www.luxt.ai/careers/build. To apply, DM us APPLY BUILD with your name. You never pay to apply or be hired."
  },
  "topics": [
-  {"id": "ai-picks-you", "status": "todo", "track": "B", "keyword": "SIGNAL", "note": "Re-voice the existing v5 script (script5.json in the skill) with the v5.3 clear voice and post it; it was rendered 11 Dec with the old voice and never posted."},
-  {"id": "website-3-seconds", "status": "todo", "track": "B", "keyword": "BLUEPRINT", "angle": "A visitor decides fast whether to stay. Fixes: say who you help in one line, one clear next step, loads fast on a phone."},
-  {"id": "google-profile", "status": "todo", "track": "B", "keyword": "SIGNAL", "angle": "Your Google Business Profile is your new front door. Fixes: right category and hours, real photos, answer the questions people ask."},
-  {"id": "follow-up", "status": "todo", "track": "B", "keyword": "SCORE", "angle": "The lead you didn't follow up with. Fixes: reply fast, a second touch the next day, every lead in one place."},
-  {"id": "creator-followers", "status": "todo", "track": "C", "keyword": "CREATOR", "angle": "Followers aren't customers yet. Fixes: one clear offer, a link in bio with one step, follow-up after signup."},
-  {"id": "emails-in-spam", "status": "todo", "track": "B", "keyword": "SCORE", "angle": "Your business emails might be landing in spam. Fixes: set up your domain's email authentication, send from your own domain, keep lists clean."},
-  {"id": "build-prompt", "status": "todo", "track": "E", "keyword": "BUILD", "angle": "Builders don't type a question, they write a brief: context, input, task, what done looks like, checks."},
-  {"id": "booking", "status": "todo", "track": "B", "keyword": "SCORE", "angle": "Phone tag is losing you jobs. Fixes: a booking link everywhere, reminders that go out on their own, reschedules without a call."},
-  {"id": "sales-first-30", "status": "todo", "track": "S", "keyword": "SALES", "angle": "How pros open a call: ask for 30 seconds, one question then pause, agree with 'not now' and ask one more question."},
-  {"id": "blueprint-first", "status": "todo", "track": "B", "keyword": "BLUEPRINT", "angle": "Don't buy software before you map the work. Blueprint: map the workflow, find the real gaps, then build in the right order."},
-  {"id": "creator-launch", "status": "todo", "track": "C", "keyword": "CREATOR", "angle": "Before you launch: an offer your audience already asks for, a simple launch page and list, sell to your people before ads, and own your accounts."},
-  {"id": "reviews-engine", "status": "todo", "track": "B", "keyword": "SIGNAL", "angle": "Fresh reviews tell customers and AI you're active. Fixes: ask at the happy moment, make it one tap, reply to every review."}
+  {
+   "id": "ai-picks-you",
+   "status": "scheduled",
+   "track": "B",
+   "keyword": "SIGNAL",
+   "note": "Re-voice the existing v5 script (script5.json in the skill) with the v5.3 clear voice and post it; it was rendered 11 Dec with the old voice and never posted.",
+   "date": "2026-12-13",
+   "slot": "09:40 HST"
+  },
+  {
+   "id": "website-3-seconds",
+   "status": "todo",
+   "track": "B",
+   "keyword": "BLUEPRINT",
+   "angle": "A visitor decides fast whether to stay. Fixes: say who you help in one line, one clear next step, loads fast on a phone."
+  },
+  {
+   "id": "google-profile",
+   "status": "todo",
+   "track": "B",
+   "keyword": "SIGNAL",
+   "angle": "Your Google Business Profile is your new front door. Fixes: right category and hours, real photos, answer the questions people ask."
+  },
+  {
+   "id": "follow-up",
+   "status": "todo",
+   "track": "B",
+   "keyword": "SCORE",
+   "angle": "The lead you didn't follow up with. Fixes: reply fast, a second touch the next day, every lead in one place."
+  },
+  {
+   "id": "creator-followers",
+   "status": "todo",
+   "track": "C",
+   "keyword": "CREATOR",
+   "angle": "Followers aren't customers yet. Fixes: one clear offer, a link in bio with one step, follow-up after signup."
+  },
+  {
+   "id": "emails-in-spam",
+   "status": "todo",
+   "track": "B",
+   "keyword": "SCORE",
+   "angle": "Your business emails might be landing in spam. Fixes: set up your domain's email authentication, send from your own domain, keep lists clean."
+  },
+  {
+   "id": "build-prompt",
+   "status": "todo",
+   "track": "E",
+   "keyword": "BUILD",
+   "angle": "Builders don't type a question, they write a brief: context, input, task, what done looks like, checks."
+  },
+  {
+   "id": "booking",
+   "status": "todo",
+   "track": "B",
+   "keyword": "SCORE",
+   "angle": "Phone tag is losing you jobs. Fixes: a booking link everywhere, reminders that go out on their own, reschedules without a call."
+  },
+  {
+   "id": "sales-first-30",
+   "status": "todo",
+   "track": "S",
+   "keyword": "SALES",
+   "angle": "How pros open a call: ask for 30 seconds, one question then pause, agree with 'not now' and ask one more question."
+  },
+  {
+   "id": "blueprint-first",
+   "status": "todo",
+   "track": "B",
+   "keyword": "BLUEPRINT",
+   "angle": "Don't buy software before you map the work. Blueprint: map the workflow, find the real gaps, then build in the right order."
+  },
+  {
+   "id": "creator-launch",
+   "status": "todo",
+   "track": "C",
+   "keyword": "CREATOR",
+   "angle": "Before you launch: an offer your audience already asks for, a simple launch page and list, sell to your people before ads, and own your accounts."
+  },
+  {
+   "id": "reviews-engine",
+   "status": "todo",
+   "track": "B",
+   "keyword": "SIGNAL",
+   "angle": "Fresh reviews tell customers and AI you're active. Fixes: ask at the happy moment, make it one tap, reply to every review."
+  }
  ]
 }
