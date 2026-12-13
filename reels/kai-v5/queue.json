@@ -11,12 +11,14 @@
  "topics": [
   {
    "id": "ai-picks-you",
-   "status": "scheduled",
+   "status": "posted",
    "track": "B",
    "keyword": "SIGNAL",
    "note": "Re-voice the existing v5 script (script5.json in the skill) with the v5.3 clear voice and post it; it was rendered 11 Dec with the old voice and never posted.",
    "date": "2026-12-13",
-   "slot": "09:40 HST"
+   "slot": "09:40 HST",
+   "permalink": "https://www.instagram.com/reel/Dg5pwmYvuIt/",
+   "reel_media_id": "18294762238290185"
   },
   {
    "id": "website-3-seconds",
