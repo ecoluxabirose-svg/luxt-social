@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kai reel</title>
+<style>
+@font-face{font-family:SG;src:local('Space Grotesk')}
+html,body{margin:0;background:#000}
+#stage{position:relative;width:540px;height:960px;overflow:hidden;background:radial-gradient(ellipse 90% 60% at 50% 75%,#163a58 0%,#121034 55%,#0B0A1A 100%);font-family:'Inter Display','Inter',sans-serif;color:#F5F2EA}
+.abs{position:absolute}
+#logo{top:36px;left:0;right:0;text-align:center;font-weight:700;font-size:26px;letter-spacing:.34em;background:linear-gradient(90deg,#3FD0FF,#7B5CFF,#E040C8);-webkit-background-clip:text;background-clip:text;color:transparent}
+#cap{left:24px;right:24px;text-align:center;font-weight:800;font-size:46px;line-height:1.05;text-transform:uppercase;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 6px}
+#card{left:150px;top:120px;width:350px;padding:18px;border-radius:18px;background:rgba(14,18,36,.88);border:1px solid rgba(63,208,255,.55);box-shadow:0 0 40px rgba(63,208,255,.18);font-family:'Inter','DejaVu Sans',sans-serif}
+.q{font-size:15px;color:#BFD9E6;margin-bottom:12px}
+.row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.05);margin-top:8px;font-size:16px}
+.dot{width:10px;height:10px;border-radius:50%;background:#2FD6C8}
+.row.you{border:1px dashed rgba(224,64,200,.8);color:#E040C8;background:rgba(224,64,200,.08)}
+.chip{left:50%;padding:14px 22px;border-radius:999px;background:rgba(14,18,36,.85);border:1.5px solid #2FD6C8;font-weight:700;font-size:24px;letter-spacing:.06em;white-space:nowrap;box-shadow:0 0 30px rgba(47,214,200,.35)}
+#cta{left:40px;right:40px;top:150px;text-align:center}
+#cta h2{margin:0;font-size:58px;line-height:1;font-weight:800}
+#cta .sub{margin-top:14px;font-family:'Inter','DejaVu Sans',sans-serif;font-size:20px;color:rgba(245,242,234,.85)}
+#btn{display:inline-block;margin-top:26px;padding:18px 40px;border-radius:999px;background:linear-gradient(90deg,#3FD0FF,#7B5CFF 55%,#E040C8);color:#0B0A1A;font-weight:800;font-size:26px}
+#flash{inset:0;background:#fff;opacity:0}
+#cam{position:absolute;inset:0;transform-origin:50% 45%}
+.svc{right:30px;width:300px;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;background:rgba(14,18,36,.9);border:1.5px solid #2FD6C8;box-shadow:0 0 34px rgba(47,214,200,.35);font-weight:800;font-size:26px;letter-spacing:.04em}
+.svc svg{flex:none}
+#legal{margin-top:12px;font-family:'Inter','DejaVu Sans',sans-serif;font-size:12px;color:rgba(245,242,234,.6)}
+#dim{inset:0;background:#05040d;opacity:0}
+#vig{inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+</style>
+</head>
+<body>
+<div id="stage">
+<svg id="ocean" class="abs" width="540" height="960" viewBox="0 0 540 960" style="left:0;top:0">
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FD6C8" stop-opacity=".35"/><stop offset="1" stop-color="#0B0A1A" stop-opacity="0"/></linearGradient></defs>
+<path id="w1" fill="url(#sea)"/><path id="w2" fill="none" stroke="#3FD0FF" stroke-width="1.5" opacity=".5"/><path id="w3" fill="none" stroke="#7B5CFF" stroke-width="1.2" opacity=".45"/>
+<g id="parts"></g>
+<g id="beams"></g>
+<g id="speed"></g>
+</svg>
+<div id="dim" class="abs"></div>
+<div id="kaiWrap" class="abs" style="width:300px;height:420px;left:120px;top:480px;transform-origin:50% 100%">
+<svg id="kai" viewBox="0 0 300 420" width="300" height="420">
+<defs>
+<radialGradient id="skin" cx="42%" cy="32%" r="70%"><stop offset="0" stop-color="#E2AE80"/><stop offset=".65" stop-color="#B37448"/><stop offset="1" stop-color="#7A4A2C"/></radialGradient>
+<radialGradient id="aura" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2FD6C8" stop-opacity=".42"/><stop offset=".6" stop-color="#7B5CFF" stop-opacity=".18"/><stop offset="1" stop-color="#7B5CFF" stop-opacity="0"/></radialGradient>
+<linearGradient id="rash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E3043"/><stop offset="1" stop-color="#0D1520"/></linearGradient>
+<linearGradient id="spec" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3FD0FF"/><stop offset=".5" stop-color="#7B5CFF"/><stop offset="1" stop-color="#E040C8"/></linearGradient>
+<linearGradient id="hair" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4A2F1B"/><stop offset=".55" stop-color="#8A5E33"/><stop offset="1" stop-color="#E2B868"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDEFF4"/><stop offset=".5" stop-color="#F5F2EA"/><stop offset="1" stop-color="#C9E4EE"/></linearGradient>
+<linearGradient id="lens" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FD0FF" stop-opacity=".85"/><stop offset=".5" stop-color="#7B5CFF" stop-opacity=".85"/><stop offset="1" stop-color="#E040C8" stop-opacity=".85"/></linearGradient>
+<radialGradient id="hand" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#E9BC92"/><stop offset="1" stop-color="#A86E46"/></radialGradient>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#2FD6C8"/><stop offset="1" stop-color="#2FD6C8" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="150" cy="230" rx="150" ry="190" fill="url(#aura)"/>
+<g transform="rotate(-14 72 240)">
+<rect x="42" y="40" width="62" height="370" rx="31" fill="url(#board)"/>
+<path d="M73 52 L73 400" stroke="#9FB8C2" stroke-width="1.2"/>
+<path id="trace" d="M60 90 L60 150 L73 163 L73 230 M86 120 L86 190 L73 203 M58 260 L58 320 L73 333" stroke="#2FD6C8" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="60" cy="90" r="3.5" fill="#2FD6C8"/><circle cx="86" cy="120" r="3.5" fill="#7B5CFF"/><circle cx="58" cy="260" r="3.5" fill="#E040C8"/><circle cx="73" cy="230" r="3" fill="#3FD0FF"/>
+<text x="73" y="388" font-size="10" font-weight="700" fill="url(#spec)" text-anchor="middle" letter-spacing="1.5" font-family="DejaVu Sans">LUXT</text>
+</g>
+<path d="M58 420 C58 335 95 300 150 300 C205 300 242 335 242 420 Z" fill="url(#rash)"/>
+<path id="seams" d="M112 312 L120 350 L108 384 M188 312 L180 350 L192 384" stroke="#2FD6C8" stroke-width="2" fill="none" stroke-linecap="round" opacity=".9"/>
+<circle cx="120" cy="350" r="3" fill="#2FD6C8"/><circle cx="180" cy="350" r="3" fill="#2FD6C8"/>
+<path d="M128 302 Q150 316 172 302" stroke="url(#spec)" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="150" y="404" font-size="13" font-weight="700" fill="url(#spec)" text-anchor="middle" letter-spacing="2.5" font-family="DejaVu Sans">LUXT</text>
+<g id="armDownL"><path d="M78 330 C64 360 60 390 62 420" stroke="url(#rash)" stroke-width="34" fill="none" stroke-linecap="round"/></g>
+<g id="poseShaka">
+<path d="M224 326 C246 306 252 284 252 262" stroke="url(#rash)" stroke-width="32" fill="none" stroke-linecap="round"/>
+<ellipse cx="240" cy="236" rx="5.5" ry="11" fill="url(#hand)" transform="rotate(-38 240 236)"/>
+<ellipse cx="266" cy="232" rx="5" ry="11" fill="url(#hand)" transform="rotate(30 266 232)"/>
+<circle cx="253" cy="250" r="16" fill="url(#hand)"/>
+</g>
+<g id="poseBuild">
+<path d="M224 326 C250 300 262 272 268 240" stroke="url(#rash)" stroke-width="32" fill="none" stroke-linecap="round"/>
+<circle cx="270" cy="228" r="18" fill="url(#hand)"/>
+<circle id="handGlow" cx="272" cy="214" r="30" fill="url(#spark)" opacity=".9"/>
+</g>
+<g id="posePoint">
+<path d="M224 326 C252 318 272 308 290 300" stroke="url(#rash)" stroke-width="32" fill="none" stroke-linecap="round"/>
+<circle cx="292" cy="298" r="16" fill="url(#hand)"/>
+</g>
+<g id="poseShock">
+<path d="M78 330 C58 300 56 270 66 246" stroke="url(#rash)" stroke-width="30" fill="none" stroke-linecap="round"/>
+<path d="M222 330 C242 300 244 270 234 246" stroke="url(#rash)" stroke-width="30" fill="none" stroke-linecap="round"/>
+<circle cx="68" cy="236" r="16" fill="url(#hand)"/><circle cx="232" cy="236" r="16" fill="url(#hand)"/>
+</g>
+<rect x="134" y="262" width="32" height="44" rx="14" fill="#A86E46"/>
+<path d="M136 270 Q150 282 164 270 L164 280 Q150 292 136 280 Z" fill="#6E4129" opacity=".45"/>
+<ellipse cx="73" cy="200" rx="11" ry="17" fill="#AE7247"/><ellipse cx="227" cy="200" rx="11" ry="17" fill="#AE7247"/>
+<circle id="bud" cx="229" cy="204" r="4.5" fill="#2FD6C8"/><circle id="budGlow" cx="229" cy="204" r="9" fill="#2FD6C8" opacity=".25"/>
+<ellipse cx="150" cy="188" rx="78" ry="88" fill="url(#skin)"/>
+<ellipse cx="150" cy="250" rx="40" ry="18" fill="#3A2416" opacity=".1"/>
+<path d="M214 130 C232 160 234 220 206 256" stroke="#2FD6C8" stroke-width="3" fill="none" stroke-linecap="round" opacity=".45"/>
+<path d="M84 140 C70 170 70 214 92 248" stroke="#E040C8" stroke-width="2" fill="none" stroke-linecap="round" opacity=".25"/>
+<path d="M70 178 C60 120 92 86 138 82 C148 68 168 70 178 82 C216 86 246 118 230 180 C224 158 214 144 202 136 L206 152 C190 138 170 132 150 134 L155 148 C136 136 112 138 94 152 L97 137 C84 147 76 162 70 178 Z" fill="url(#hair)"/>
+<path d="M108 96 C126 88 146 86 160 90 M182 92 C200 98 214 110 220 126" stroke="#F0CF86" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+<rect x="88" y="118" width="124" height="26" rx="13" fill="url(#lens)" stroke="#F5F2EA" stroke-width="1.5" stroke-opacity=".7"/>
+<path id="lensShine" d="M98 126 L130 126" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+<g id="eyes">
+<ellipse cx="122" cy="196" rx="15" ry="18" fill="#FFFFFF"/><ellipse cx="178" cy="196" rx="15" ry="18" fill="#FFFFFF"/>
+<circle id="pL" cx="125" cy="199" r="9" fill="#2A1C12"/><circle id="pR" cx="181" cy="199" r="9" fill="#2A1C12"/>
+<circle cx="128" cy="195" r="3" fill="#FFFFFF"/><circle cx="184" cy="195" r="3" fill="#FFFFFF"/>
+</g>
+<path id="brows" d="M106 172 Q122 164 136 170 M164 170 Q178 164 194 172" stroke="#4A2F1B" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="104" cy="226" r="11" fill="#E07A6A" opacity=".26"/><circle cx="196" cy="226" r="11" fill="#E07A6A" opacity=".26"/>
+<path id="mouth" fill="#5A231B"/>
+<path id="teeth" fill="#FFFFFF"/>
+</svg>
+</div>
+<svg id="front" class="abs" width="540" height="960" viewBox="0 0 540 960" style="left:0;top:0;pointer-events:none"><defs><linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FD6C8" stop-opacity=".55"/><stop offset=".35" stop-color="#123a5a" stop-opacity=".85"/><stop offset="1" stop-color="#0B0A1A" stop-opacity=".95"/></linearGradient></defs><path id="w4" fill="url(#sea2)"/><path id="w5" fill="none" stroke="#F5F2EA" stroke-width="2" opacity=".55"/><g id="nose"><path d="M-70 0 Q-10 -16 60 -4 Q0 10 -70 0 Z" fill="#F5F2EA"/><path d="M-50 -2 L40 -5" stroke="#2FD6C8" stroke-width="2"/></g><g id="spray"></g><g id="rings"></g></svg>
+<div id="card" class="abs">
+<div class="q">“Who's the best local pro near me?”</div>
+<div class="row"><span class="dot"></span>Business A</div>
+<div class="row"><span class="dot"></span>Business B</div>
+<div class="row you"><span class="dot" style="background:#E040C8"></span>Your business… missing</div>
+</div>
+<div id="sv1" class="abs svc"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2FD6C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>WEBSITES</div>
+<div id="sv2" class="abs svc" style="border-color:#7B5CFF;box-shadow:0 0 34px rgba(123,92,255,.4)"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2FD6C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg>AI CHAT</div>
+<div id="sv3" class="abs svc" style="border-color:#E040C8;box-shadow:0 0 34px rgba(224,64,200,.4)"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2FD6C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 4 14h7l-1 7 9-11h-7z"/></svg>AUTOMATIONS</div>
+<div id="c1" class="abs chip">FREE AUDIT</div>
+<div id="c2" class="abs chip" style="border-color:#7B5CFF;box-shadow:0 0 30px rgba(123,92,255,.4)">QUICK WIN</div>
+<div id="c3" class="abs chip" style="border-color:#E040C8;box-shadow:0 0 30px rgba(224,64,200,.4)">MONTHLY PLAN</div>
+<div id="cta" class="abs">
+<h2 style="font-size:52px">FREE<br>AGENCY BLUEPRINT<br>WORKSHOP</h2>
+<div class="sub">Learn how an AI agency really works, and get your Agency Readiness Score.</div>
+<div id="btn">Comment AGENCY</div><div id="legal">Education only. No income promises.</div>
+</div>
+<div id="cap" class="abs"></div>
+<div id="logo" class="abs">LUXT</div>
+<div id="vig" class="abs"></div>
+<div id="flash" class="abs"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=clamp(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const prog=(t,a,d)=>clamp((t-a)/d);
+// Cues (seconds) and caption words per segment; overwritten by window.CFG if provided
+let CFG=window.CFG||{
+ cues:{s1:0,s2:1.3,s3:4.6,s4:6.6,s5:10.6,s6:13.4,end:14.8},
+ speech:[[0.05,1.15],[1.35,4.4],[4.7,6.4],[6.7,10.3],[10.7,13.2],[13.45,14.3]],
+ caps:[["YO!","QUICK","QUESTION…"],["DOES","AI","SAY","YOUR","NAME?"],["WIPED","OUT.","INVISIBLE."],[],[],["LET'S","RIDE!"]]
+};
+const AMP=window.AMP||null; const FPS=30;
+// particles (deterministic)
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const P=[];const pg=$('parts');
+for(let i=0;i<46;i++){const sq=i%3===0;const el=document.createElementNS('http://www.w3.org/2000/svg',sq?'rect':'circle');const c=['#2FD6C8','#3FD0FF','#7B5CFF','#E040C8','#F5F2EA','#C8964A'][i%6];el.setAttribute('fill',c);pg.appendChild(el);P.push({el,sq,x:rnd()*540,y:rnd()*960,s:1+rnd()*2.5,v:8+rnd()*22,ph:rnd()*6.28})}
+// pixel stream particles for build scene
+const B=[];const bg=$('beams');
+for(let i=0;i<36;i++){const el=document.createElementNS('http://www.w3.org/2000/svg','rect');el.setAttribute('fill',['#2FD6C8','#3FD0FF','#7B5CFF','#E040C8'][i%4]);bg.appendChild(el);B.push({el,off:rnd(),dx:(rnd()-.5)*160,sz:3+rnd()*4})}
+// camera wrapper
+(function(){const st=$('stage');const cam=document.createElement('div');cam.id='cam';while(st.firstChild)cam.appendChild(st.firstChild);st.appendChild(cam);})();
+const NS='http://www.w3.org/2000/svg';
+const SP=[];for(let i=0;i<22;i++){const l=document.createElementNS(NS,'line');l.setAttribute('stroke',['#F5F2EA','#2FD6C8','#3FD0FF','#7B5CFF'][i%4]);l.setAttribute('stroke-width',(1+rnd()*2).toFixed(1));l.setAttribute('stroke-linecap','round');$('speed').appendChild(l);SP.push({el:l,y:60+rnd()*840,len:80+rnd()*200,v:900+rnd()*900,off:rnd()*540})}
+const SPR=[];for(let i=0;i<34;i++){const e=document.createElementNS(NS,i%3?'circle':'rect');e.setAttribute('fill',['#F5F2EA','#2FD6C8','#3FD0FF'][i%3]);$('spray').appendChild(e);SPR.push({el:e,sq:!(i%3),off:rnd(),dx:-80-rnd()*160,dy:-60-rnd()*120,s:2+rnd()*3})}
+const RG=[];for(let i=0;i<4;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('fill','none');c.setAttribute('stroke',['#2FD6C8','#E040C8','#7B5CFF','#F5F2EA'][i]);c.setAttribute('stroke-width','3');$('rings').appendChild(c);RG.push(c)}
+let FRONTY=870;
+function waves(t,amp,yb){
+ const pts=(ph,a,y)=>{let d=`M0 ${y}`;for(let x=0;x<=540;x+=12){d+=` L${x} ${(y+Math.sin(x/58+t*1.6+ph)*a+Math.sin(x/23+t*2.3+ph)*a*.35).toFixed(1)}`}return d};
+ $('w1').setAttribute('d',pts(0,amp,yb)+' L540 960 L0 960 Z');
+ $('w2').setAttribute('d',pts(1.3,amp*.8,yb+16));
+ $('w3').setAttribute('d',pts(2.6,amp*.6,yb+36));
+ $('w4').setAttribute('d',pts(4.1,amp*1.3,FRONTY)+' L540 960 L0 960 Z');
+ $('w5').setAttribute('d',pts(4.1,amp*1.3,FRONTY));
+}
+function talk(t){
+ if(AMP){const i=Math.floor(t*FPS);return clamp((AMP[i]||0)*1.15)}
+ for(const [a,b] of CFG.speech){if(t>=a&&t<=b){return clamp(.35+.35*Math.sin(t*23)+.25*Math.sin(t*37))}}
+ return 0;
+}
+function pose(p){['Shaka','Build','Point','Shock'].forEach(n=>$('pose'+n).style.display=(n.toLowerCase()===p?'inline':'none'));$('armDownL').style.display=p==='shock'?'none':'inline'}
+function face(o,shock,t){
+ if(shock){$('mouth').setAttribute('d',`M150 ${230-o*2} a11 ${14+o*4} 0 1 0 0.1 0 Z`);$('teeth').setAttribute('d','');$('brows').setAttribute('d','M106 164 Q122 154 136 162 M164 162 Q178 154 194 164');return}
+ const lo=248+o*16, up=242-o*2;
+ $('mouth').setAttribute('d',`M124 232 Q150 ${lo+12} 176 232 Q150 ${up} 124 232 Z`);
+ $('teeth').setAttribute('d',`M130 236 Q150 ${up+2} 170 236 L168 ${240+o*2} Q150 ${up+7+o*3} 132 ${240+o*2} Z`);
+ $('brows').setAttribute('d',`M106 ${172-o*3} Q122 ${164-o*3} 136 ${170-o*3} M164 ${170-o*3} Q178 ${164-o*3} 194 ${172-o*3}`);
+}
+function blink(t){const b=(t%3.1);const s=(b>2.95)?.12:1;$('eyes').setAttribute('transform',`translate(0 ${196*(1-s)}) scale(1 ${s})`)}
+function caption(t){
+ const cap=$('cap');let html='';let vis=false;
+ CFG.caps.forEach((words,i)=>{const [a,b]=CFG.speech[i];const nxt=(i<CFG.speech.length-1)?CFG.speech[i+1][0]-.02:1e9;const hold=(i===CFG.caps.length-1)?CFG.cues.end:Math.min(b+.35,nxt);if(!words.length||t<a-.05||t>hold)return;vis=true;
+  const step=(b-a)/words.length;
+  words.forEach((w,j)=>{const wt=a+j*step;const p=prog(t,wt,.14);if(t<wt)return;const sc=1.75-0.75*back(p);
+   let col='#F5F2EA';if(/YOUR|INVISIBLE|FREE|RIDE|WIPED|OUT/.test(w))col=(/WIPED|OUT|INVISIBLE/.test(w))?'#E040C8':'#2FD6C8';
+   html+=`<span style="transform:scale(${sc.toFixed(3)}) rotate(${(-4*(1-clamp(p))).toFixed(2)}deg);color:${col}">${w}</span>`})
+ });
+ cap.innerHTML=html;cap.style.opacity=vis?1:0;
+}
+function render(t){
+ const c=CFG.cues;
+ // background
+ const scene4=t>=c.s4&&t<c.s5;
+ waves(t,10+ (t>=c.s3&&t<c.s4?28*Math.sin(prog(t,c.s3,c.s4-c.s3)*Math.PI):0),800);
+ P.forEach(p=>{const y=(p.y - t*p.v)%960;const yy=y<0?y+960:y;const x=p.x+Math.sin(t*.8+p.ph)*10;
+  if(p.sq){p.el.setAttribute('x',x);p.el.setAttribute('y',yy);p.el.setAttribute('width',p.s*1.6);p.el.setAttribute('height',p.s*1.6)}else{p.el.setAttribute('cx',x);p.el.setAttribute('cy',yy);p.el.setAttribute('r',p.s)}
+  p.el.setAttribute('opacity',(.25+.35*Math.sin(t*2+p.ph)**2).toFixed(2))});
+ // kai default
+ let kx=120,ky=480,ks=1,kr=0,kop=1,ps='shaka',shock=false;
+ const bob=Math.sin(t*3.2)*5;
+ let cardOp=0,cardY=0,ctaOp=0,c1=0,c2=0,c3=0,dim=0,flash=0;
+ let surf=false,svcs=[0,0,0];
+ if(t<c.s2){ // hook: surf in on a big wave
+  const p=prog(t,0,.75);surf=true;ks=1.18;kx=-70+200*ease(p);ky=460;kr=-9+5*ease(p);ps='shaka';flash=0;
+ } else if(t<c.s3){ // question + AI card
+  const p=prog(t,c.s2,.4);ps='point';ks=.9;kx=-60+ (1-ease(p))*-60;ky=455;
+  const sg=(c.s3-c.s2)/3.3;const sv=CFG.svc||[c.s2+.1,c.s2+.1+sg,c.s2+.1+sg*2];svcs=sv.map(x=>back(prog(t,x,.3)));
+ } else if(t<c.s4){ // wipeout
+  const p=prog(t,c.s3,c.s4-c.s3);ps='shock';shock=true;ks=1.1;kx=120+Math.sin(t*40)*(p<.25?6:0);ky=500;dim=.45*Math.sin(clamp(p*1.2)*Math.PI*.5);
+  const inv=CFG.speech[2][0]+(CFG.speech[2][1]-CFG.speech[2][0])*.74; kop=t>inv?.22+.1*Math.sin(t*20):1;
+ } else if(t<c.s5){ // build
+  const p=prog(t,c.s4,c.s5-c.s4);ps='build';ks=1.05;kx=95;ky=500;
+  const seg=(c.s5-c.s4)/3.4;const ch=CFG.chips||[c.s4+.25,c.s4+.25+seg,c.s4+.25+seg*2];c1=back(prog(t,ch[0],.35));c2=back(prog(t,ch[1],.35));c3=back(prog(t,ch[2],.35));
+ } else if(t<c.s6){ // CTA
+  ps='build';ks=.9;kx=120;ky=500;ctaOp=ease(prog(t,c.s5,.4));
+ } else { // let's ride
+  ps='shaka';const p=prog(t,c.s6,c.end-c.s6);surf=true;ks=1.15;kx=110+560*Math.pow(clamp(p),2.2);ky=470;kr=-7;ctaOp=0;flash=0;
+ }
+ pose(ps);
+ FRONTY = surf ? 770 : 870;
+ const sp=surf?1:0;
+ SP.forEach(q=>{const x=((q.off - t*q.v)%700+700)%700-80;q.el.setAttribute('x1',x.toFixed(0));q.el.setAttribute('x2',(x+q.len).toFixed(0));q.el.setAttribute('y1',q.y);q.el.setAttribute('y2',q.y);q.el.setAttribute('opacity',(sp*.55).toFixed(2))});
+ const nx=kx+150+150*ks*1.05, ny=FRONTY+4; $('nose').setAttribute('transform',`translate(${nx.toFixed(0)} ${ny}) rotate(-6) scale(1.7)`);$('nose').style.opacity=sp;
+ SPR.forEach(q=>{const f=((t*1.6+q.off)%1);const x=nx-60+q.dx*f, y=ny-6+q.dy*f+160*f*f;
+  if(q.sq){q.el.setAttribute('x',x.toFixed(0));q.el.setAttribute('y',y.toFixed(0));q.el.setAttribute('width',q.s);q.el.setAttribute('height',q.s)}else{q.el.setAttribute('cx',x.toFixed(0));q.el.setAttribute('cy',y.toFixed(0));q.el.setAttribute('r',q.s/1.5)}
+  q.el.setAttribute('opacity',(sp*(1-f)).toFixed(2))});
+ // camera punch + shake on hits
+ const hits=[c.s2,c.s3,c.s4,c.s5,c.s6].concat(CFG.chips||[]).concat(CFG.svc||[]);
+ let last=-9,strong=false;hits.forEach(h=>{if(t>=h&&h>last){last=h;strong=(h===c.s3)}});
+ const dt=t-last;const pk=dt<.5?Math.exp(-dt*9):0;const sh=dt<.4?Math.exp(-dt*14)*(strong?16:6):0;
+ $('cam').style.transform=`translate(${(Math.sin(t*93)*sh).toFixed(1)}px,${(Math.cos(t*71)*sh).toFixed(1)}px) scale(${(1+.07*pk).toFixed(4)})`;
+ const recent=hits.filter(h=>t>=h&&t-h<.6).slice(-4);
+ RG.forEach((rg,i)=>{const h=recent[i];if(h===undefined){rg.setAttribute('opacity',0);return}const d=t-h;rg.setAttribute('cx',270);rg.setAttribute('cy',t<c.s3?280:t<c.s5?300:330);rg.setAttribute('r',(30+700*d).toFixed(0));rg.setAttribute('opacity',(.8*(1-d/.6)).toFixed(2))});
+ [['sv1',130],['sv2',230],['sv3',330]].forEach(([id,y],i)=>{const v=svcs[i];const el=$(id);el.style.top=y+'px';el.style.opacity=clamp(v);el.style.transform=`translateX(${((1-clamp(v))*320).toFixed(0)}px) scale(${Math.max(0,v).toFixed(3)})`});
+ const o=talk(t);face(o,shock,t);blink(t);
+ $('kaiWrap').style.left=kx+'px';$('kaiWrap').style.top=(ky+bob)+'px';
+ $('kaiWrap').style.transform=`scale(${ks}) rotate(${kr}deg)`;$('kaiWrap').style.opacity=kop;
+ $('handGlow').setAttribute('r',(26+8*Math.sin(t*9)).toFixed(1));
+ $('budGlow').setAttribute('opacity',(.2+.25*Math.abs(Math.sin(t*4))).toFixed(2));
+ $('trace').setAttribute('stroke-dasharray','400');$('trace').setAttribute('stroke-dashoffset',(400-((t*220)%400)).toFixed(0));
+ // pixel stream from hand in build scene
+ const hx=kx+270*ks*1-0, hy=ky+bob+214*ks;
+ B.forEach((b,i)=>{if(!scene4){b.el.setAttribute('opacity',0);return}
+  const f=((t*0.9+b.off)%1);const x=hx-(150*ks-150)+ b.dx*f*.6 - 40*f; const y=hy-(420*ks-420) - f*360;
+  b.el.setAttribute('x',x.toFixed(1));b.el.setAttribute('y',y.toFixed(1));b.el.setAttribute('width',b.sz);b.el.setAttribute('height',b.sz);b.el.setAttribute('opacity',(1-f).toFixed(2))});
+ const card=$('card');card.style.opacity=cardOp;card.style.transform=`translateY(${cardY}px)`;
+ const chipY=[150,250,350];[[$('c1'),c1],[$('c2'),c2],[$('c3'),c3]].forEach(([el,v],i)=>{el.style.top=chipY[i]+'px';el.style.opacity=clamp(v);el.style.transform=`translateX(-50%) scale(${Math.max(0,v).toFixed(3)})`});
+ $('cta').style.opacity=ctaOp;$('cta').style.transform=`translateY(${(1-ctaOp)*24}px)`;
+ $('btn').style.transform=`scale(${1+.04*Math.sin(t*6)})`;
+ $('dim').style.opacity=dim;$('flash').style.opacity=flash;
+ // caption placement per scene
+ const cap=$('cap');cap.style.top=(t<c.s2?150:t<c.s3?470:t<c.s4?200:t>=c.s6?220:820)+'px';
+ caption(t);
+}
+window.render=render;render(0);
+</script>
+</body>
+</html>

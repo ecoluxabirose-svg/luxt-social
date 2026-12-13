@@ -1,0 +1,14 @@
+{
+ "title": "Website Blink v5",
+ "keyword": "BLUEPRINT",
+ "cta": {"key": "BLUEPRINT", "kicker": "LUXT · Blueprint", "gauge": "MAP THE WORK", "title": "See how<br>Blueprint works", "gaugeWord": "mapped", "pill": "HOW IT WORKS"},
+ "beats": [
+  {"id":"hook",   "text":"Someone just landed on your site.", "prop":"site", "pose":"point", "accent":"site"},
+  {"id":"gone",   "text":"If it isn't clear fast, they're gone.", "prop":"site", "pose":"shock", "accent":"gone"},
+  {"id":"fix",    "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",   "text":"Fix one: say who you help in one line.", "prop":"headline", "pose":"build", "accent":"line"},
+  {"id":"fix2",   "text":"Fix two: give them one clear next step.", "prop":"nextstep", "pose":"build", "accent":"step"},
+  {"id":"fix3",   "text":"Fix three: make it load fast on a phone.", "prop":"speed", "pose":"build", "accent":"phone"},
+  {"id":"cta",    "text":"Want your site mapped right? Comment BLUEPRINT to see how it works.", "prop":"report", "pose":"shaka", "accent":"BLUEPRINT"}
+ ]
+}

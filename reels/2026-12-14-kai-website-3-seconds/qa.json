@@ -1,0 +1,16 @@
+{
+ "frames_moving_pct": 91.9,
+ "longest_still_s": 0.67,
+ "motion_energy_mean": 1.71,
+ "lufs": -14.2,
+ "true_peak_dbtp": -1.6,
+ "gates": {
+  "motion ≥75%": "PASS",
+  "no still >1.2s": "PASS",
+  "loudness −14±1": "PASS",
+  "true peak ≤ −1": "PASS"
+ },
+ "voice_1_4k_pct": 12.0,
+ "voice_centroid_hz": 983,
+ "duration_s": 15.95
+}
