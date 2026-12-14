@@ -1,0 +1,14 @@
+{
+ "title": "Google Profile v5",
+ "keyword": "SIGNAL",
+ "cta": {"key": "SIGNAL", "kicker": "LUXT · Signal Report", "gauge": "HOW YOU SHOW UP", "title": "Free<br>Signal Report", "gaugeWord": "show"},
+ "beats": [
+  {"id":"hook",    "text":"Your Google profile is your front door.", "prop":"profile", "pose":"point", "accent":"door"},
+  {"id":"problem", "text":"Wrong hours, no photos? People drive right past.", "prop":"profile", "pose":"shock", "accent":"past"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: pick the right category and real hours.", "prop":"category", "pose":"build", "accent":"hours"},
+  {"id":"fix2",    "text":"Fix two: add real photos of your work.", "prop":"photos", "pose":"build", "accent":"photos"},
+  {"id":"fix3",    "text":"Fix three: answer real customer questions right on your profile.", "prop":"faq", "pose":"build", "accent":"questions"},
+  {"id":"cta",     "text":"Want to see how you show up? Comment SIGNAL for your free Signal Report.", "prop":"report", "pose":"shaka", "accent":"SIGNAL"}
+ ]
+}
