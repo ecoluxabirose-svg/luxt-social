@@ -22,13 +22,15 @@
   },
   {
    "id": "website-3-seconds",
-   "status": "scheduled",
+   "status": "posted",
    "track": "B",
    "keyword": "BLUEPRINT",
    "angle": "A visitor decides fast whether to stay. Fixes: say who you help in one line, one clear next step, loads fast on a phone.",
    "date": "2026-12-14",
    "slot": "09:40 HST",
-   "folder": "reels/2026-12-14-kai-website-3-seconds"
+   "folder": "reels/2026-12-14-kai-website-3-seconds",
+   "permalink": "https://www.instagram.com/reel/Dg8Oi3pOF4g/",
+   "reel_media_id": "18156880930472332"
   },
   {
    "id": "google-profile",
