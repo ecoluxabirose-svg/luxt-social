@@ -1,0 +1,173 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;box-sizing:border-box}
+html,body{background:#F3EFE9}
+#stage{position:relative;width:540px;height:960px;overflow:hidden;background:#F3EFE9;font-family:'Inter','Inter Display',system-ui,sans-serif;color:#1C1B1F}
+#grid{position:absolute;inset:0;opacity:0;background-image:linear-gradient(#1C1B1F14 1px,transparent 1px),linear-gradient(90deg,#1C1B1F14 1px,transparent 1px);background-size:24px 24px}
+canvas{position:absolute;inset:0}
+.br{position:absolute;width:18px;height:18px;border-color:#1C1B1F;opacity:.55}
+#b1{left:22px;top:46px;border-left:1px solid;border-top:1px solid}
+#b2{right:22px;top:46px;border-right:1px solid;border-top:1px solid}
+#b3{left:22px;bottom:96px;border-left:1px solid;border-bottom:1px solid}
+#b4{right:22px;bottom:96px;border-right:1px solid;border-bottom:1px solid}
+#watch{position:absolute;top:52px;left:0;right:0;text-align:center;font:500 10.5px/1 'JetBrains Mono','DejaVu Sans Mono',monospace;letter-spacing:.06em;color:#1C1B1F99}
+#watch i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#D2452B;margin-right:6px;vertical-align:1px}
+#counter{position:absolute;left:0;right:0;top:640px;text-align:center}
+#counter .lab{font:600 9.5px/1 'JetBrains Mono','DejaVu Sans Mono',monospace;letter-spacing:.22em;color:#1C1B1F88}
+#counter .num{margin-top:8px;font:300 58px/1 'JetBrains Mono','DejaVu Sans Mono',monospace;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+#line{position:absolute;left:60px;right:60px;top:668px;text-align:center}
+#line .s{font:400 17px/1.3 'Inter',sans-serif;color:#1C1B1Faa}
+#line .b{font:600 27px/1.2 'Inter Display','Inter',sans-serif;letter-spacing:-.01em;margin-top:4px}
+#ann{position:absolute;inset:0;opacity:0;font:500 8.5px/1.4 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#1C1B1F99;letter-spacing:.04em}
+#ann div{position:absolute}
+#end{position:absolute;inset:0;background:#F3EFE9;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px}
+#end img{width:250px}
+#end .tag{font:500 10px/1 'JetBrains Mono','DejaVu Sans Mono',monospace;letter-spacing:.3em;color:#1C1B1F88}
+#end .pill{padding:10px 20px;border:1px solid #1C1B1F;border-radius:999px;font:500 13px/1 'Inter',sans-serif}
+</style></head>
+<body>
+<div id="stage">
+  <div id="grid"></div>
+  <canvas id="c" width="1080" height="1920" style="width:540px;height:960px"></canvas>
+  <div id="ann">
+    <div style="left:34px;top:300px">phone.obj &nbsp;·&nbsp; 0 calls answered</div>
+    <div style="left:420px;top:112px">rings = 5</div>
+    <div style="left:34px;top:150px">answered = never</div>
+  </div>
+  <div class="br" id="b1"></div><div class="br" id="b2"></div><div class="br" id="b3"></div><div class="br" id="b4"></div>
+  <div id="watch"><i></i><span id="wt">watching 0.0s</span></div>
+  <div id="counter"><div class="lab" id="clab">RINGS LEFT</div><div class="num" id="cnum">05</div></div>
+  <div id="line"><div class="s" id="ls"></div><div class="b" id="lb"></div></div>
+  <div id="end"><img src="assets/luxt-wordmark-graphite.png" alt="LUXT"><div class="tag">SITES · SYSTEMS · ATTENTION</div><div class="pill" id="cta">Comment BLUEPRINT</div></div>
+</div>
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+const EP = window.EP;
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease = x => { x=clamp(x); return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2; };
+const fade = (t,a,d=.35)=>clamp((t-a)/d);
+
+const canvas = $('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true, preserveDrawingBuffer:true});
+renderer.setPixelRatio(1); renderer.setSize(1080,1920,false);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(30, 1080/1920, .1, 50);
+
+scene.add(new THREE.HemisphereLight(0xfff6ec, 0xb9b2a8, 1.6));
+const key = new THREE.DirectionalLight(0xffffff, 2.2);
+key.position.set(-2.2, 4.5, 2.4); key.castShadow = true;
+key.shadow.mapSize.set(1024,1024); key.shadow.radius = 6; key.shadow.camera.left=-2; key.shadow.camera.right=2; key.shadow.camera.top=2; key.shadow.camera.bottom=-2;
+scene.add(key);
+const desk = new THREE.Mesh(new THREE.PlaneGeometry(20,20), new THREE.ShadowMaterial({opacity:.16}));
+desk.rotation.x = -Math.PI/2; desk.receiveShadow = true; scene.add(desk);
+
+// phone (lying on the desk)
+const phone = new THREE.Group(); scene.add(phone);
+const bodyMat = new THREE.MeshStandardMaterial({color:0x1d1c21, metalness:.55, roughness:.32});
+const body = new THREE.Mesh(new RoundedBoxGeometry(.78, .07, 1.6, 6, .09), bodyMat);
+body.castShadow = true; body.position.y = .035; phone.add(body);
+const sc = document.createElement('canvas'); sc.width = 390; sc.height = 800;
+const sctx = sc.getContext('2d');
+const tex = new THREE.CanvasTexture(sc); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+const screenMat = new THREE.MeshBasicMaterial({map:tex, toneMapped:false});
+const screen = new THREE.Mesh(new THREE.PlaneGeometry(.72, 1.48), screenMat);
+screen.rotation.x = -Math.PI/2; screen.position.y = .0705; phone.add(screen);
+// wireframe twin
+const wireMat = new THREE.LineBasicMaterial({color:0x1c1b1f, transparent:true, opacity:0});
+const wire = new THREE.LineSegments(new THREE.WireframeGeometry(new RoundedBoxGeometry(.78,.07,1.6,3,.09)), wireMat);
+wire.position.y = .035; phone.add(wire);
+const wireScr = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(.72,1.48,6,12)), wireMat);
+wireScr.rotation.x = -Math.PI/2; wireScr.position.y=.0712; phone.add(wireScr);
+const gridLines = new THREE.LineSegments(new THREE.WireframeGeometry(new THREE.PlaneGeometry(.72,1.48,8,16)), wireMat);
+gridLines.rotation.x = -Math.PI/2; gridLines.position.y=.071; phone.add(gridLines);
+phone.rotation.y = -0.32;
+// stylus approaching the Accept button (the suspense object)
+const sty = new THREE.Group(); phone.add(sty);
+const styMat = new THREE.MeshStandardMaterial({color:0xE9E4DC, metalness:.2, roughness:.45});
+const tipMat = new THREE.MeshStandardMaterial({color:0x1d1c21, metalness:.5, roughness:.3});
+const barrel = new THREE.Mesh(new THREE.CylinderGeometry(.028,.028,.9,32), styMat); barrel.position.y=.45+.06; barrel.castShadow=true; sty.add(barrel);
+const tip = new THREE.Mesh(new THREE.ConeGeometry(.028,.06,32), tipMat); tip.rotation.x=Math.PI; tip.position.y=.03; tip.castShadow=true; sty.add(tip);
+const cap = new THREE.Mesh(new THREE.CylinderGeometry(.029,.029,.05,32), tipMat); cap.position.y=.94; sty.add(cap);
+const styWire = new THREE.LineSegments(new THREE.WireframeGeometry(new THREE.CylinderGeometry(.028,.028,.96,10,6)), wireMat); styWire.position.y=.48; sty.add(styWire);
+const ACC = new THREE.Vector3(.166, .071, .518);
+
+function drawScreen(t, ringing){
+  const g = sctx, W=390, H=800;
+  const bg = g.createLinearGradient(0,0,0,H); bg.addColorStop(0,'#26262b'); bg.addColorStop(1,'#111114');
+  g.fillStyle = bg; g.fillRect(0,0,W,H);
+  g.fillStyle='#ffffffcc'; g.font='500 22px Inter'; g.textAlign='center';
+  g.fillText('9:41', W/2, 52);
+  g.fillStyle='#ffffff88'; g.font='400 20px Inter'; g.fillText('Incoming call', W/2, 190);
+  g.fillStyle='#ffffff'; g.font='600 40px Inter'; g.fillText('New customer', W/2, 240);
+  g.fillStyle='#ffffff77'; g.font='400 18px Inter'; g.fillText('mobile', W/2, 272);
+  // pulse rings
+  const ph = (t % 1.4)/1.4;
+  for(let k=0;k<3;k++){ const p=(ph+k/3)%1; if(!ringing && k>0) continue;
+    g.strokeStyle=`rgba(255,255,255,${(ringing?.35:.12)*(1-p)})`; g.lineWidth=2; g.beginPath(); g.arc(W/2, 420, 46+p*70, 0, Math.PI*2); g.stroke(); }
+  g.fillStyle='#ffffff18'; g.beginPath(); g.arc(W/2,420,46,0,Math.PI*2); g.fill();
+  g.fillStyle='#ffffffcc'; g.font='600 34px Inter'; g.fillText('NC', W/2, 432);
+  // buttons
+  g.fillStyle='#E5483B'; g.beginPath(); g.arc(105,680,36,0,Math.PI*2); g.fill();
+  g.fillStyle='#34C759'; g.beginPath(); g.arc(285,680,36,0,Math.PI*2); g.fill();
+  g.fillStyle='#ffffffaa'; g.font='400 16px Inter'; g.fillText('Decline',105,740); g.fillText('Accept',285,740);
+  tex.needsUpdate = true;
+}
+
+const RING = 1.4, BUZZ = .75;
+window.render = function(t){
+  const ringPhase = t % RING; const ringing = ringPhase < BUZZ && t < EP.end_at;
+  // camera: slow push-in, gentle drift
+  const k = ease(t/EP.end_at);
+  const dist = 6.4 - 1.1*k;
+  const ang = 0.98 - 0.05*k;
+  cam.position.set(0.08*Math.sin(t*.25), Math.sin(ang)*dist, Math.cos(ang)*dist);
+  cam.lookAt(0, 0, 0.62); cam.updateProjectionMatrix();
+  // buzz
+  const amp = ringing ? 1 : 0;
+  phone.position.x = amp * .006 * Math.sin(t*170);
+  phone.position.z = amp * .004 * Math.sin(t*131+1);
+  phone.rotation.y = -0.32 + amp*.012*Math.sin(t*157);
+  // stylus: eases in toward Accept, never touches
+  const sp = clamp(t/EP.loop_end); const q = Math.pow(1-sp,1.6); const hgt = .014 + .5*q + (t>EP.loop_end ? .003*Math.sin(t*2.2):0);
+  sty.position.set(ACC.x + .32*q, ACC.y + hgt, ACC.z + .26*q);
+  sty.rotation.set(0.5, 0, -0.8);
+  const sOp = 1 - fade(t, EP.end_at, .3); barrel.visible = tip.visible = cap.visible = sOp>0.01;
+  // wireframe window
+  const wl = EP.lines.find(l=>l.wire);
+  const wOn = wl ? (fade(t, wl.at-.05, .25) * (1-fade(t, wl.at+2.3, .3))) : 0;
+  wireMat.opacity = .85*wOn;
+  bodyMat.transparent = true; bodyMat.opacity = 1-wOn; styMat.transparent=true; styMat.opacity=1-wOn; tipMat.transparent=true; tipMat.opacity=1-wOn; screenMat.transparent = true; screenMat.opacity = 1-wOn;
+  body.castShadow = wOn < .5;
+  $('grid').style.opacity = (wOn*.9).toFixed(3);
+  $('ann').style.opacity = wOn.toFixed(3);
+  drawScreen(t, ringing);
+  renderer.render(scene, cam);
+  // HUD
+  $('wt').textContent = `${EP.watch_label} ${t.toFixed(1)}s`;
+  const rem = Math.max(0.04, EP.timer_from - Math.min(t, EP.loop_end)*(EP.timer_from-0.04)/EP.loop_end);
+  $('cnum').textContent = rem.toFixed(2).padStart(5,'0');
+  $('clab').textContent = EP.counter_label;
+  $('cnum').style.color = rem<=2 ? '#C2452B' : '#1C1B1F';
+  const cOp = 1 - fade(t, EP.loop_end, .35);
+  $('counter').style.opacity = cOp.toFixed(3);
+  // lines
+  let cur = null; EP.lines.forEach(l=>{ if(t>=l.at) cur=l; });
+  const ln = $('line');
+  if(cur && t < EP.end_at){ $('ls').textContent=cur.small; $('lb').textContent=cur.big;
+    const a = fade(t,cur.at,.3); ln.style.opacity=a.toFixed(3); ln.style.transform=`translateY(${(1-a)*10}px)`; }
+  else ln.style.opacity = 0;
+  // end card
+  const e = fade(t, EP.end_at, .45);
+  $('end').style.opacity = e.toFixed(3);
+  $('cta').textContent = EP.cta;
+  ['b1','b2','b3','b4','watch'].forEach(id=>$(id).style.opacity = (id==='watch'?1:.55)*(1-e*.0));
+};
+document.fonts.ready.then(()=>{ window.READY = true; });
+</script>
+</body></html>

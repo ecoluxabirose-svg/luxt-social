@@ -1,0 +1,35 @@
+{
+ "slug": "missed-call-v2",
+ "object": "phone",
+ "counter_label": "TO VOICEMAIL",
+ "counter_from": 5,
+ "loop_end": 7.0,
+ "watch_label": "watching",
+ "lines": [
+  {
+   "at": 7.4,
+   "small": "You just watched a phone",
+   "big": "ring for 7 seconds."
+  },
+  {
+   "at": 9.9,
+   "small": "A phone",
+   "big": "that doesn't exist.",
+   "wire": true
+  },
+  {
+   "at": 12.4,
+   "small": "Your customers wait that long too.",
+   "big": "Then they call the next business."
+  },
+  {
+   "at": 15.0,
+   "small": "Now imagine your site",
+   "big": "held them like this."
+  }
+ ],
+ "end_at": 17.6,
+ "cta": "Comment BLUEPRINT",
+ "duration": 20.6,
+ "timer_from": 7.0
+}
