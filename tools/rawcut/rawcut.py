@@ -174,6 +174,15 @@ def compose(proj, cutmp4, words, total, a):
         txt = " ".join(f'<span class="acc">{esc(w["text"])}</span>' if w["text"] == ac else esc(w["text"]) for w in g)
         caps.append(f'<div id="c{n}" class="cap clip" data-start="{s:.3f}" data-duration="{max(0.2, e - s):.3f}"><span class="box">{txt}</span></div>')
         anim.append(f'tl.fromTo("#c{n} .box",{{scale:.86,opacity:0}},{{scale:1,opacity:1,duration:.12}},{s:.3f});')
+    # pattern interrupts (iart-ai short-form rules): a punch-in every ~2-4 s, uneven, snapped to group starts
+    t_next, flip = 2.2, False
+    for g in gs:
+        s = g[0]["start"]
+        if s >= t_next and s < total - 0.6:
+            sc = 1.12 if not flip else 1.0
+            anim.append(f'tl.to("#take",{{scale:{sc},duration:.08}},{s:.3f});')
+            flip = not flip
+            t_next = s + (2.0 if flip else 3.4)
     cta = ""
     if a.cta:
         cta = (f'<div id="cta" class="clip" data-start="{total:.3f}" data-duration="{outro:.3f}">'
@@ -184,12 +193,12 @@ def compose(proj, cutmp4, words, total, a):
 *{{margin:0;box-sizing:border-box}}
 #root{{position:relative;width:{W}px;height:{H}px;overflow:hidden;background:#0B0A1A;font-family:Inter,'Inter Display',system-ui,sans-serif}}
 .clip{{position:absolute;inset:0}}
-#take{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
-#hook{{top:250px;bottom:auto;left:70px;right:70px;text-align:center;font-weight:800;font-size:78px;line-height:1.08;color:#F5F2EA;text-shadow:0 4px 24px rgba(0,0,0,.65)}}
-.cap{{top:auto;bottom:auto;inset:auto;left:60px;right:60px;top:1180px;text-align:center}}
+#take{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 42%}}
+#hook{{top:280px;bottom:auto;left:120px;right:120px;text-align:center;padding:18px 20px;border-radius:18px;background:rgba(11,10,26,.55);font-weight:800;font-size:78px;line-height:1.08;color:#F5F2EA;text-shadow:0 4px 24px rgba(0,0,0,.65)}}
+.cap{{inset:auto;left:120px;right:120px;top:1160px;text-align:center}}
 .box{{display:inline-block;padding:10px 22px;border-radius:14px;background:rgba(11,10,26,.8);color:#F5F2EA;font-weight:800;font-size:64px;line-height:1.1}}
 .acc{{color:#3FD0FF}}
-#cta{{background:rgba(11,10,26,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;color:#F5F2EA;text-align:center;padding:0 80px}}
+#cta{{background:rgba(11,10,26,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;color:#F5F2EA;text-align:center;padding:120px 120px 320px}}
 .eng{{font-size:56px;font-weight:700}} .kw{{font-size:84px;font-weight:800}} .kw b{{color:#3FD0FF}} .line{{font-size:40px;opacity:.85}}
 #mark{{left:50%;top:auto;bottom:150px;inset:auto;position:absolute;left:390px;bottom:140px;width:300px}}
 </style></head><body>
