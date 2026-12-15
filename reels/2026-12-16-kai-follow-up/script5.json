@@ -1,0 +1,14 @@
+{
+ "title": "Follow-up v5",
+ "keyword": "SCORE",
+ "cta": {"key": "SCORE", "kicker": "LUXT · Scorecard", "gauge": "LEAD LEAKS", "title": "Free Systems<br>Readiness Scorecard", "gaugeWord": "leaking"},
+ "beats": [
+  {"id":"hook",    "text":"That lead you never called back?", "prop":"lead", "pose":"point", "accent":"never"},
+  {"id":"problem", "text":"They waited. Then they hired somebody else.", "prop":"lead", "pose":"shock", "accent":"else"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: reply fast, while they're still looking.", "prop":"reply", "pose":"build", "accent":"fast"},
+  {"id":"fix2",    "text":"Fix two: check in again the next day.", "prop":"touch", "pose":"build", "accent":"again"},
+  {"id":"fix3",    "text":"Fix three: keep every lead in one place.", "prop":"pipeline", "pose":"build", "accent":"place"},
+  {"id":"cta",     "text":"Where are your leads leaking? Comment SCORE for your free Scorecard.", "prop":"report", "pose":"shaka", "accent":"SCORE"}
+ ]
+}

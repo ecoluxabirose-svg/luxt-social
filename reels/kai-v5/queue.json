@@ -46,10 +46,13 @@
   },
   {
    "id": "follow-up",
-   "status": "todo",
+   "status": "scheduled",
    "track": "B",
    "keyword": "SCORE",
-   "angle": "The lead you didn't follow up with. Fixes: reply fast, a second touch the next day, every lead in one place."
+   "angle": "The lead you didn't follow up with. Fixes: reply fast, a second touch the next day, every lead in one place.",
+   "date": "2026-12-16",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-16-kai-follow-up"
   },
   {
    "id": "creator-followers",

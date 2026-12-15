@@ -120,6 +120,17 @@ canvas#flow{position:absolute;inset:0}
  <div id="pfStamp" class="abs stamp" style="left:70px;top:130px;font-size:30px">SCROLLED PAST</div>
  <div id="pfLeft" class="abs" style="left:20px;right:20px;bottom:18px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:rgba(192,75,216,.12);display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">↓</span>Picked the next listing<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">gone</span></div>
 </div>
+<!-- lead: a message nobody answered -->
+<div id="p_lead" class="abs prop glass" style="padding:18px 20px 20px;height:330px">
+ <div style="display:flex;align-items:center"><span class="tag">Inbox · new lead</span><span style="flex:1"></span><span class="pill" id="ldPill" style="background:rgba(57,213,255,.12);color:var(--glow)">● WAITING</span></div>
+ <div id="ldBody">
+  <div id="ldMsg" style="display:flex;gap:10px;align-items:flex-end;margin-top:12px"><b style="width:38px;height:38px;border-radius:50%;flex:none;background:linear-gradient(135deg,var(--glow),var(--iris))"></b><div style="max-width:330px;padding:14px 18px;border-radius:20px 20px 20px 6px;background:rgba(244,243,239,.12);font-size:20px;font-weight:500;line-height:1.25">Hi! Can you quote my kitchen remodel?</div></div>
+  <div id="ldDots" style="margin:8px 0 0 auto;width:66px;padding:12px 14px;border-radius:16px;border:1px dashed rgba(220,207,240,.3);display:flex;gap:6px"><b class="ld" style="width:8px;height:8px;border-radius:50%;background:var(--slate)"></b><b class="ld" style="width:8px;height:8px;border-radius:50%;background:var(--slate)"></b><b class="ld" style="width:8px;height:8px;border-radius:50%;background:var(--slate)"></b></div>
+  <div class="row" id="ldRow" style="margin-top:10px"><span class="rank" id="ldIc">◷</span><span id="ldT">No reply yet</span><span style="flex:1"></span><span class="tag" id="ldAge" style="font-size:13px;color:var(--glow)">1 hour</span></div>
+ </div>
+ <div id="ldStamp" class="abs stamp" style="left:108px;top:110px">WENT COLD</div>
+ <div id="ldGone" class="abs" style="left:20px;right:20px;bottom:12px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:#2b1c47;display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">→</span>Hired somebody else<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">gone</span></div>
+</div>
 <!-- why: big question lens -->
 <div id="p_why" class="abs prop" style="height:340px;display:grid;place-items:center">
  <div id="lens" style="width:250px;height:250px;border-radius:50%;border:2px solid rgba(57,213,255,.6);display:grid;place-items:center;box-shadow:0 0 60px rgba(57,213,255,.25),inset 0 0 50px rgba(91,61,245,.35);background:radial-gradient(circle,rgba(91,61,245,.25),rgba(20,19,31,.6))">
@@ -155,6 +166,25 @@ canvas#flow{position:absolute;inset:0}
   <div id="sms1" style="margin-left:auto;max-width:300px;padding:12px 16px;border-radius:18px 18px 6px 18px;background:var(--iris);font-size:16px;font-weight:500">Sorry we missed you! Want to grab a time?</div>
   <div id="sms2" style="margin-top:10px;max-width:220px;padding:12px 16px;border-radius:18px 18px 18px 6px;background:rgba(244,243,239,.1);font-size:16px">Yes please 🙌</div>
   <div id="smsT" class="tag" style="margin-top:12px;color:var(--lime)">replied in 00:04</div>
+ </div>
+ <div id="fx_reply" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:10px">New lead · first reply</div>
+  <div id="rpIn" style="max-width:270px;padding:12px 16px;border-radius:18px 18px 18px 6px;background:rgba(244,243,239,.1);font-size:16px">Can you quote my kitchen remodel?</div>
+  <div id="rpOut" style="margin:10px 0 0 auto;max-width:300px;padding:12px 16px;border-radius:18px 18px 6px 18px;background:var(--iris);font-size:16px;font-weight:500">Sure can! Is Thursday good for a quick look?</div>
+  <div class="bar" style="margin-top:18px;overflow:hidden"><div id="rpBar" style="height:100%;width:0;background:linear-gradient(90deg,var(--glow),var(--lime))"></div></div>
+  <div id="rpOk" class="pill" style="margin-top:12px;background:rgba(198,244,50,.16);color:var(--lime)">✓ STILL INTERESTED</div>
+ </div>
+ <div id="fx_touch" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div style="position:relative;height:52px">
+   <div class="abs bar" style="left:22px;right:22px;top:12px;height:4px;overflow:hidden"><div id="tcBar" style="height:100%;width:0;background:linear-gradient(90deg,var(--glow),var(--lime))"></div></div>
+   <div class="abs tcN" style="left:0;top:0;text-align:center"><span class="chk on" style="margin:0 auto;width:28px;height:28px;color:var(--graphite);font-size:15px;font-weight:700">1</span></div>
+   <div class="abs tcN" style="right:0;top:0"><span class="chk" id="tc2" style="width:28px;height:28px;background:#241f49;font-size:15px;font-weight:700">2</span></div>
+   <b id="tcDot" class="abs" style="top:7px;left:0;width:14px;height:14px;border-radius:50%;background:var(--ivory);box-shadow:0 0 16px var(--glow)"></b>
+   <span class="abs tag" style="left:0;top:36px">Day one</span><span class="abs tag" style="right:0;top:36px">Next day</span>
+  </div>
+  <div class="row" id="tcA" style="margin-top:14px;font-size:15px;padding:11px 14px"><span class="rank" style="background:rgba(198,244,50,.16);color:var(--lime)">✓</span>First reply sent</div>
+  <div id="tcB" style="margin:12px 0 0 auto;max-width:320px;padding:12px 16px;border-radius:18px 18px 6px 18px;background:var(--iris);font-size:16px;font-weight:500">Still want that quote? Happy to help.</div>
+  <div id="tcOk" class="pill" style="margin-top:12px;background:rgba(198,244,50,.16);color:var(--lime)">✓ SECOND TOUCH SENT</div>
  </div>
  <div id="fx_pipe" class="abs fxb" style="left:20px;right:20px;top:92px">
   <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px">
@@ -278,7 +308,7 @@ function captions(t){
   })})}
 
 /* ---------- prop transport: whip pan in/out with directional blur ---------- */
-const PROPS={profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
+const PROPS={lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
 const ALL=[...new Set(Object.values(PROPS))];
 function spans(){ // contiguous beat ranges that share a prop element
  const r=[];B.forEach((b,i)=>{const id=PROPS[b.prop];if(r.length&&r[r.length-1].id===id)r[r.length-1].end=i;else r.push({id,start:i,end:i})});return r}
@@ -342,8 +372,8 @@ function propScan(t,i){const a=B[i].start,b=B[i].end,u=W(i,'understand');const p
   bar.style.background=lock?'rgba(57,213,255,.55)':(Math.sin(t*30+j*7)>.6?'rgba(192,75,216,.45)':'rgba(244,243,239,.14)');
   bar.style.transform=lock?'none':`translateX(${(Math.sin(t*40+j)*3).toFixed(1)}px)`;q.textContent=lock?'✓':'???';q.style.color=lock?'var(--lime)':'var(--dusk)'});
  const pct=t<u?Math.round(18+12*Math.sin(t*6)):Math.round(mix(30,96,ease(prog(t,u,.5))));$('undPct').textContent=pct+'%';$('undBar').style.width=pct+'%'}
-const FIXNAME={category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
-const FXID={category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
+const FIXNAME={reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
+const FXID={reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
 const FIXES=B.filter(b=>FIXNAME[b.prop]).map((b,k)=>[b.prop,String(k+1).padStart(2,'0'),FIXNAME[b.prop]]);
 // stars + review skeleton cards
 for(let s=0;s<5;s++){$('stars').insertAdjacentHTML('beforeend',`<svg class="star" width="40" height="40" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8z" fill="rgba(244,243,239,.14)"/></svg>`)}
@@ -372,6 +402,30 @@ function propProfile(t,i){const b0=nb('profile');const g=B.findIndex((b,k)=>k>b0
  $('pfCard').style.transform=x>0?`translateY(${(-26*ease(clamp(x/.5))).toFixed(1)}px)`:'none';
  $('pfVis').textContent=x>0?'● 0 LOOKING':'● SOMEONE LOOKING';$('pfVis').style.color=x>0?'var(--dusk)':'var(--glow)';
  const e=$('pfLeft'),s=spring(t-gh-.15,1.1);e.style.opacity=clamp((t-gh-.15)/.1);e.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px)`}
+const AGES=['1 hour','3 hours','1 day','2 days','3 days','4 days'];
+function propLead(t,i){const b0=nb('lead');const g=B.findIndex((b,k)=>k>b0&&b.prop==='lead');
+ const ld=W(b0,'lead'),nv=W(b0,'never'),wt=g>=0?W(g,'waited'):1e9,gh=g>=0?HIT(g):1e9;
+ $('ldMsg').style.transform=`translateY(${(Math.sin(t*2.4)*2.5).toFixed(1)}px) scale(${(1+.06*kick(t-ld,.4)).toFixed(3)})`;
+ Q('#ldDots .ld').forEach((d,j)=>{d.style.transform=`translateY(${(-5*Math.max(0,Math.sin(t*8-j*.9))).toFixed(1)}px)`});$('ldDots').style.opacity=(1-.8*clamp((t-wt)/.3)).toFixed(2);
+ const n=t<nv?0:Math.min(5,1+Math.floor(4.4*clamp((t-nv)/(wt+.3-nv))));const st_=nv+(n-1)*(wt+.3-nv)/4.4;
+ $('ldAge').textContent=AGES[n];$('ldAge').style.display='inline-block';$('ldAge').style.transform=`scale(${(1+.35*kick(t-st_,.3)).toFixed(3)})`;
+ const bad=t>=nv;$('ldRow').style.borderColor=bad?'rgba(242,160,168,.45)':'rgba(244,243,239,.07)';$('ldRow').style.transform=`translateX(${(Math.sin(t*55)*5*kick(t-nv,.45)).toFixed(1)}px)`;
+ $('ldIc').style.background=bad?'rgba(242,160,168,.16)':'rgba(57,213,255,.14)';$('ldIc').style.color=$('ldAge').style.color=bad?'var(--red-light)':'var(--glow)';
+ const x=t-gh,st=$('ldStamp');st.style.opacity=x<0?0:1;st.style.transform=`rotate(-10deg) scale(${(x<0?3:1+2*Math.exp(-x*14)*Math.cos(x*20)).toFixed(3)})`;
+ $('ldBody').style.filter=x>0?`saturate(${(1-.7*clamp(x/.3)).toFixed(2)}) blur(${(1.5*clamp(x/.3)).toFixed(1)}px)`:'none';
+ $('ldPill').textContent=x>0?'● LEFT':'● WAITING';$('ldPill').style.color=x>0?'var(--dusk)':'var(--glow)';
+ const e=$('ldGone'),h=g>=0?W(g,'hired'):1e9,s=spring(t-h,1.1);e.style.opacity=clamp((t-h)/.1);e.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px) scale(${(1+.05*kick(x,.4)).toFixed(3)})`}
+function fixReply(t,i){const a=W(i,'reply'),f=W(i,'fast'),z=W(i,'looking');
+ const I=$('rpIn');I.style.transform=`translateY(${(Math.sin(t*2.6)*2).toFixed(1)}px)`;
+ const o=$('rpOut'),s=spring(t-a,1.2);o.style.opacity=clamp((t-a)/.1);o.style.transform=`translateX(${(40*(1-s)).toFixed(1)}px) scale(${(.9+.1*s+.05*kick(t-f,.4)).toFixed(3)})`;o.style.boxShadow=`0 0 ${(8+36*kick(t-f,.6)).toFixed(0)}px rgba(57,213,255,.5)`;
+ $('rpBar').style.width=(100*ease(prog(t,a,z-a))).toFixed(1)+'%';
+ const k2=$('rpOk'),q=spring(t-z,1.2);k2.style.opacity=clamp((t-z)/.1);k2.style.transform=`scale(${(.6+.4*q).toFixed(3)})`}
+function fixTouch(t,i){const a=W(i,'check'),g=W(i,'again'),z=W(i,'day');const p=inout(prog(t,a-.1,g-a+.15));
+ $('tcBar').style.width=(100*p).toFixed(1)+'%';$('tcDot').style.left=(8+382*p).toFixed(1)+'px';$('tcDot').style.transform=`scale(${(1+.25*Math.sin(t*9)).toFixed(3)})`;$('tcDot').style.opacity=t>g+.1?0:1;
+ const c=$('tc2'),on=t>=g;c.className='chk'+(on?' on':'');c.style.background=on?'var(--lime)':'#241f49';c.style.color=on?'var(--graphite)':'var(--slate)';c.style.transform=`scale(${(1+.4*kick(t-g,.4)).toFixed(3)})`;
+ $('tcA').style.transform=`translateY(${(Math.sin(t*2.6)*2).toFixed(1)}px)`;
+ const o=$('tcB'),s=spring(t-g,1.2);o.style.opacity=clamp((t-g)/.1);o.style.transform=`translateX(${(40*(1-s)).toFixed(1)}px) scale(${(.9+.1*s).toFixed(3)})`;
+ const k2=$('tcOk'),q=spring(t-z,1.2);k2.style.opacity=clamp((t-z)/.1);k2.style.transform=`scale(${(.6+.4*q).toFixed(3)})`}
 function fixCat(t,i){const c=W(i,'category'),r=W(i,'real'),h=W(i,'hours');
  const ch=$('catChip');const opts=['Business','Services','Other','Company'];
  if(t<c){ch.textContent=opts[Math.floor(t*9)%opts.length];ch.style.background='rgba(244,243,239,.08)';ch.style.color='var(--slate)'}
@@ -404,9 +458,11 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
  if(kind==='textback'){const m1=B[i].start+.25,m2=W(i,'seconds'),m3=W(i,'automatically');
   [['sms1',m1],['sms2',m2]].forEach(([id,tt])=>{const e=$(id),s=spring(t-tt,1.2);e.style.opacity=clamp((t-tt)/.1);e.style.transform=`translateY(${(20*(1-s)).toFixed(1)}px) scale(${(.9+.1*s).toFixed(3)})`});
   const sec=Math.min(4,Math.max(0,Math.floor((t-m1)*4)));$('smsT').textContent='replied in 00:0'+sec;$('smsT').style.opacity=clamp((t-m3+.1)/.1)}
+ if(kind==='reply')fixReply(t,i);
+ if(kind==='touch')fixTouch(t,i);
  if(kind==='category')fixCat(t,i);
  if(kind==='photos')fixPhotos(t,i);
- if(kind==='pipeline'){const a2=W(i,'lead'),b2=W(i,'pipeline');const p=t<a2?0:t<b2?ease(prog(t,a2,.5)):1+ease(prog(t,b2,.5));
+ if(kind==='pipeline'){const a2=W(i,'lead'),b2=W(i,'pipeline|place');const p=t<a2?0:t<b2?ease(prog(t,a2,.5)):1+ease(prog(t,b2,.5));
   const lc=$('leadCard');lc.style.left=(p*140).toFixed(1)+'px';lc.style.boxShadow=`0 0 ${(24*kick(t-b2,.5)+10).toFixed(0)}px rgba(57,213,255,.45)`;
   if(!$('pipeSrc').children.length)['Calls','DMs','Forms','Email'].forEach(x=>$('pipeSrc').insertAdjacentHTML('beforeend',`<span class="pill" style="background:rgba(57,213,255,.1);color:var(--glow)">${x} → pipeline</span>`));
   Q('#pipeSrc .pill').forEach((e,j)=>{const tt=W(i,'every')+j*.12;e.style.opacity=clamp((t-tt)/.1);e.style.transform=`scale(${(.8+.2*spring(t-tt,1.3)).toFixed(3)})`})}
@@ -436,7 +492,7 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
 function propReport(t,i){if(CTA.key){$('ctaKey').textContent=CTA.key;$('ctaKicker').textContent=CTA.kicker;$('gLabel').textContent=CTA.gauge;$('ctaTitle').innerHTML=CTA.title;if(CTA.pill)$('ctaPill').textContent=CTA.pill}
  const s=W(i,CTA.gaugeWord||'sees'),c=W(i,'Comment'),g=HIT(i);$('gArc').setAttribute('stroke-dashoffset',(268*(1-ease(prog(t,s-.2,.9)))).toFixed(0));
  const b=$('ctaBtn');const x=t-c;b.style.transform=`scale(${(x<0?.85:.85+.15*spring(x,1.2)+.06*kick(t-g,.4)+.02*Math.sin(t*6)*(t>g?1:0)).toFixed(3)})`;b.style.boxShadow=`0 0 ${(20+40*kick(t-g,.6)+10*Math.sin(t*5)).toFixed(0)}px rgba(57,213,255,.5)`}
-const RUN={profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
+const RUN={lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
 
 /* ---------- Kai presenter ---------- */
 function pose(p){['Shaka','Build','Point','Shock'].forEach(n=>$('pose'+n).style.display=(n.toLowerCase()===p?'inline':'none'));$('armDownL').style.display=p==='shock'?'none':'inline'}
