@@ -31,9 +31,9 @@ canvas{position:absolute;inset:0}
   <div id="grid"></div>
   <canvas id="c" width="1080" height="1920" style="width:540px;height:960px"></canvas>
   <div id="ann">
-    <div style="left:34px;top:300px">phone.obj &nbsp;·&nbsp; 0 calls answered</div>
+    <div style="left:34px;top:300px">finger.obj + phone.obj &nbsp;·&nbsp; 0 real</div>
     <div style="left:420px;top:112px">rings = 5</div>
-    <div style="left:34px;top:150px">answered = never</div>
+    <div style="left:34px;top:150px">pressed at = 7.00s</div>
   </div>
   <div class="br" id="b1"></div><div class="br" id="b2"></div><div class="br" id="b3"></div><div class="br" id="b4"></div>
   <div id="watch"><i></i><span id="wt">watching 0.0s</span></div>
@@ -87,23 +87,27 @@ wireScr.rotation.x = -Math.PI/2; wireScr.position.y=.0712; phone.add(wireScr);
 const gridLines = new THREE.LineSegments(new THREE.WireframeGeometry(new THREE.PlaneGeometry(.72,1.48,8,16)), wireMat);
 gridLines.rotation.x = -Math.PI/2; gridLines.position.y=.071; phone.add(gridLines);
 phone.rotation.y = -0.32;
-// stylus approaching the Accept button (the suspense object)
+// finger approaching the Accept button (the suspense object); it presses at loop_end
 const sty = new THREE.Group(); phone.add(sty);
-const styMat = new THREE.MeshStandardMaterial({color:0xE9E4DC, metalness:.2, roughness:.45});
-const tipMat = new THREE.MeshStandardMaterial({color:0x1d1c21, metalness:.5, roughness:.3});
-const barrel = new THREE.Mesh(new THREE.CylinderGeometry(.028,.028,.9,32), styMat); barrel.position.y=.45+.06; barrel.castShadow=true; sty.add(barrel);
-const tip = new THREE.Mesh(new THREE.ConeGeometry(.028,.06,32), tipMat); tip.rotation.x=Math.PI; tip.position.y=.03; tip.castShadow=true; sty.add(tip);
-const cap = new THREE.Mesh(new THREE.CylinderGeometry(.029,.029,.05,32), tipMat); cap.position.y=.94; sty.add(cap);
-const styWire = new THREE.LineSegments(new THREE.WireframeGeometry(new THREE.CylinderGeometry(.028,.028,.96,10,6)), wireMat); styWire.position.y=.48; sty.add(styWire);
+const styMat = new THREE.MeshStandardMaterial({color:0xC99278, metalness:0, roughness:.62});
+const tipMat = new THREE.MeshStandardMaterial({color:0xEBC7B8, metalness:0, roughness:.25});
+const seg = (r,l,y,rx)=>{ const g=new THREE.Group(); const m=new THREE.Mesh(new THREE.CapsuleGeometry(r,l,8,24),styMat); m.position.y=l/2+r*.2; m.castShadow=true; g.add(m); g.position.y=y; g.rotation.x=rx; return [g,m]; };
+const [d1,dm] = seg(.040,.085,.040,0); sty.add(d1);
+const nail = new THREE.Mesh(new THREE.SphereGeometry(.034,24,16), tipMat); nail.scale.set(1,1.35,.32); nail.position.set(0,.085,-.036); nail.castShadow=false; d1.add(nail);
+const [d2,mm] = seg(.044,.11,.13,-.18); d1.add(d2);
+const [d3,pm] = seg(.052,2.2,.15,-.16); d2.add(d3);
+const hand = new THREE.Mesh(new THREE.SphereGeometry(.17,32,24), styMat); hand.scale.set(1.25,.9,.6); hand.position.set(.06,.25,-.03); hand.visible=false;
+const barrel=dm, tip=nail, cap=pm;
+const styWire = new THREE.LineSegments(new THREE.WireframeGeometry(new THREE.CapsuleGeometry(.044,.36,4,10)), wireMat); styWire.position.y=.22; styWire.visible=false; sty.add(styWire);
 const ACC = new THREE.Vector3(.166, .071, .518);
 
-function drawScreen(t, ringing){
+function drawScreen(t, ringing, conn){
   const g = sctx, W=390, H=800;
   const bg = g.createLinearGradient(0,0,0,H); bg.addColorStop(0,'#26262b'); bg.addColorStop(1,'#111114');
   g.fillStyle = bg; g.fillRect(0,0,W,H);
   g.fillStyle='#ffffffcc'; g.font='500 22px Inter'; g.textAlign='center';
   g.fillText('9:41', W/2, 52);
-  g.fillStyle='#ffffff88'; g.font='400 20px Inter'; g.fillText('Incoming call', W/2, 190);
+  g.fillStyle='#ffffff88'; g.font='400 20px Inter'; g.fillText(conn>=0?'On call':'Incoming call', W/2, 190);
   g.fillStyle='#ffffff'; g.font='600 40px Inter'; g.fillText('New customer', W/2, 240);
   g.fillStyle='#ffffff77'; g.font='400 18px Inter'; g.fillText('mobile', W/2, 272);
   // pulse rings
@@ -112,6 +116,8 @@ function drawScreen(t, ringing){
     g.strokeStyle=`rgba(255,255,255,${(ringing?.35:.12)*(1-p)})`; g.lineWidth=2; g.beginPath(); g.arc(W/2, 420, 46+p*70, 0, Math.PI*2); g.stroke(); }
   g.fillStyle='#ffffff18'; g.beginPath(); g.arc(W/2,420,46,0,Math.PI*2); g.fill();
   g.fillStyle='#ffffffcc'; g.font='600 34px Inter'; g.fillText('NC', W/2, 432);
+  if(conn>=0){ const b=clamp(conn/.5); g.fillStyle=`rgba(52,199,89,${.55*(1-b)})`; g.beginPath(); g.arc(285,680,36+b*120,0,Math.PI*2); g.fill();
+    g.fillStyle='#34C759'; g.font='600 26px Inter'; g.fillText('Connected '+(conn).toFixed(0).padStart(2,'0').replace(/^/,'00:'), W/2, 560); }
   // buttons
   g.fillStyle='#E5483B'; g.beginPath(); g.arc(105,680,36,0,Math.PI*2); g.fill();
   g.fillStyle='#34C759'; g.beginPath(); g.arc(285,680,36,0,Math.PI*2); g.fill();
@@ -121,7 +127,7 @@ function drawScreen(t, ringing){
 
 const RING = 1.4, BUZZ = .75;
 window.render = function(t){
-  const ringPhase = t % RING; const ringing = ringPhase < BUZZ && t < EP.end_at;
+  const ringPhase = t % RING; const ringing = ringPhase < BUZZ && t < EP.loop_end;
   // camera: slow push-in, gentle drift
   const k = ease(t/EP.end_at);
   const dist = 6.4 - 1.1*k;
@@ -134,10 +140,10 @@ window.render = function(t){
   phone.position.z = amp * .004 * Math.sin(t*131+1);
   phone.rotation.y = -0.32 + amp*.012*Math.sin(t*157);
   // stylus: eases in toward Accept, never touches
-  const sp = clamp(t/EP.loop_end); const q = Math.pow(1-sp,1.6); const hgt = .014 + .5*q + (t>EP.loop_end ? .003*Math.sin(t*2.2):0);
-  sty.position.set(ACC.x + .32*q, ACC.y + hgt, ACC.z + .26*q);
-  sty.rotation.set(0.5, 0, -0.8);
-  const sOp = 1 - fade(t, EP.end_at, .3); barrel.visible = tip.visible = cap.visible = sOp>0.01;
+  const sp = clamp(t/EP.loop_end); const q = Math.pow(1-sp,1.15); const pr = t>=EP.loop_end ? Math.exp(-(t-EP.loop_end)*9)*-.012 + .012*clamp((t-EP.loop_end-.25)/1.2) : 0; const hgt = .5*q + pr;
+  sty.position.set(ACC.x + .7*q, ACC.y + .035 + 1.6*q + pr, ACC.z + .5*q);
+  sty.rotation.set(0.38, 0, -0.55);
+  const sOp = 1 - fade(t, EP.end_at, .3); d1.visible = sOp>0.01;
   // wireframe window
   const wl = EP.lines.find(l=>l.wire);
   const wOn = wl ? (fade(t, wl.at-.05, .25) * (1-fade(t, wl.at+2.3, .3))) : 0;
@@ -146,7 +152,7 @@ window.render = function(t){
   body.castShadow = wOn < .5;
   $('grid').style.opacity = (wOn*.9).toFixed(3);
   $('ann').style.opacity = wOn.toFixed(3);
-  drawScreen(t, ringing);
+  drawScreen(t, ringing, t>=EP.loop_end ? t-EP.loop_end : -1);
   renderer.render(scene, cam);
   // HUD
   $('wt').textContent = `${EP.watch_label} ${t.toFixed(1)}s`;

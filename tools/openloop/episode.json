@@ -1,31 +1,31 @@
 {
- "slug": "missed-call-v2",
+ "slug": "finger-press-v3",
  "object": "phone",
- "counter_label": "TO VOICEMAIL",
+ "counter_label": "UNTIL IT PRESSES",
  "counter_from": 5,
  "loop_end": 7.0,
  "watch_label": "watching",
  "lines": [
   {
-   "at": 7.4,
-   "small": "You just watched a phone",
-   "big": "ring for 7 seconds."
+   "at": 7.5,
+   "small": "Your attention",
+   "big": "just got grabbed."
   },
   {
-   "at": 9.9,
-   "small": "A phone",
-   "big": "that doesn't exist.",
+   "at": 10.0,
+   "small": "By a finger and a phone",
+   "big": "that don't exist.",
    "wire": true
   },
   {
-   "at": 12.4,
-   "small": "Your customers wait that long too.",
-   "big": "Then they call the next business."
+   "at": 12.5,
+   "small": "Seven seconds. You stayed.",
+   "big": "Your customers can too."
   },
   {
    "at": 15.0,
-   "small": "Now imagine your site",
-   "big": "held them like this."
+   "small": "We build sites",
+   "big": "that hold attention like this."
   }
  ],
  "end_at": 17.6,

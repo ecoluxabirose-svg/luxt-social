@@ -15,7 +15,7 @@ while k*RING<end:
     motor=np.sign(np.sin(2*np.pi*172*tt))*0.5+np.sin(2*np.pi*172*tt)*0.5
     motor=lp(motor,900)*(0.75+0.25*np.sin(2*np.pi*26*tt))
     rattle=bp(rng.standard_normal(i1-i0),1800,4200)*(0.5+0.5*np.sign(np.sin(2*np.pi*86*tt)))
-    g=0.16 if s<ep['loop_end'] else 0.08
+    g=0.16 if s<ep['loop_end'] else 0.0
     out[i0:i1]+=g*env*(motor+0.25*rattle)
     if s<ep['loop_end']:
         L2=int(.05*sr); tk=np.arange(L2)/sr
@@ -34,6 +34,9 @@ f=220+260*(tt/T)**2; ph=2*np.pi*np.cumsum(f)/sr
 out[i0:i1]+=0.035*(tt/T)**1.5*(np.sin(ph)+0.4*np.sin(2*ph))
 # hard silence at the freeze
 s0=int((ep['loop_end']-.02)*sr); s1=int((ep['loop_end']+.42)*sr); out[s0:s1]*=0
+# the press: glass tap + low thump
+i0=int(ep['loop_end']*sr); L=int(.5*sr); tt=np.arange(L)/sr
+out[i0:i0+L]+=0.35*np.sin(2*np.pi*2600*tt)*np.exp(-tt*120)+0.5*np.sin(2*np.pi*(45+70*np.exp(-tt*25))*tt)*np.exp(-tt*7)
 # whooshes
 def whoosh(at,dur,up=True,g=.18):
     i0=int(at*sr); L=int(dur*sr); x=rng.standard_normal(L); tt=np.arange(L)/sr
