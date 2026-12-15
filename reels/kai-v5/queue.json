@@ -34,13 +34,15 @@
   },
   {
    "id": "google-profile",
-   "status": "scheduled",
+   "status": "posted",
    "track": "B",
    "keyword": "SIGNAL",
    "angle": "Your Google Business Profile is your new front door. Fixes: right category and hours, real photos, answer the questions people ask.",
    "date": "2026-12-15",
    "slot": "09:40 HST",
-   "folder": "reels/2026-12-15-kai-google-profile"
+   "folder": "reels/2026-12-15-kai-google-profile",
+   "permalink": "https://www.instagram.com/reel/Dg-zWdBMBPd/",
+   "reel_media_id": "17968109820234717"
   },
   {
    "id": "follow-up",
