@@ -1,0 +1,19 @@
+{"duration": 15.0, "cta": "Comment BLUEPRINT",
+ "shots": [
+  {"at": 0.0, "kind": "photo", "src": "src/phone.jpg", "crop": [40, 60, 1060, 1120], "zoom": 1.15, "glitch_in": 8},
+  {"at": 0.9, "kind": "poster", "lines": [["Missed", 190, "black"], ["call.", 190, "black"], ["6:40 PM", 120, "bold"], ["Tuesday", 120, "bold"], ["Caller: new customer", 46, "reg"]], "glitch_in": 5},
+  {"at": 2.1, "kind": "photo", "src": "src/phone_close.jpg", "crop": [300, 380, 1000, 1120], "zoom": 1.0, "glitch_in": 4},
+  {"at": 2.9, "kind": "black"},
+  {"at": 3.3, "kind": "photo", "src": "src/phone.jpg", "crop": [40, 60, 1060, 1120], "zoom": 1.5, "cx": 0.3, "cy": 0.6, "glitch_in": 4},
+  {"at": 4.0, "kind": "black"},
+  {"at": 4.3, "kind": "halftone", "src": "src/phone.jpg", "crop": [40, 60, 1060, 1120]},
+  {"at": 5.6, "kind": "vhs", "text": "PM  6:40\nDEC. 16 2026"},
+  {"at": 6.9, "kind": "black"},
+  {"at": 7.2, "kind": "invert", "src": "src/phone.jpg", "crop": [40, 60, 1060, 1120], "zoom": 1.15, "glitch_in": 6},
+  {"at": 8.0, "kind": "photo", "src": "src/wire.jpg", "crop": [100, 40, 1000, 1150], "zoom": 1.05, "glitch_in": 5, "hits": [0.4]},
+  {"at": 9.0, "kind": "photo", "src": "src/site.jpg", "zoom": 1.0, "glitch_in": 5},
+  {"at": 9.8, "kind": "poster", "lines": [["They", 200, "black"], ["called", 200, "black"], ["someone", 200, "black"], ["else.", 200, "black"]], "glitch_in": 5},
+  {"at": 11.4, "kind": "black"},
+  {"at": 11.6, "kind": "poster", "lines": [["Every", 150, "black"], ["missed call", 150, "black"], ["is a customer", 150, "black"], ["leaving.", 150, "black"], ["LUXT Blueprint shows where.", 46, "reg"]], "glitch_in": 4},
+  {"at": 13.0, "kind": "end"}
+ ]}
