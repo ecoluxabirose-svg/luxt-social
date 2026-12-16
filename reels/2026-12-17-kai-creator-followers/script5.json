@@ -1,0 +1,14 @@
+{
+ "title": "Creator Followers v5",
+ "keyword": "CREATOR",
+ "cta": {"key": "CREATOR", "kicker": "LUXT · Creator Signal Report", "gauge": "YOUR PAGE", "title": "Free Creator<br>Signal Report", "gaugeWord": "eyes"},
+ "beats": [
+  {"id":"hook",    "text":"Got followers, but no customers?", "prop":"fans", "pose":"point", "accent":"customers"},
+  {"id":"problem", "text":"They like it. They scroll. They're gone.", "prop":"fans", "pose":"shock", "accent":"gone"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: make one clear offer.", "prop":"offer", "pose":"build", "accent":"offer"},
+  {"id":"fix2",    "text":"Fix two: put one link in your bio.", "prop":"biolink", "pose":"build", "accent":"bio"},
+  {"id":"fix3",    "text":"Fix three: follow up after every signup.", "prop":"nurture", "pose":"build", "accent":"signup"},
+  {"id":"cta",     "text":"Want fresh eyes on your page? Comment CREATOR for your free Creator Signal Report.", "prop":"report", "pose":"shaka", "accent":"CREATOR"}
+ ]
+}

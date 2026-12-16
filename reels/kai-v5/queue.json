@@ -58,10 +58,13 @@
   },
   {
    "id": "creator-followers",
-   "status": "todo",
+   "status": "scheduled",
    "track": "C",
    "keyword": "CREATOR",
-   "angle": "Followers aren't customers yet. Fixes: one clear offer, a link in bio with one step, follow-up after signup."
+   "angle": "Followers aren't customers yet. Fixes: one clear offer, a link in bio with one step, follow-up after signup.",
+   "date": "2026-12-17",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-17-kai-creator-followers"
   },
   {
    "id": "emails-in-spam",
