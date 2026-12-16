@@ -46,13 +46,15 @@
   },
   {
    "id": "follow-up",
-   "status": "scheduled",
+   "status": "posted",
    "track": "B",
    "keyword": "SCORE",
    "angle": "The lead you didn't follow up with. Fixes: reply fast, a second touch the next day, every lead in one place.",
    "date": "2026-12-16",
    "slot": "09:40 HST",
-   "folder": "reels/2026-12-16-kai-follow-up"
+   "folder": "reels/2026-12-16-kai-follow-up",
+   "permalink": "https://www.instagram.com/reel/DhBYMV8B0Yk/",
+   "reel_media_id": "18115377692269511"
   },
   {
    "id": "creator-followers",
