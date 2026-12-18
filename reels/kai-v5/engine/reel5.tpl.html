@@ -143,6 +143,20 @@ canvas#flow{position:absolute;inset:0}
  <div id="fnStamp" class="abs stamp" style="left:148px;top:112px">GONE</div>
  <div id="fnGone" class="abs" style="left:20px;right:20px;bottom:14px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:#2b1c47;display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">↑</span>On to the next video<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">no next step</span></div>
 </div>
+<!-- mail: a sent email that lands in the spam folder -->
+<div id="p_mail" class="abs prop glass" style="padding:18px 20px 20px;height:330px;overflow:hidden">
+ <div style="display:flex;align-items:center"><span class="tag">Your email · just sent</span><span style="flex:1"></span><span class="pill" id="mlPill" style="background:rgba(57,213,255,.12);color:var(--glow)">● SENDING</span></div>
+ <div id="mlBody">
+  <div class="row" id="mlCard" style="margin-top:14px;padding:12px 14px"><span class="rank" style="width:38px;height:38px"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7" stroke="#39D5FF" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg></span><span><span style="display:block;font-size:19px;font-weight:600">Your quote is ready</span><span class="tag" style="display:block;margin-top:3px">to: new customer</span></span></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px">
+   <div class="mf" id="mfIn" style="height:104px;border-radius:16px;padding:14px;border:1.5px solid rgba(57,213,255,.4);background:rgba(57,213,255,.07)"><span class="tag" style="font-size:12px;color:var(--glow)">Inbox</span><div style="font-size:30px;font-weight:600;margin-top:10px">0 <span style="font-size:16px;color:var(--slate)">new</span></div></div>
+   <div class="mf" id="mfSp" style="height:104px;border-radius:16px;padding:14px;border:1.5px dashed rgba(192,75,216,.5);background:rgba(192,75,216,.06)"><span class="tag" style="font-size:12px;color:var(--lilac)">Spam folder</span><div style="font-size:30px;font-weight:600;margin-top:10px"><span id="mfN">0</span> <span style="font-size:16px;color:var(--slate)">new</span></div></div>
+  </div>
+ </div>
+ <div id="mlFly" class="abs" style="left:0;top:0;width:44px;height:32px;border-radius:8px;background:var(--ivory);box-shadow:0 0 22px rgba(57,213,255,.7);display:grid;place-items:center"><svg width="34" height="24" viewBox="0 0 34 24"><path d="M2 2l15 12L32 2" stroke="#5B3DF5" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg></div>
+ <div id="mlStamp" class="abs stamp" style="left:78px;top:132px">NEVER SEEN</div>
+ <div id="mlGone" class="abs" style="left:20px;right:20px;bottom:14px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:#2b1c47;display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">✕</span>Your quote went to spam<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">no reply</span></div>
+</div>
 <!-- why: big question lens -->
 <div id="p_why" class="abs prop" style="height:340px;display:grid;place-items:center">
  <div id="lens" style="width:250px;height:250px;border-radius:50%;border:2px solid rgba(57,213,255,.6);display:grid;place-items:center;box-shadow:0 0 60px rgba(57,213,255,.25),inset 0 0 50px rgba(91,61,245,.35);background:radial-gradient(circle,rgba(91,61,245,.25),rgba(20,19,31,.6))">
@@ -254,6 +268,24 @@ canvas#flow{position:absolute;inset:0}
   <div class="row nu" style="font-size:16px"><span class="chk"></span>Here’s your next step<span style="flex:1"></span><span class="tag">next day</span></div>
   <b id="nuDot" class="abs" style="left:21px;top:0;width:12px;height:12px;border-radius:50%;background:var(--ivory);box-shadow:0 0 16px var(--glow)"></b>
  </div>
+ <div id="fx_domain" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:10px">Email · sent from</div>
+  <div id="dmOld" style="padding:15px 16px;border-radius:16px;background:rgba(244,243,239,.05);border:1px dashed rgba(220,207,240,.25);font-size:18px;color:var(--slate)">mybusiness2041@freemail</div>
+  <div id="dmNew" class="abs" style="left:0;right:0;top:92px;padding:17px 16px;border-radius:16px;background:#251f55;border:1.5px solid rgba(57,213,255,.55);font-size:23px;font-weight:600;white-space:nowrap">hello@<span id="dmDom" style="color:var(--glow)">yourbusiness.com</span></div>
+  <div id="dmOk" class="abs pill" style="left:0;top:178px;background:rgba(198,244,50,.16);color:var(--lime)">✓ YOUR NAME, YOUR DOMAIN</div>
+ </div>
+ <div id="fx_auth" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:2px">Domain settings · ask for these 3</div>
+  <div class="row au" style="font-size:16px"><span class="chk"></span><b style="width:74px;font-family:JBM;font-weight:500">SPF</b><span style="font-size:15px;color:var(--lilac)">who can send as you</span></div>
+  <div class="row au" style="font-size:16px"><span class="chk"></span><b style="width:74px;font-family:JBM;font-weight:500">DKIM</b><span style="font-size:15px;color:var(--lilac)">signs every email</span></div>
+  <div class="row au" style="font-size:16px"><span class="chk"></span><b style="width:74px;font-family:JBM;font-weight:500">DMARC</b><span style="font-size:15px;color:var(--lilac)">what to do with fakes</span></div>
+ </div>
+ <div id="fx_clean" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:2px">Your email list</div>
+  <div class="row cl" style="font-size:16px"><span class="rank">✓</span>Asked to hear from you<span style="flex:1"></span><span class="tag">keep</span></div>
+  <div class="row cl" style="font-size:16px"><span class="rank">?</span>Addresses that bounce<span style="flex:1"></span><span class="tag">checking</span></div>
+  <div class="row cl" style="font-size:16px"><span class="rank">?</span>People who unsubscribed<span style="flex:1"></span><span class="tag">checking</span></div>
+ </div>
  <div id="fx_cat" class="abs fxb" style="left:20px;right:20px;top:92px">
   <div class="tag" style="margin-bottom:8px">Profile · category + hours</div>
   <div class="row" style="padding:10px 14px;font-size:16px"><span class="tag" style="width:80px">Category</span><span class="pill" id="catChip" style="font-size:14px;background:rgba(244,243,239,.08);color:var(--slate)">Business</span></div>
@@ -339,7 +371,7 @@ function captions(t){
   })})}
 
 /* ---------- prop transport: whip pan in/out with directional blur ---------- */
-const PROPS={fans:'p_fans',offer:'p_fix',biolink:'p_fix',nurture:'p_fix',lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
+const PROPS={mail:'p_mail',domain:'p_fix',mailauth:'p_fix',cleanlist:'p_fix',fans:'p_fans',offer:'p_fix',biolink:'p_fix',nurture:'p_fix',lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
 const ALL=[...new Set(Object.values(PROPS))];
 function spans(){ // contiguous beat ranges that share a prop element
  const r=[];B.forEach((b,i)=>{const id=PROPS[b.prop];if(r.length&&r[r.length-1].id===id)r[r.length-1].end=i;else r.push({id,start:i,end:i})});return r}
@@ -403,8 +435,8 @@ function propScan(t,i){const a=B[i].start,b=B[i].end,u=W(i,'understand');const p
   bar.style.background=lock?'rgba(57,213,255,.55)':(Math.sin(t*30+j*7)>.6?'rgba(192,75,216,.45)':'rgba(244,243,239,.14)');
   bar.style.transform=lock?'none':`translateX(${(Math.sin(t*40+j)*3).toFixed(1)}px)`;q.textContent=lock?'✓':'???';q.style.color=lock?'var(--lime)':'var(--dusk)'});
  const pct=t<u?Math.round(18+12*Math.sin(t*6)):Math.round(mix(30,96,ease(prog(t,u,.5))));$('undPct').textContent=pct+'%';$('undBar').style.width=pct+'%'}
-const FIXNAME={offer:'One clear offer',biolink:'One link',nurture:'Follow-up',reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
-const FXID={offer:'fx_offer',biolink:'fx_bio',nurture:'fx_nurture',reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
+const FIXNAME={domain:'Your own domain',mailauth:'Authentication',cleanlist:'Clean list',offer:'One clear offer',biolink:'One link',nurture:'Follow-up',reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
+const FXID={domain:'fx_domain',mailauth:'fx_auth',cleanlist:'fx_clean',offer:'fx_offer',biolink:'fx_bio',nurture:'fx_nurture',reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
 const FIXES=B.filter(b=>FIXNAME[b.prop]).map((b,k)=>[b.prop,String(k+1).padStart(2,'0'),FIXNAME[b.prop]]);
 // stars + review skeleton cards
 for(let s=0;s<5;s++){$('stars').insertAdjacentHTML('beforeend',`<svg class="star" width="40" height="40" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8z" fill="rgba(244,243,239,.14)"/></svg>`)}
@@ -460,6 +492,31 @@ function propFans(t,i){const b0=nb('fans');const g=B.findIndex((b,k)=>k>b0&&b.pr
  $('fnPill').textContent=x>0?'● LEFT':'● WATCHING';$('fnPill').style.color=x>0?'var(--dusk)':'var(--glow)';
  const e=$('fnGone'),s=spring(t-gh-.12,1.1);e.style.opacity=clamp((t-gh-.12)/.1);e.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px)`}
 const CHK='<svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" stroke="#14131F" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>';
+function propMail(t,i){const b0=nb('mail');const g=B.findIndex((b,k)=>k>b0&&b.prop==='mail');
+ const em=W(b0,'emails'),la=W(b0,'landing'),sp=HIT(b0),sd=g>=0?W(g,'send'):1e9,gh=g>=0?HIT(g):1e9;
+ $('mlCard').style.transform=`translateY(${(Math.sin(t*2.4)*2).toFixed(1)}px) scale(${(1+.05*kick(t-em,.4)+.05*kick(t-sd,.4)).toFixed(3)})`;
+ // the letter hovers between the two folders, then drops into spam
+ const p=inout(prog(t,la,sp-la+.08)),hx=205+120*Math.sin(t*3.2),hy=118+8*Math.sin(t*5);
+ const f=$('mlFly');f.style.transform=`translate(${mix(hx,320,p).toFixed(1)}px,${mix(hy,176,p).toFixed(1)}px) rotate(${(Math.sin(t*4)*8*(1-p)).toFixed(1)}deg) scale(${(1+.35*Math.sin(Math.PI*p)-.25*p).toFixed(3)})`;f.style.opacity=(1-prog(t,sp+.05,.18)).toFixed(2);
+ const on=t>=sp;$('mfN').textContent=on?'1':'0';$('mfN').style.color=on?'var(--dusk)':'var(--ivory)';
+ const s=$('mfSp');s.style.transform=`scale(${(1+.09*kick(t-sp,.45)).toFixed(3)})`;s.style.borderStyle=on?'solid':'dashed';s.style.borderColor=on?'var(--dusk)':'rgba(192,75,216,.5)';s.style.boxShadow=on?`0 0 ${(18+40*kick(t-sp,.6)+6*Math.sin(t*5)).toFixed(0)}px rgba(192,75,216,.45)`:'none';
+ $('mfIn').style.opacity=on?.6:1;$('mfIn').style.transform=`translateY(${(Math.sin(t*2.1+1)*2).toFixed(1)}px)`;
+ const x=t-gh,st=$('mlStamp');st.style.opacity=x<0?0:1;st.style.transform=`rotate(-10deg) scale(${(x<0?3:1+2*Math.exp(-x*14)*Math.cos(x*20)).toFixed(3)})`;
+ $('mlBody').style.filter=x>0?`saturate(${(1-.7*clamp(x/.3)).toFixed(2)}) blur(${(1.5*clamp(x/.3)).toFixed(1)}px)`:'none';
+ const pl=$('mlPill');pl.textContent=x>0?'● IN SPAM':t>=sd?'✓ SENT':'● SENDING';pl.style.color=x>0?'var(--dusk)':'var(--glow)';pl.style.transform=`scale(${(1+.3*kick(t-sd,.4)).toFixed(3)})`;
+ const e=$('mlGone'),q=spring(t-gh-.15,1.1);e.style.opacity=clamp((t-gh-.15)/.1);e.style.transform=`translateY(${(30*(1-q)).toFixed(1)}px)`}
+function fixDomain(t,i){const a=W(i,'send'),c=W(i,'your'),z=HIT(i);
+ const o=$('dmOld'),q=clamp((t-c+.05)/.25);o.style.opacity=(1-.3*q).toFixed(2);o.style.textDecoration=t>=c?'line-through':'none';o.style.transform=`translateX(${(Math.sin(t*7)*3*(1-q)+Math.sin(t*55)*4*kick(t-a,.35)).toFixed(1)}px) scale(${(1-.04*q).toFixed(3)})`;
+ const n=$('dmNew'),s=spring(t-c+.05,1.15);n.style.opacity=clamp((t-c+.05)/.1);n.style.transform=`translateY(${(34*(1-s)+Math.sin(t*2.6)*2).toFixed(1)}px) scale(${(.92+.08*s+.05*kick(t-z,.45)).toFixed(3)})`;n.style.boxShadow=`0 0 ${(12+44*kick(t-z,.6)).toFixed(0)}px rgba(57,213,255,.45)`;
+ const k=$('dmOk');k.style.opacity=clamp((t-z-.1)/.1);k.style.transform=`scale(${(.6+.4*spring(t-z-.1,1.2)).toFixed(3)})`}
+function fixAuth(t,i){const a=W(i,'turn'),z=HIT(i),ms=[a,(a+z)/2,z];
+ Q('#fx_auth .au').forEach((r,j)=>{const on=t>=ms[j];const c=r.querySelector('.chk');c.className='chk'+(on?' on':'');c.innerHTML=on?CHK:'';r.style.opacity=on?1:.55;r.style.borderColor=on?'rgba(198,244,50,.45)':'rgba(244,243,239,.07)';r.style.transform=`translateX(${(Math.sin(t*2.4+j)*2).toFixed(1)}px) scale(${(1+.05*kick(t-ms[j],.35)).toFixed(3)})`;r.style.boxShadow=`0 0 ${(30*kick(t-ms[j],.5)).toFixed(0)}px rgba(198,244,50,.4)`})}
+function fixClean(t,i){const ms=[W(i,'keep'),W(i,'list'),HIT(i)];
+ Q('#fx_clean .cl').forEach((r,j)=>{const on=t>=ms[j],bad=j>0;const ic=r.querySelector('.rank'),tg=r.lastElementChild;const col=bad?'var(--red-light)':'var(--lime)';
+  ic.textContent=on?(bad?'✕':'✓'):'?';ic.style.background=on?(bad?'rgba(242,160,168,.16)':'rgba(198,244,50,.16)'):'rgba(57,213,255,.14)';ic.style.color=on?col:'var(--glow)';
+  tg.textContent=on?(bad?'removed':'keep'):'checking';tg.style.color=on?col:'var(--slate)';
+  const q=bad?ease(prog(t,ms[j],.3)):0;r.style.opacity=(1-.2*q).toFixed(2);r.style.textDecoration=bad&&on?'line-through':'none';r.style.borderColor=!bad&&on?'rgba(198,244,50,.45)':'rgba(244,243,239,.07)';
+  r.style.transform=`translateX(${(Math.sin(t*2.4+j)*2+14*q+Math.sin(t*55)*4*kick(t-ms[j],.3)*(bad?1:0)).toFixed(1)}px) scale(${(1+(bad?-.04*q:.05*kick(t-ms[j],.35))).toFixed(3)})`})}
 function fixOffer(t,i){const a=W(i,'make'),c=W(i,'clear'),z=HIT(i);const P=$('ofPile');
  if(!P.children.length)['Merch','Coaching?','DM me','Collabs','Course soon','Tip jar','Bundles'].forEach(x=>P.insertAdjacentHTML('beforeend',`<span class="pill" style="height:32px;background:rgba(244,243,239,.08);color:var(--slate);font-size:13px">${x}</span>`));
  [...P.children].forEach((e,j)=>{const q=clamp((t-a-.1-j*.03)/.25);e.style.opacity=(1-q).toFixed(2);e.style.transform=`translateY(${(Math.sin(t*7+j*1.3)*3+30*q).toFixed(1)}px) scale(${(1-.3*q).toFixed(3)})`});
@@ -516,6 +573,9 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
  if(kind==='textback'){const m1=B[i].start+.25,m2=W(i,'seconds'),m3=W(i,'automatically');
   [['sms1',m1],['sms2',m2]].forEach(([id,tt])=>{const e=$(id),s=spring(t-tt,1.2);e.style.opacity=clamp((t-tt)/.1);e.style.transform=`translateY(${(20*(1-s)).toFixed(1)}px) scale(${(.9+.1*s).toFixed(3)})`});
   const sec=Math.min(4,Math.max(0,Math.floor((t-m1)*4)));$('smsT').textContent='replied in 00:0'+sec;$('smsT').style.opacity=clamp((t-m3+.1)/.1)}
+ if(kind==='domain')fixDomain(t,i);
+ if(kind==='mailauth')fixAuth(t,i);
+ if(kind==='cleanlist')fixClean(t,i);
  if(kind==='offer')fixOffer(t,i);
  if(kind==='biolink')fixBio(t,i);
  if(kind==='nurture')fixNurture(t,i);
@@ -553,7 +613,7 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
 function propReport(t,i){if(CTA.key){$('ctaKey').textContent=CTA.key;$('ctaKicker').textContent=CTA.kicker;$('gLabel').textContent=CTA.gauge;$('ctaTitle').innerHTML=CTA.title;if(CTA.pill)$('ctaPill').textContent=CTA.pill}
  const s=W(i,CTA.gaugeWord||'sees'),c=W(i,'Comment'),g=HIT(i);$('gArc').setAttribute('stroke-dashoffset',(268*(1-ease(prog(t,s-.2,.9)))).toFixed(0));
  const b=$('ctaBtn');const x=t-c;b.style.transform=`scale(${(x<0?.85:.85+.15*spring(x,1.2)+.06*kick(t-g,.4)+.02*Math.sin(t*6)*(t>g?1:0)).toFixed(3)})`;b.style.boxShadow=`0 0 ${(20+40*kick(t-g,.6)+10*Math.sin(t*5)).toFixed(0)}px rgba(57,213,255,.5)`}
-const RUN={fans:propFans,offer:propFix,biolink:propFix,nurture:propFix,lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
+const RUN={mail:propMail,domain:propFix,mailauth:propFix,cleanlist:propFix,fans:propFans,offer:propFix,biolink:propFix,nurture:propFix,lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
 
 /* ---------- Kai presenter ---------- */
 function pose(p){['Shaka','Build','Point','Shock'].forEach(n=>$('pose'+n).style.display=(n.toLowerCase()===p?'inline':'none'));$('armDownL').style.display=p==='shock'?'none':'inline'}

@@ -68,7 +68,10 @@
   },
   {
    "id": "emails-in-spam",
-   "status": "todo",
+   "status": "scheduled",
+   "date": "2026-12-19",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-19-kai-emails-in-spam",
    "track": "B",
    "keyword": "SCORE",
    "angle": "Your business emails might be landing in spam. Fixes: set up your domain's email authentication, send from your own domain, keep lists clean."

@@ -1,0 +1,14 @@
+{
+ "title": "Emails in Spam v5",
+ "keyword": "SCORE",
+ "cta": {"key": "SCORE", "kicker": "LUXT · Scorecard", "gauge": "SYSTEM GAPS", "title": "Free Systems<br>Readiness Scorecard", "gaugeWord": "slipping"},
+ "beats": [
+  {"id":"hook",    "text":"Are your emails landing in spam?", "prop":"mail", "pose":"point", "accent":"spam"},
+  {"id":"problem", "text":"You hit send. Your customer never sees it.", "prop":"mail", "pose":"shock", "accent":"never"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: send from your own domain.", "prop":"domain", "pose":"build", "accent":"domain"},
+  {"id":"fix2",    "text":"Fix two: turn on email authentication.", "prop":"mailauth", "pose":"build", "accent":"authentication"},
+  {"id":"fix3",    "text":"Fix three: keep your email list clean.", "prop":"cleanlist", "pose":"build", "accent":"clean"},
+  {"id":"cta",     "text":"What else is slipping through? Comment SCORE for your free Scorecard.", "prop":"report", "pose":"shaka", "accent":"SCORE"}
+ ]
+}

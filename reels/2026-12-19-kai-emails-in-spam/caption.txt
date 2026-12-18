@@ -1,0 +1,12 @@
+Are your emails landing in spam? You hit send, and your customer never sees it. 🤙
+
+3 email fixes that help (save this):
+1. Send from your own domain, not a free address.
+2. Turn on email authentication: SPF, DKIM and DMARC. Your email or domain provider can walk you through it.
+3. Keep your list clean: remove bounced addresses and anyone who unsubscribed.
+
+Send this to an owner who's still waiting on a reply to a quote.
+
+Comment SCORE and we'll send you the free LUXT Systems Readiness Scorecard: see what in your business to fix first. Plain answers. No pitch.
+
+#LUXT #SmallBusinessTips #EmailTips #SmallBusinessOwner #LocalBusiness #BusinessSystems
