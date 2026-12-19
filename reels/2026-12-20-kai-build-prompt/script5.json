@@ -1,0 +1,14 @@
+{
+ "title": "Build Prompt v5",
+ "keyword": "BUILD",
+ "cta": {"key": "BUILD", "kicker": "LUXT · Free lesson", "gauge": "YOUR BRIEF", "title": "Free Build<br>with AI lesson", "gaugeWord": "full"},
+ "beats": [
+  {"id":"hook",    "text":"Still asking AI questions?", "prop":"ask", "pose":"point", "accent":"questions"},
+  {"id":"problem", "text":"You type one line. You get something generic.", "prop":"ask", "pose":"shock", "accent":"generic"},
+  {"id":"fix",     "text":"Builders write a brief, brah.", "prop":"whip", "pose":"shaka", "accent":"brief"},
+  {"id":"fix1",    "text":"Fix one: give it context, input and one task.", "prop":"briefctx", "pose":"build", "accent":"context"},
+  {"id":"fix2",    "text":"Fix two: say what done looks like.", "prop":"briefdone", "pose":"build", "accent":"done"},
+  {"id":"fix3",    "text":"Fix three: list the checks it has to pass.", "prop":"briefchk", "pose":"build", "accent":"checks"},
+  {"id":"cta",     "text":"Want the full lesson? Comment BUILD and it's yours, free.", "prop":"report", "pose":"shaka", "accent":"BUILD"}
+ ]
+}

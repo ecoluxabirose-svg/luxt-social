@@ -78,7 +78,11 @@
   },
   {
    "id": "build-prompt",
-   "status": "todo",
+   "status": "scheduled",
+   "date": "2026-12-20",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-20-kai-build-prompt",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)",
    "track": "E",
    "keyword": "BUILD",
    "angle": "Builders don't type a question, they write a brief: context, input, task, what done looks like, checks."
