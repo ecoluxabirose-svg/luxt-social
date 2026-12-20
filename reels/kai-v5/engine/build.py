@@ -149,7 +149,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{pre}.wav", "-i", os.path
                 "-filter_complex", fc, "-map", "[a]", "-t", f"{total:.3f}", "-c:a", "pcm_f32le", mixwav], check=True)
 e = subprocess.run(["ffmpeg", "-i", mixwav, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
 gain = -14.0 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
-master = f"volume={gain:.2f}dB,alimiter=limit=0.82:attack=3:release=60:level=disabled,afade=t=out:st={total - .35:.2f}:d=0.35"
+master = f"volume={gain:.2f}dB,aresample=192000,alimiter=limit=0.82:attack=3:release=60:level=disabled,aresample=48000,afade=t=out:st={total - .35:.2f}:d=0.35"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(HERE, "frames/f%05d.jpg"), "-i", mixwav,
                 "-af", master, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
                 "-vf", "scale=1080:1920:flags=lanczos", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{total:.3f}", "-movflags", "+faststart", out], check=True)

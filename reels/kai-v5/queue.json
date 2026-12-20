@@ -89,10 +89,14 @@
   },
   {
    "id": "booking",
-   "status": "todo",
+   "status": "scheduled",
    "track": "B",
    "keyword": "SCORE",
-   "angle": "Phone tag is losing you jobs. Fixes: a booking link everywhere, reminders that go out on their own, reschedules without a call."
+   "angle": "Phone tag is losing you jobs. Fixes: a booking link everywhere, reminders that go out on their own, reschedules without a call.",
+   "date": "2026-12-21",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-21-kai-booking",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "sales-first-30",

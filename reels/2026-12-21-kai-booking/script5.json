@@ -1,0 +1,14 @@
+{
+ "title": "Booking v5",
+ "keyword": "SCORE",
+ "cta": {"key": "SCORE", "kicker": "LUXT · Scorecard", "gauge": "SYSTEM GAPS", "title": "Free Systems<br>Readiness Scorecard", "gaugeWord": "slipping"},
+ "beats": [
+  {"id":"hook",    "text":"Still playing phone tag?", "prop":"tag", "pose":"point", "accent":"tag"},
+  {"id":"problem", "text":"You call back, they're busy, and they book somebody else.", "prop":"tag", "pose":"shock", "accent":"else"},
+  {"id":"fix",     "text":"Let them book themselves, brah.", "prop":"whip", "pose":"shaka", "accent":"themselves"},
+  {"id":"fix1",    "text":"Fix one: put your booking link everywhere.", "prop":"booklink", "pose":"build", "accent":"everywhere"},
+  {"id":"fix2",    "text":"Fix two: reminders go out on their own.", "prop":"reminders", "pose":"build", "accent":"own"},
+  {"id":"fix3",    "text":"Fix three: let them reschedule without a call.", "prop":"reschedule", "pose":"build", "accent":"reschedule"},
+  {"id":"cta",     "text":"Where else are jobs slipping? Comment SCORE for your free Scorecard.", "prop":"report", "pose":"shaka", "accent":"SCORE"}
+ ]
+}
