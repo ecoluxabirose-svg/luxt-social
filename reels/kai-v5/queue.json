@@ -100,10 +100,14 @@
   },
   {
    "id": "sales-first-30",
-   "status": "todo",
+   "status": "scheduled",
    "track": "S",
    "keyword": "SALES",
-   "angle": "How pros open a call: ask for 30 seconds, one question then pause, agree with 'not now' and ask one more question."
+   "angle": "How pros open a call: ask for 30 seconds, one question then pause, agree with 'not now' and ask one more question.",
+   "date": "2026-12-22",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-22-kai-sales-first-30",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "blueprint-first",

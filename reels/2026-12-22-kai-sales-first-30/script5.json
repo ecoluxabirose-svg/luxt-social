@@ -1,0 +1,14 @@
+{
+ "title": "Sales First 30 v5",
+ "keyword": "SALES",
+ "cta": {"key": "SALES", "kicker": "LUXT · Free guide", "gauge": "YOUR OPENER", "title": "Free Setter<br>Starter guide", "gaugeWord": "opener"},
+ "beats": [
+  {"id":"hook",    "text":"Your sales calls die at hello?", "prop":"dial", "pose":"point", "accent":"hello"},
+  {"id":"problem", "text":"You launch into the pitch, and they hang up.", "prop":"dial", "pose":"shock", "accent":"hang"},
+  {"id":"fix",     "text":"Pros open different, brah.", "prop":"whip", "pose":"shaka", "accent":"different"},
+  {"id":"fix1",    "text":"Fix one: ask for thirty seconds.", "prop":"permission", "pose":"build", "accent":"thirty"},
+  {"id":"fix2",    "text":"Fix two: ask one question, then pause.", "prop":"pause", "pose":"build", "accent":"pause"},
+  {"id":"fix3",    "text":"Fix three: agree with not now, then ask one more.", "prop":"notnow", "pose":"build", "accent":"agree"},
+  {"id":"cta",     "text":"Want the full opener? Comment SALES for the free Setter Starter guide.", "prop":"report", "pose":"shaka", "accent":"SALES"}
+ ]
+}

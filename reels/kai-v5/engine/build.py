@@ -115,7 +115,8 @@ async def capture():
         await pg.add_init_script(f"window.TL={json.dumps({'beats': beats, 'cta': S.get('cta', {})})};window.AMP={json.dumps([round(v, 3) for v in amp])};")
         await pg.goto("file://" + page); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(400)
         n = int(total * FPS)
-        for i in range(n):
+        only = [int(v) for v in os.environ.get("REFRAMES", "").split(",") if v.strip()]  # re-capture glitched frames only
+        for i in (only or range(n)):
             await pg.evaluate(f"render({i / FPS})")
             await pg.screenshot(path=os.path.join(HERE, f"frames/f{i:05d}.jpg"), type="jpeg", quality=90, clip={"x": 0, "y": 0, "width": 540, "height": 960})
         await b.close()
@@ -135,6 +136,8 @@ if os.environ.get("STILLS"):
     asyncio.run(stills([float(v) for v in os.environ["STILLS"].split(",")])); sys.exit()
 if os.environ.get("AUDIO_ONLY") and os.path.exists(os.path.join(HERE, "frames/f00000.jpg")):
     print("AUDIO_ONLY: reusing frames")
+elif os.environ.get("REFRAMES") and os.path.exists(os.path.join(HERE, "frames/f00000.jpg")):
+    print("REFRAMES: re-capturing", os.environ["REFRAMES"]); asyncio.run(capture())
 else:
     subprocess.run(["rm", "-rf", os.path.join(HERE, "frames")])
     asyncio.run(capture())
