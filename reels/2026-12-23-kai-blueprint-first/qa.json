@@ -1,0 +1,17 @@
+{
+ "frames_moving_pct": 86.4,
+ "longest_still_s": 0.47,
+ "motion_energy_mean": 1.58,
+ "lufs": -14.2,
+ "true_peak_dbtp": -1.4,
+ "gates": {
+  "motion \u226575%": "PASS",
+  "no still >1.2s": "PASS",
+  "loudness \u221214\u00b11": "PASS",
+  "true peak \u2264 \u22121": "PASS"
+ },
+ "voice_1_4khz_pct": 12.1,
+ "voice_centroid_hz": 947,
+ "duration_s": 15.55,
+ "engine": "luxt-kai-reels v5.3 + kai-v5 engine; new props apps, mapflow, gaps, order"
+}

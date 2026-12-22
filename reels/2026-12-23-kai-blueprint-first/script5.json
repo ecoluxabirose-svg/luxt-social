@@ -1,0 +1,14 @@
+{
+ "title": "Blueprint First v5",
+ "keyword": "BLUEPRINT",
+ "cta": {"key": "BLUEPRINT", "kicker": "LUXT · Blueprint", "gauge": "MAP THE WORK", "title": "See how<br>Blueprint works", "gaugeWord": "map", "pill": "HOW IT WORKS"},
+ "beats": [
+  {"id":"hook",    "text":"Bought another app nobody uses?", "prop":"apps", "pose":"point", "accent":"nobody"},
+  {"id":"problem", "text":"Software can't fix work you never mapped.", "prop":"apps", "pose":"shock", "accent":"mapped"},
+  {"id":"fix",     "text":"Map it first, brah.", "prop":"whip", "pose":"shaka", "accent":"first"},
+  {"id":"fix1",    "text":"Fix one: map how the work really flows.", "prop":"mapflow", "pose":"build", "accent":"flows"},
+  {"id":"fix2",    "text":"Fix two: find the real gaps.", "prop":"gaps", "pose":"build", "accent":"gaps"},
+  {"id":"fix3",    "text":"Fix three: build in the right order.", "prop":"order", "pose":"build", "accent":"order"},
+  {"id":"cta",     "text":"Want a map for yours? Comment BLUEPRINT to see how it works.", "prop":"report", "pose":"shaka", "accent":"BLUEPRINT"}
+ ]
+}
