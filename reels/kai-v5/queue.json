@@ -111,13 +111,14 @@
   },
   {
    "id": "blueprint-first",
-   "status": "scheduled",
+   "status": "posted",
    "track": "B",
    "keyword": "BLUEPRINT",
    "angle": "Don't buy software before you map the work. Blueprint: map the workflow, find the real gaps, then build in the right order.",
    "date": "2026-12-23",
    "slot": "09:40 HST",
-   "folder": "reels/2026-12-23-kai-blueprint-first"
+   "folder": "reels/2026-12-23-kai-blueprint-first",
+   "permalink": "https://www.instagram.com/reel/DhTxPA8uY75/"
   },
   {
    "id": "creator-launch",
