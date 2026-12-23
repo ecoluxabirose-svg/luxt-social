@@ -143,6 +143,17 @@ canvas#flow{position:absolute;inset:0}
  <div id="fnStamp" class="abs stamp" style="left:148px;top:112px">GONE</div>
  <div id="fnGone" class="abs" style="left:20px;right:20px;bottom:14px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:#2b1c47;display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">↑</span>On to the next video<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">no next step</span></div>
 </div>
+<!-- launch: launch day goes live, and nobody asked for it -->
+<div id="p_launch" class="abs prop glass" style="padding:18px 20px 20px;height:330px;overflow:hidden">
+ <div style="display:flex;align-items:center"><span class="tag">Your launch · today</span><span style="flex:1"></span><span class="pill" id="lnPill" style="background:rgba(57,213,255,.12);color:var(--glow)">● COUNTDOWN</span></div>
+ <div id="lnBody">
+  <div style="display:flex;align-items:center;gap:14px;margin-top:14px"><div id="lnArt" style="width:74px;height:74px;border-radius:18px;background:linear-gradient(135deg,var(--iris),var(--glow) 60%,var(--dusk));display:grid;place-items:center"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 3c3 2 5 6 4 10l-2 3h-4l-2-3c-1-4 1-8 4-10zM10 16l-2 4 3-1M14 16l2 4-3-1" stroke="#F4F3EF" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg></div>
+   <div><div style="font-size:21px;font-weight:600">Your new course</div><div id="lnT" style="font-family:JBM;font-size:22px;color:var(--glow);margin-top:6px">00:00:03</div></div></div>
+  <div id="lnRows" style="margin-top:10px"></div>
+ </div>
+ <div id="lnStamp" class="abs stamp" style="left:56px;top:122px;font-size:32px;white-space:nowrap">NOBODY ASKED</div>
+ <div id="lnGone" class="abs" style="left:20px;right:20px;bottom:14px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:#2b1c47;display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">✕</span>Launched to silence<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">no buyers</span></div>
+</div>
 <!-- mail: a sent email that lands in the spam folder -->
 <div id="p_mail" class="abs prop glass" style="padding:18px 20px 20px;height:330px;overflow:hidden">
  <div style="display:flex;align-items:center"><span class="tag">Your email · just sent</span><span style="flex:1"></span><span class="pill" id="mlPill" style="background:rgba(57,213,255,.12);color:var(--glow)">● SENDING</span></div>
@@ -305,6 +316,27 @@ canvas#flow{position:absolute;inset:0}
   <div class="row nu" style="font-size:16px"><span class="chk"></span>Welcome message<span style="flex:1"></span><span class="tag">same day</span></div>
   <div class="row nu" style="font-size:16px"><span class="chk"></span>Here’s your next step<span style="flex:1"></span><span class="tag">next day</span></div>
   <b id="nuDot" class="abs" style="left:21px;top:0;width:12px;height:12px;border-radius:50%;background:var(--ivory);box-shadow:0 0 16px var(--glow)"></b>
+ </div>
+ <div id="fx_asked" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:6px">Your DMs · this month</div>
+  <div id="akdRows"></div>
+  <div id="akdCard" class="abs" style="left:0;right:0;top:66px;padding:16px 18px;border-radius:18px;border:1.5px solid rgba(57,213,255,.55);background:#251f55"><div class="tag" style="color:var(--glow)">Your offer</div><div style="font-size:24px;font-weight:600;margin-top:6px">The guide they asked for</div><div style="font-size:15px;color:var(--lilac);margin-top:4px">Built from their own questions</div></div>
+  <div id="akdOk" class="abs pill" style="left:0;top:196px;background:rgba(198,244,50,.16);color:var(--lime)">✓ THEY ASKED FIRST</div>
+ </div>
+ <div id="fx_own" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div id="owPage" style="padding:12px 14px;border-radius:16px;border:1.5px solid rgba(57,213,255,.45);background:rgba(57,213,255,.06)">
+   <div style="display:flex;gap:6px;align-items:center"><b style="width:9px;height:9px;border-radius:50%;background:var(--slate)"></b><b style="width:9px;height:9px;border-radius:50%;background:var(--slate)"></b><span class="tag" style="margin-left:8px;color:var(--glow)">yourname.com</span></div>
+   <div style="font-size:21px;font-weight:600;margin-top:10px">Get it first</div>
+   <div style="display:flex;gap:8px;margin-top:10px"><div style="flex:1;height:38px;border-radius:12px;background:rgba(244,243,239,.07);border:1px solid rgba(244,243,239,.12)"></div><div id="owBtn" style="padding:9px 16px;border-radius:999px;background:linear-gradient(90deg,var(--glow),var(--iris));color:var(--graphite);font-weight:700;font-size:16px">Join →</div></div>
+  </div>
+  <div id="owRows" style="margin-top:6px"></div>
+  <div id="owOk" class="abs pill" style="left:0;top:206px;background:rgba(198,244,50,.16);color:var(--lime)">✓ YOURS · NOT RENTED</div>
+ </div>
+ <div id="fx_warm" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:2px">Launch order</div>
+  <div class="row wm" style="font-size:17px;padding:12px 14px"><span class="rank" style="width:32px;height:32px">1</span>Your list + DMs<span style="flex:1"></span><span class="tag">—</span></div>
+  <div class="row wm" style="font-size:17px;padding:12px 14px"><span class="rank" style="width:32px;height:32px">2</span>Early buyers' questions<span style="flex:1"></span><span class="tag">—</span></div>
+  <div class="row wm" style="font-size:17px;padding:12px 14px"><span class="rank" style="width:32px;height:32px">3</span>Paid ads<span style="flex:1"></span><span class="tag">—</span></div>
  </div>
  <div id="fx_domain" class="abs fxb" style="left:20px;right:20px;top:92px">
   <div class="tag" style="margin-bottom:10px">Email · sent from</div>
@@ -483,7 +515,7 @@ function captions(t){
   })})}
 
 /* ---------- prop transport: whip pan in/out with directional blur ---------- */
-const PROPS={apps:'p_apps',mapflow:'p_fix',gaps:'p_fix',order:'p_fix',dial:'p_dial',permission:'p_fix',pause:'p_fix',notnow:'p_fix',tag:'p_tag',booklink:'p_fix',reminders:'p_fix',reschedule:'p_fix',ask:'p_ask',briefctx:'p_fix',briefdone:'p_fix',briefchk:'p_fix',mail:'p_mail',domain:'p_fix',mailauth:'p_fix',cleanlist:'p_fix',fans:'p_fans',offer:'p_fix',biolink:'p_fix',nurture:'p_fix',lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
+const PROPS={launch:'p_launch',asked:'p_fix',ownlist:'p_fix',warmfirst:'p_fix',apps:'p_apps',mapflow:'p_fix',gaps:'p_fix',order:'p_fix',dial:'p_dial',permission:'p_fix',pause:'p_fix',notnow:'p_fix',tag:'p_tag',booklink:'p_fix',reminders:'p_fix',reschedule:'p_fix',ask:'p_ask',briefctx:'p_fix',briefdone:'p_fix',briefchk:'p_fix',mail:'p_mail',domain:'p_fix',mailauth:'p_fix',cleanlist:'p_fix',fans:'p_fans',offer:'p_fix',biolink:'p_fix',nurture:'p_fix',lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
 const ALL=[...new Set(Object.values(PROPS))];
 function spans(){ // contiguous beat ranges that share a prop element
  const r=[];B.forEach((b,i)=>{const id=PROPS[b.prop];if(r.length&&r[r.length-1].id===id)r[r.length-1].end=i;else r.push({id,start:i,end:i})});return r}
@@ -547,8 +579,8 @@ function propScan(t,i){const a=B[i].start,b=B[i].end,u=W(i,'understand');const p
   bar.style.background=lock?'rgba(57,213,255,.55)':(Math.sin(t*30+j*7)>.6?'rgba(192,75,216,.45)':'rgba(244,243,239,.14)');
   bar.style.transform=lock?'none':`translateX(${(Math.sin(t*40+j)*3).toFixed(1)}px)`;q.textContent=lock?'✓':'???';q.style.color=lock?'var(--lime)':'var(--dusk)'});
  const pct=t<u?Math.round(18+12*Math.sin(t*6)):Math.round(mix(30,96,ease(prog(t,u,.5))));$('undPct').textContent=pct+'%';$('undBar').style.width=pct+'%'}
-const FIXNAME={mapflow:'Map the work',gaps:'Find the real gaps',order:'Build in order',permission:'Ask for 30 seconds',pause:'One question · pause',notnow:'Agree · ask one more',booklink:'Booking link',reminders:'Auto reminders',reschedule:'Easy reschedule',briefctx:'Context + input + task',briefdone:'What done looks like',briefchk:'Checks',domain:'Your own domain',mailauth:'Authentication',cleanlist:'Clean list',offer:'One clear offer',biolink:'One link',nurture:'Follow-up',reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
-const FXID={mapflow:'fx_map',gaps:'fx_gaps',order:'fx_order',permission:'fx_perm',pause:'fx_pause',notnow:'fx_notnow',booklink:'fx_blink',reminders:'fx_remind',reschedule:'fx_resch',briefctx:'fx_bctx',briefdone:'fx_bdone',briefchk:'fx_bchk',domain:'fx_domain',mailauth:'fx_auth',cleanlist:'fx_clean',offer:'fx_offer',biolink:'fx_bio',nurture:'fx_nurture',reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
+const FIXNAME={asked:'Sell what they ask for',ownlist:'A page + list you own',warmfirst:'Your people first',mapflow:'Map the work',gaps:'Find the real gaps',order:'Build in order',permission:'Ask for 30 seconds',pause:'One question · pause',notnow:'Agree · ask one more',booklink:'Booking link',reminders:'Auto reminders',reschedule:'Easy reschedule',briefctx:'Context + input + task',briefdone:'What done looks like',briefchk:'Checks',domain:'Your own domain',mailauth:'Authentication',cleanlist:'Clean list',offer:'One clear offer',biolink:'One link',nurture:'Follow-up',reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
+const FXID={asked:'fx_asked',ownlist:'fx_own',warmfirst:'fx_warm',mapflow:'fx_map',gaps:'fx_gaps',order:'fx_order',permission:'fx_perm',pause:'fx_pause',notnow:'fx_notnow',booklink:'fx_blink',reminders:'fx_remind',reschedule:'fx_resch',briefctx:'fx_bctx',briefdone:'fx_bdone',briefchk:'fx_bchk',domain:'fx_domain',mailauth:'fx_auth',cleanlist:'fx_clean',offer:'fx_offer',biolink:'fx_bio',nurture:'fx_nurture',reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
 const FIXES=B.filter(b=>FIXNAME[b.prop]).map((b,k)=>[b.prop,String(k+1).padStart(2,'0'),FIXNAME[b.prop]]);
 // stars + review skeleton cards
 for(let s=0;s<5;s++){$('stars').insertAdjacentHTML('beforeend',`<svg class="star" width="40" height="40" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8z" fill="rgba(244,243,239,.14)"/></svg>`)}
@@ -786,6 +818,44 @@ function fixOrder(t,i){const R=$('odRows');if(!R.children.length)OD.forEach((x,j
  Q('#odRows .od').forEach((r,j)=>{const tt=ms[j]-.08,on=t>=tt,s=spring(t-tt,1.15),c=r.querySelector('.chk');r.style.opacity=on?1:0;
   r.style.transform=`translateX(${(80*(1-s)).toFixed(1)}px) scale(${(1+.05*kick(t-tt,.35)).toFixed(3)})`;c.className='chk'+(t>=tt+.2?' on':'');c.innerHTML=t>=tt+.2?CHK:'';
   r.style.borderColor=on?(j===2?'rgba(57,213,255,.55)':'rgba(198,244,50,.45)'):'rgba(244,243,239,.07)';r.style.boxShadow=`0 0 ${(34*kick(t-tt,.5)).toFixed(0)}px rgba(${j===2?'57,213,255':'198,244,50'},.4)`})}
+const LN=[['Built it','done'],['Launched it','live'],['Anyone asked for it?','…']];
+function propLaunch(t,i){const b0=nb('launch');const g=B.findIndex((b,k)=>k>b0&&b.prop==='launch');
+ const R=$('lnRows');if(!R.children.length)LN.forEach(([n,st])=>R.insertAdjacentHTML('beforeend',`<div class="row ln" style="margin-top:7px;padding:9px 14px;font-size:16px"><span class="rank" style="width:28px;height:28px">·</span><span>${n}</span><span style="flex:1"></span><span class="tag">${st}</span></div>`));
+ const la=W(b0,'launch'),sk=HIT(b0),bu=g>=0?W(g,'built'):1e9,lu=g>=0?W(g,'launched'):1e9,gh=g>=0?HIT(g):1e9;const ms=[bu,lu,gh];
+ const left=Math.max(0,3-Math.floor(Math.max(0,t)*1.6));const live=t>=lu;
+ $('lnT').textContent=live?'LIVE NOW':'00:00:0'+left;$('lnT').style.color=t>=gh?'var(--red-light)':live?'var(--lime)':'var(--glow)';
+ $('lnT').style.transform=`scale(${(1+.25*kick(t-sk,.4)+.2*kick(t-lu,.4)).toFixed(3)})`;$('lnT').style.transformOrigin='left center';
+ $('lnArt').style.transform=`rotate(${(Math.sin(t*2.2)*4).toFixed(1)}deg) scale(${(1+.12*kick(t-la,.4)+.1*kick(t-sk,.4)).toFixed(3)})`;
+ Q('#lnRows .ln').forEach((r,j)=>{const on=t>=ms[j],bad=j===2&&on,ic=r.querySelector('.rank'),tg=r.lastElementChild;
+  ic.textContent=on?(bad?'✕':'✓'):'·';ic.style.background=bad?'rgba(242,160,168,.16)':on?'rgba(198,244,50,.16)':'rgba(244,243,239,.06)';ic.style.color=bad?'var(--red-light)':on?'var(--lime)':'var(--slate)';
+  tg.textContent=bad?'nobody':on?LN[j][1]:'…';tg.style.color=bad?'var(--red-light)':on?'var(--lime)':'var(--slate)';
+  r.style.borderColor=bad?'rgba(242,160,168,.45)':on?'rgba(198,244,50,.35)':'rgba(244,243,239,.07)';
+  r.style.transform=`translateX(${(Math.sin(t*2.4+j)*2+(bad?Math.sin(t*55)*5*kick(t-gh,.45):0)).toFixed(1)}px) scale(${(1+.05*kick(t-ms[j],.35)).toFixed(3)})`});
+ const last=Math.max(-1,la,sk,...ms.filter(m=>t>=m));
+ $('p_launch').style.boxShadow=`0 30px 60px rgba(0,0,0,.45),0 0 ${(10+50*kick(t-last,.5)).toFixed(0)}px rgba(${t>=gh?'242,160,168':'57,213,255'},${(.15+.3*kick(t-last,.5)).toFixed(2)})`;
+ const x=t-gh,off=clamp(x/.3),st=$('lnStamp');st.style.opacity=x<0?0:1;st.style.transform=`rotate(-10deg) scale(${(x<0?3:1+2*Math.exp(-x*14)*Math.cos(x*20)).toFixed(3)})`;
+ $('lnBody').style.filter=x>0?`saturate(${(1-.7*off).toFixed(2)}) blur(${(1.5*off).toFixed(1)}px)`:'none';
+ const pl=$('lnPill');pl.textContent=x>0?'● SILENCE':live?'● LIVE':'● COUNTDOWN';pl.style.color=x>0?'var(--dusk)':live?'var(--lime)':'var(--glow)';
+ const e=$('lnGone'),s=spring(t-gh-.12,1.1);e.style.opacity=clamp((t-gh-.12)/.1);e.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px)`}
+const AQ=['How do you plan your week?','Can you show me that?','Do you have a guide?'];
+function fixAsked(t,i){const R=$('akdRows');if(!R.children.length)AQ.forEach(x=>R.insertAdjacentHTML('beforeend',`<div class="aq" style="display:inline-block;margin:0 0 7px;padding:9px 14px;border-radius:16px 16px 16px 4px;background:rgba(244,243,239,.09);border:1px solid rgba(244,243,239,.12);font-size:15px">${x}</div><br>`));
+ const ms=[W(i,'sell'),W(i,'people'),W(i,'already')],z=HIT(i);
+ Q('#akdRows .aq').forEach((e,j)=>{const tt=ms[j]-.05,s=spring(t-tt,1.2),q=ease(prog(t,z-.05,.3));e.style.opacity=(clamp((t-tt)/.1)*(1-.85*q)).toFixed(2);
+  e.style.transform=`translate(${(-40*(1-s)+Math.sin(t*3+j)*2).toFixed(1)}px,${(-40*q*j).toFixed(1)}px) scale(${(1-.2*q+.05*kick(t-tt,.35)).toFixed(3)})`});
+ const o=$('akdCard'),s=spring(t-z,1.1);o.style.opacity=clamp((t-z)/.1);o.style.transform=`translateY(${(34*(1-s)+Math.sin(t*2.6)*2).toFixed(1)}px) scale(${(.92+.08*s+.05*kick(t-z,.45)).toFixed(3)})`;o.style.boxShadow=`0 0 ${(12+44*kick(t-z,.6)).toFixed(0)}px rgba(57,213,255,.45)`;
+ const k=$('akdOk');k.style.opacity=clamp((t-z-.15)/.1);k.style.transform=`scale(${(.6+.4*spring(t-z-.15,1.2)).toFixed(3)})`}
+function fixOwn(t,i){const R=$('owRows');if(!R.children.length)['New signup','New signup','New signup'].forEach((x,j)=>R.insertAdjacentHTML('beforeend',`<div class="row ow" style="margin-top:6px;padding:7px 12px;font-size:14px"><span class="chk"></span>${x}<span style="flex:1"></span><span class="tag">your list</span></div>`));
+ const pg=W(i,'simple'),ls=W(i,'list'),z=HIT(i);const P=$('owPage'),s=spring(t-pg+.1,1.1);P.style.opacity=clamp((t-pg+.1)/.1);P.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px) scale(${(.94+.06*s).toFixed(3)})`;
+ $('owBtn').style.transform=`scale(${(1+.12*kick(t-ls,.4)+.03*Math.sin(t*6)).toFixed(3)})`;$('owBtn').style.boxShadow=`0 0 ${(10+30*kick(t-ls,.5)).toFixed(0)}px rgba(57,213,255,.5)`;
+ Q('#owRows .ow').forEach((r,j)=>{const tt=ls+j*.16,on=t>=tt,c=r.querySelector('.chk');r.style.opacity=clamp((t-tt)/.1);c.className='chk'+(on?' on':'');c.innerHTML=on?CHK:'';r.style.transform=`translateY(${(-16*(1-spring(t-tt,1.2))).toFixed(1)}px) scale(${(1+.05*kick(t-tt,.35)).toFixed(3)})`;r.style.borderColor=t>=z?'rgba(198,244,50,.45)':'rgba(244,243,239,.07)'});
+ const k=$('owOk');k.style.opacity=clamp((t-z)/.1);k.style.transform=`scale(${(.6+.4*spring(t-z,1.2)).toFixed(3)})`}
+function fixWarm(t,i){const ms=[W(i,'sell'),W(i,'people'),HIT(i),W(i,'ads')];const tm=[ms[1],ms[2],ms[3]];
+ Q('#fx_warm .wm').forEach((r,j)=>{const on=t>=tm[j]-.05,late=j===2,ic=r.querySelector('.rank'),tg=r.lastElementChild,col=late?'var(--slate)':'var(--lime)';
+  tg.textContent=on?(late?'later':(j===0?'first':'next')):'—';tg.style.color=on?col:'var(--slate)';
+  ic.style.background=on&&!late?'rgba(198,244,50,.18)':'rgba(244,243,239,.06)';ic.style.color=on&&!late?'var(--lime)':'var(--slate)';
+  r.style.opacity=late&&on?(1-.45*clamp((t-tm[j])/.3)).toFixed(2):on?1:.5;r.style.borderColor=on&&!late?'rgba(198,244,50,.45)':'rgba(244,243,239,.07)';
+  r.style.transform=`translateX(${(Math.sin(t*2.4+j)*2+(late&&on?18*ease(prog(t,tm[j],.3)):0)).toFixed(1)}px) scale(${(1+(late?-.03*clamp((t-tm[j])/.3):.05*kick(t-tm[j],.35))).toFixed(3)})`;r.style.boxShadow=!late?`0 0 ${(30*kick(t-tm[j],.5)).toFixed(0)}px rgba(198,244,50,.4)`:'none'});
+ Q('#fx_warm .wm')[0].style.outline=t>=ms[0]?`${(2*kick(t-ms[0],.5)).toFixed(1)}px solid rgba(57,213,255,.6)`:'none'}
 function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kind);
  $('fixNo').textContent='FIX '+FIXES[k][1];$('fixName').textContent=FIXES[k][2];
  const a=B[i].start; const fd=Q('.fd');fd.forEach((d,j)=>d.style.display=j<FIXES.length?'block':'none');fd.forEach((d,j)=>d.style.background=j<k?'var(--lime)':j===k?`linear-gradient(90deg,var(--lime) ${100*ease(prog(t,a,B[i].end-a))}%,rgba(244,243,239,.14) 0)`:'rgba(244,243,239,.14)');
@@ -817,6 +887,9 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
  if(kind==='domain')fixDomain(t,i);
  if(kind==='mailauth')fixAuth(t,i);
  if(kind==='cleanlist')fixClean(t,i);
+ if(kind==='asked')fixAsked(t,i);
+ if(kind==='ownlist')fixOwn(t,i);
+ if(kind==='warmfirst')fixWarm(t,i);
  if(kind==='offer')fixOffer(t,i);
  if(kind==='biolink')fixBio(t,i);
  if(kind==='nurture')fixNurture(t,i);
@@ -854,7 +927,7 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
 function propReport(t,i){if(CTA.key){$('ctaKey').textContent=CTA.key;$('ctaKicker').textContent=CTA.kicker;$('gLabel').textContent=CTA.gauge;$('ctaTitle').innerHTML=CTA.title;if(CTA.pill)$('ctaPill').textContent=CTA.pill}
  const s=W(i,CTA.gaugeWord||'sees'),c=W(i,'Comment'),g=HIT(i);$('gArc').setAttribute('stroke-dashoffset',(268*(1-ease(prog(t,s-.2,.9)))).toFixed(0));
  const b=$('ctaBtn');const x=t-c;b.style.transform=`scale(${(x<0?.85:.85+.15*spring(x,1.2)+.06*kick(t-g,.4)+.02*Math.sin(t*6)*(t>g?1:0)).toFixed(3)})`;b.style.boxShadow=`0 0 ${(20+40*kick(t-g,.6)+10*Math.sin(t*5)).toFixed(0)}px rgba(57,213,255,.5)`}
-const RUN={apps:propApps,mapflow:propFix,gaps:propFix,order:propFix,dial:propDial,permission:propFix,pause:propFix,notnow:propFix,tag:propTag,booklink:propFix,reminders:propFix,reschedule:propFix,ask:propAsk,briefctx:propFix,briefdone:propFix,briefchk:propFix,mail:propMail,domain:propFix,mailauth:propFix,cleanlist:propFix,fans:propFans,offer:propFix,biolink:propFix,nurture:propFix,lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
+const RUN={launch:propLaunch,asked:propFix,ownlist:propFix,warmfirst:propFix,apps:propApps,mapflow:propFix,gaps:propFix,order:propFix,dial:propDial,permission:propFix,pause:propFix,notnow:propFix,tag:propTag,booklink:propFix,reminders:propFix,reschedule:propFix,ask:propAsk,briefctx:propFix,briefdone:propFix,briefchk:propFix,mail:propMail,domain:propFix,mailauth:propFix,cleanlist:propFix,fans:propFans,offer:propFix,biolink:propFix,nurture:propFix,lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
 
 /* ---------- Kai presenter ---------- */
 function pose(p){['Shaka','Build','Point','Shock'].forEach(n=>$('pose'+n).style.display=(n.toLowerCase()===p?'inline':'none'));$('armDownL').style.display=p==='shock'?'none':'inline'}

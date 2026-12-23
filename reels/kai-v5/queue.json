@@ -122,10 +122,14 @@
   },
   {
    "id": "creator-launch",
-   "status": "todo",
+   "status": "scheduled",
    "track": "C",
    "keyword": "CREATOR",
-   "angle": "Before you launch: an offer your audience already asks for, a simple launch page and list, sell to your people before ads, and own your accounts."
+   "angle": "Before you launch: an offer your audience already asks for, a simple launch page and list, sell to your people before ads, and own your accounts.",
+   "date": "2026-12-24",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-24-kai-creator-launch",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "reviews-engine",

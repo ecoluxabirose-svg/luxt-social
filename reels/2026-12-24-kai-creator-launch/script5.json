@@ -1,0 +1,14 @@
+{
+ "title": "Creator Launch v5",
+ "keyword": "CREATOR",
+ "cta": {"key": "CREATOR", "kicker": "LUXT · Creator Signal Report", "gauge": "BEFORE LAUNCH", "title": "Free Creator<br>Signal Report", "gaugeWord": "soon"},
+ "beats": [
+  {"id":"hook",    "text":"About to launch? Don't skip this.", "prop":"launch", "pose":"point", "accent":"skip"},
+  {"id":"problem", "text":"You built it, launched it, and nobody asked.", "prop":"launch", "pose":"shock", "accent":"nobody"},
+  {"id":"fix",     "text":"Do this first, brah.", "prop":"whip", "pose":"shaka", "accent":"first"},
+  {"id":"fix1",    "text":"Fix one: sell what your people already ask for.", "prop":"asked", "pose":"build", "accent":"ask"},
+  {"id":"fix2",    "text":"Fix two: a simple page and a list you own.", "prop":"ownlist", "pose":"build", "accent":"own"},
+  {"id":"fix3",    "text":"Fix three: sell to your people before any ads.", "prop":"warmfirst", "pose":"build", "accent":"before"},
+  {"id":"cta",     "text":"Launching soon? Comment CREATOR for your free Creator Signal Report.", "prop":"report", "pose":"shaka", "accent":"CREATOR"}
+ ]
+}
