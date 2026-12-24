@@ -1,0 +1,14 @@
+{
+ "title": "Reviews Engine v5",
+ "keyword": "SIGNAL",
+ "cta": {"key": "SIGNAL", "kicker": "LUXT · Signal Report", "gauge": "HOW YOU LOOK", "title": "Free<br>Signal Report", "gaugeWord": "look"},
+ "beats": [
+  {"id":"hook",    "text":"When was your last review?", "prop":"stale", "pose":"point", "accent":"last"},
+  {"id":"problem", "text":"Old reviews look closed, so people pick someone else.", "prop":"stale", "pose":"shock", "accent":"closed"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: ask at the happy moment.", "prop":"happy", "pose":"build", "accent":"happy"},
+  {"id":"fix2",    "text":"Fix two: make it one tap.", "prop":"onetap", "pose":"build", "accent":"tap"},
+  {"id":"fix3",    "text":"Fix three: reply to every review.", "prop":"revreply", "pose":"build", "accent":"every"},
+  {"id":"cta",     "text":"Want to see how fresh you look? Comment SIGNAL for your free Signal Report.", "prop":"report", "pose":"shaka", "accent":"SIGNAL"}
+ ]
+}

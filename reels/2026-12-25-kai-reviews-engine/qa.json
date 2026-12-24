@@ -1,0 +1,18 @@
+{
+ "frames_moving_pct": 86.4,
+ "longest_still_s": 0.8,
+ "motion_energy_mean": 1.57,
+ "lufs": -14.2,
+ "true_peak_dbtp": -1.6,
+ "gates": {
+  "motion ≥75%": "PASS",
+  "no still >1.2s": "PASS",
+  "loudness −14±1": "PASS",
+  "true peak ≤ −1": "PASS"
+ },
+ "voice_1_4khz_pct": 12.2,
+ "voice_centroid_hz": 982,
+ "drift_phonemes": 0,
+ "built": "2026-12-24",
+ "skill": "luxt-kai-reels v5.3 (clear voice)"
+}

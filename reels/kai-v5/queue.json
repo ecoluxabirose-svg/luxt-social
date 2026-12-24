@@ -133,10 +133,14 @@
   },
   {
    "id": "reviews-engine",
-   "status": "todo",
+   "status": "scheduled",
    "track": "B",
    "keyword": "SIGNAL",
-   "angle": "Fresh reviews tell customers and AI you're active. Fixes: ask at the happy moment, make it one tap, reply to every review."
+   "angle": "Fresh reviews tell customers and AI you're active. Fixes: ask at the happy moment, make it one tap, reply to every review.",
+   "date": "2026-12-25",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-25-kai-reviews-engine",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   }
  ]
 }
