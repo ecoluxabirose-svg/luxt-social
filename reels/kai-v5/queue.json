@@ -141,6 +141,38 @@
    "slot": "09:40 HST",
    "folder": "reels/2026-12-25-kai-reviews-engine",
    "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
+  },
+  {
+   "id": "quote-quiet",
+   "status": "scheduled",
+   "track": "B",
+   "keyword": "SCORE",
+   "angle": "Sent a quote and heard nothing? Quiet quotes go cold. Fixes: send it the same day, check in two days later, make yes one click.",
+   "date": "2026-12-26",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-26-kai-quote-quiet",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
+  },
+  {
+   "id": "dm-buyers",
+   "status": "todo",
+   "track": "C",
+   "keyword": "CREATOR",
+   "angle": "Your DMs are full of buyers you never answer. Fixes: reply with one question, send one link to the offer, keep a list of who asked."
+  },
+  {
+   "id": "after-the-call",
+   "status": "todo",
+   "track": "S",
+   "keyword": "SALES",
+   "angle": "What pros do after a call: book the next step before you hang up, send a short recap the same day, write down what they said in their words. Caption carries the commission-based / never pay / no income promises lines."
+  },
+  {
+   "id": "check-the-build",
+   "status": "todo",
+   "track": "E",
+   "keyword": "BUILD",
+   "angle": "AI built your page. Check it before anyone sees it: open it on a phone, click every button, read every word out loud."
   }
  ]
 }

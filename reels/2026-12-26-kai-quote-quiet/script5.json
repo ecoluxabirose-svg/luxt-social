@@ -1,0 +1,14 @@
+{
+ "title": "Quote Gone Quiet v5",
+ "keyword": "SCORE",
+ "cta": {"key": "SCORE", "kicker": "LUXT · Scorecard", "gauge": "SYSTEM GAPS", "title": "Free Systems<br>Readiness Scorecard", "gaugeWord": "slip"},
+ "beats": [
+  {"id":"hook",    "text":"Sent a quote and heard nothing?", "prop":"quote", "pose":"point", "accent":"nothing"},
+  {"id":"problem", "text":"Quiet quotes go cold, so they hire whoever calls back.", "prop":"quote", "pose":"shock", "accent":"cold"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: send it the same day.", "prop":"sameday", "pose":"build", "accent":"same"},
+  {"id":"fix2",    "text":"Fix two: check in two days later.", "prop":"checkin", "pose":"build", "accent":"later"},
+  {"id":"fix3",    "text":"Fix three: make yes one click.", "prop":"yesbtn", "pose":"build", "accent":"yes"},
+  {"id":"cta",     "text":"Where else do jobs slip? Comment SCORE for your free Scorecard.", "prop":"report", "pose":"shaka", "accent":"SCORE"}
+ ]
+}
