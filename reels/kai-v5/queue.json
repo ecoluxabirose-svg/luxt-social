@@ -155,10 +155,14 @@
   },
   {
    "id": "dm-buyers",
-   "status": "todo",
+   "status": "scheduled",
    "track": "C",
    "keyword": "CREATOR",
-   "angle": "Your DMs are full of buyers you never answer. Fixes: reply with one question, send one link to the offer, keep a list of who asked."
+   "angle": "Your DMs are full of buyers you never answer. Fixes: reply with one question, send one link to the offer, keep a list of who asked.",
+   "date": "2026-12-27",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-27-kai-dm-buyers",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "after-the-call",

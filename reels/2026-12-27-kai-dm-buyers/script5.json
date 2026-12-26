@@ -1,0 +1,14 @@
+{
+ "title": "DMs Full of Buyers v5",
+ "keyword": "CREATOR",
+ "cta": {"key": "CREATOR", "kicker": "LUXT · Creator Signal Report", "gauge": "LINK IN BIO", "title": "Free Creator<br>Signal Report", "gaugeWord": "buyers"},
+ "beats": [
+  {"id":"hook",    "text":"Got buyers sitting in your DMs?", "prop":"dms", "pose":"point", "accent":"DMs"},
+  {"id":"problem", "text":"You never answer, so they buy somewhere else.", "prop":"dms", "pose":"shock", "accent":"never"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: reply with one question.", "prop":"onequest", "pose":"build", "accent":"question"},
+  {"id":"fix2",    "text":"Fix two: send one link to the offer.", "prop":"offerlink", "pose":"build", "accent":"link"},
+  {"id":"fix3",    "text":"Fix three: keep a list of who asked.", "prop":"askedlist", "pose":"build", "accent":"list"},
+  {"id":"cta",     "text":"Missing buyers? Comment CREATOR for your free Creator Signal Report.", "prop":"report", "pose":"shaka", "accent":"CREATOR"}
+ ]
+}
