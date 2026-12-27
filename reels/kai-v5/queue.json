@@ -166,10 +166,14 @@
   },
   {
    "id": "after-the-call",
-   "status": "todo",
+   "status": "scheduled",
    "track": "S",
    "keyword": "SALES",
-   "angle": "What pros do after a call: book the next step before you hang up, send a short recap the same day, write down what they said in their words. Caption carries the commission-based / never pay / no income promises lines."
+   "angle": "What pros do after a call: book the next step before you hang up, send a short recap the same day, write down what they said in their words. Caption carries the commission-based / never pay / no income promises lines.",
+   "date": "2026-12-28",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-28-kai-after-the-call",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "check-the-build",

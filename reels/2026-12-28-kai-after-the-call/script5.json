@@ -1,0 +1,14 @@
+{
+ "title": "After the Call v5",
+ "keyword": "SALES",
+ "cta": {"key": "SALES", "kicker": "LUXT · Free guide", "gauge": "NEXT STEP", "title": "Free Setter<br>Starter guide", "gaugeWord": "step"},
+ "beats": [
+  {"id":"hook",    "text":"Great sales call. Then what?", "prop":"wrap", "pose":"point", "accent":"what"},
+  {"id":"problem", "text":"You hang up with no next step, and they forget you.", "prop":"wrap", "pose":"shock", "accent":"forget"},
+  {"id":"fix",     "text":"Pros do three things, brah.", "prop":"whip", "pose":"shaka", "accent":"three"},
+  {"id":"fix1",    "text":"Fix one: book the next step before you hang up.", "prop":"booknext", "pose":"build", "accent":"book"},
+  {"id":"fix2",    "text":"Fix two: send a short recap the same day.", "prop":"recap", "pose":"build", "accent":"recap"},
+  {"id":"fix3",    "text":"Fix three: write down what they said, in their words.", "prop":"theirwords", "pose":"build", "accent":"words"},
+  {"id":"cta",     "text":"Want more pro moves? Comment SALES for the free Setter Starter guide.", "prop":"report", "pose":"shaka", "accent":"SALES"}
+ ]
+}
