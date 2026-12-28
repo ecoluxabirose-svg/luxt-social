@@ -220,6 +220,19 @@ canvas#flow{position:absolute;inset:0}
   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px"><span class="tag">Team logins this week</span><span class="tag" id="apN" style="color:var(--glow);font-size:15px;display:inline-block">0</span></div></div>
  <div id="apStamp" class="abs stamp" style="left:110px;top:120px">UNMAPPED</div>
 </div>
+<!-- aipage: an AI-built page goes live unchecked; a button does nothing; a customer finds it -->
+<div id="p_aipage" class="abs prop glass" style="padding:18px 20px 20px;height:330px;overflow:hidden">
+ <div style="display:flex;align-items:center"><span class="tag">AI draft · yourbusiness.com</span><span style="flex:1"></span><span class="pill" id="aiPill" style="background:rgba(57,213,255,.12);color:var(--glow)">● BUILDING</span></div>
+ <div id="aiBody" style="margin-top:12px;padding:14px;border-radius:16px;background:rgba(244,243,239,.05);border:1px solid rgba(244,243,239,.08)">
+  <div class="aiLn" style="height:56px;border-radius:12px;background:linear-gradient(120deg,rgba(91,61,245,.55),rgba(57,213,255,.35));display:flex;align-items:center;padding:0 14px;font-size:19px;font-weight:600">Business C · fresh daily</div>
+  <div class="aiLn bar" style="margin-top:12px;height:10px;width:84%;background:rgba(244,243,239,.22)"></div>
+  <div class="aiLn bar" style="margin-top:8px;height:10px;width:62%;background:rgba(244,243,239,.16)"></div>
+  <div class="aiLn" style="display:flex;align-items:center;gap:10px;margin-top:14px"><span id="aiBtn" style="display:inline-block;padding:11px 22px;border-radius:999px;background:linear-gradient(90deg,var(--glow),var(--iris));color:var(--graphite);font-weight:700;font-size:16px">Book now</span><span id="aiNo" class="tag" style="color:var(--red-light);font-size:13px;opacity:0">tap… nothing happens</span></div>
+ </div>
+ <b id="aiRing" class="abs" style="left:66px;top:196px;width:46px;height:46px;border-radius:50%;border:3px solid var(--ivory);opacity:0"></b>
+ <div id="aiStamp" class="abs stamp" style="left:60px;top:120px;z-index:4;font-size:34px;white-space:nowrap">NOT CHECKED</div>
+ <div id="aiGone" class="abs" style="left:20px;right:20px;bottom:14px;z-index:3;padding:12px 16px;border-radius:16px;border:1.5px solid var(--dusk);background:#2b1c47;display:flex;align-items:center;gap:10px;font-weight:600"><span class="rank" style="background:rgba(192,75,216,.2);color:var(--dusk)">?</span>"Is this place even open?"<span style="flex:1"></span><span class="tag" style="color:var(--dusk)">left</span></div>
+</div>
 <!-- wrap: a good call ends with no next step, days pass, they forget -->
 <div id="p_wrap" class="abs prop glass" style="padding:18px 20px 20px;height:330px;overflow:hidden">
  <div style="display:flex;align-items:center"><span class="tag">Sales call · wrapping up</span><span style="flex:1"></span><span class="pill" id="wrPill" style="background:rgba(57,213,255,.12);color:var(--glow)">● CONNECTED</span></div>
@@ -421,6 +434,37 @@ canvas#flow{position:absolute;inset:0}
   <b id="olRing" class="abs" style="left:250px;top:58px;width:46px;height:46px;border-radius:50%;border:3px solid var(--ivory)"></b>
   <div id="olSt" class="tag" style="margin-top:8px;text-align:right">sent</div>
   <div id="olOk" class="abs pill" style="left:0;top:206px;background:rgba(198,244,50,.16);color:var(--lime)">✓ ONE LINK · STRAIGHT TO IT</div>
+ </div>
+ <div id="fx_phone" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div style="display:flex;gap:16px;align-items:flex-start">
+   <div id="phMock" style="width:96px;height:176px;border-radius:20px;border:2px solid rgba(244,243,239,.35);padding:12px 8px;flex:none;overflow:hidden">
+    <div style="height:26px;border-radius:7px;background:linear-gradient(120deg,rgba(91,61,245,.6),rgba(57,213,255,.4))"></div>
+    <div id="phLine" style="margin-top:8px;height:7px;border-radius:4px;background:rgba(244,243,239,.4)"></div>
+    <div class="bar" style="margin-top:6px;height:7px;width:70%;background:rgba(244,243,239,.25)"></div>
+    <div id="phBtn" style="margin-top:12px;height:24px;border-radius:999px;background:linear-gradient(90deg,var(--glow),var(--iris))"></div>
+   </div>
+   <div style="flex:1">
+    <div class="row ph" style="font-size:15px;padding:10px 12px"><span class="chk"></span>Text fits the screen</div>
+    <div class="row ph" style="font-size:15px;padding:10px 12px"><span class="chk"></span>Buttons big enough to tap</div>
+    <div class="row ph" style="font-size:15px;padding:10px 12px"><span class="chk"></span>Nothing cut off</div>
+   </div>
+  </div>
+  <div id="phOk" class="abs pill" style="left:0;top:206px;background:rgba(198,244,50,.16);color:var(--lime)">✓ CHECKED ON A REAL PHONE</div>
+ </div>
+ <div id="fx_btns" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:2px">Tap test · every button</div>
+  <div class="row bt" style="font-size:16px;padding:11px 14px"><span class="chk"></span>Book now<span style="flex:1"></span><span class="tag">→ booking page</span></div>
+  <div class="row bt" style="font-size:16px;padding:11px 14px"><span class="chk"></span>Call us<span style="flex:1"></span><span class="tag">→ opens the dialer</span></div>
+  <div class="row bt" style="font-size:16px;padding:11px 14px"><span class="chk"></span>Get a quote<span style="flex:1"></span><span class="tag">→ form sends</span></div>
+  <div id="btOk" class="abs pill" style="left:0;top:206px;background:rgba(198,244,50,.16);color:var(--lime)">✓ EVERY BUTTON GOES SOMEWHERE</div>
+ </div>
+ <div id="fx_loud" class="abs fxb" style="left:20px;right:20px;top:92px">
+  <div class="tag" style="margin-bottom:8px">Read it out loud</div>
+  <div id="ldCard" style="padding:14px 16px;border-radius:16px;border:1.5px solid rgba(57,213,255,.45);background:rgba(57,213,255,.07);font-size:20px;font-weight:600;line-height:1.45">
+   <span class="ld">We</span> <span class="ld">bake</span> <span class="ld">fresh</span> <span class="ld">bread</span> <span class="ld" id="ldTypo" style="border-radius:6px;padding:0 4px">evry</span> <span class="ld">morning.</span>
+  </div>
+  <div id="ldFix" class="tag" style="margin-top:10px;color:var(--lime);opacity:0">"evry" → "every"</div>
+  <div id="ldOk" class="abs pill" style="left:0;top:206px;background:rgba(198,244,50,.16);color:var(--lime)">✓ TYPO CAUGHT BEFORE THEY SEE IT</div>
  </div>
  <div id="fx_bnext" class="abs fxb" style="left:20px;right:20px;top:92px">
   <div id="bnLive" class="row" style="font-size:15px;padding:10px 14px"><span class="pill" style="background:rgba(57,213,255,.12);color:var(--glow);padding:4px 10px">● ON THE CALL</span><span style="flex:1"></span><span class="tag" id="bnT" style="color:var(--glow)">12:40</span></div>
@@ -636,7 +680,7 @@ function captions(t){
   })})}
 
 /* ---------- prop transport: whip pan in/out with directional blur ---------- */
-const PROPS={wrap:'p_wrap',booknext:'p_fix',recap:'p_fix',theirwords:'p_fix',dms:'p_dms',onequest:'p_fix',offerlink:'p_fix',askedlist:'p_fix',quote:'p_quote',sameday:'p_fix',checkin:'p_fix',yesbtn:'p_fix',stale:'p_stale',happy:'p_fix',onetap:'p_fix',revreply:'p_fix',launch:'p_launch',asked:'p_fix',ownlist:'p_fix',warmfirst:'p_fix',apps:'p_apps',mapflow:'p_fix',gaps:'p_fix',order:'p_fix',dial:'p_dial',permission:'p_fix',pause:'p_fix',notnow:'p_fix',tag:'p_tag',booklink:'p_fix',reminders:'p_fix',reschedule:'p_fix',ask:'p_ask',briefctx:'p_fix',briefdone:'p_fix',briefchk:'p_fix',mail:'p_mail',domain:'p_fix',mailauth:'p_fix',cleanlist:'p_fix',fans:'p_fans',offer:'p_fix',biolink:'p_fix',nurture:'p_fix',lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
+const PROPS={aipage:'p_aipage',onphone:'p_fix',everybtn:'p_fix',readloud:'p_fix',wrap:'p_wrap',booknext:'p_fix',recap:'p_fix',theirwords:'p_fix',dms:'p_dms',onequest:'p_fix',offerlink:'p_fix',askedlist:'p_fix',quote:'p_quote',sameday:'p_fix',checkin:'p_fix',yesbtn:'p_fix',stale:'p_stale',happy:'p_fix',onetap:'p_fix',revreply:'p_fix',launch:'p_launch',asked:'p_fix',ownlist:'p_fix',warmfirst:'p_fix',apps:'p_apps',mapflow:'p_fix',gaps:'p_fix',order:'p_fix',dial:'p_dial',permission:'p_fix',pause:'p_fix',notnow:'p_fix',tag:'p_tag',booklink:'p_fix',reminders:'p_fix',reschedule:'p_fix',ask:'p_ask',briefctx:'p_fix',briefdone:'p_fix',briefchk:'p_fix',mail:'p_mail',domain:'p_fix',mailauth:'p_fix',cleanlist:'p_fix',fans:'p_fans',offer:'p_fix',biolink:'p_fix',nurture:'p_fix',lead:'p_lead',reply:'p_fix',touch:'p_fix',profile:'p_profile',category:'p_fix',photos:'p_fix',site:'p_site',headline:'p_fix',nextstep:'p_fix',speed:'p_fix',chat:'p_chat',results:'p_results',stamp:'p_results',calls:'p_calls',whip:'p_why',scan:'p_scan',faq:'p_fix',sync:'p_fix',reviews:'p_fix',textback:'p_fix',pipeline:'p_fix',calendar:'p_fix',report:'p_report'};
 const ALL=[...new Set(Object.values(PROPS))];
 function spans(){ // contiguous beat ranges that share a prop element
  const r=[];B.forEach((b,i)=>{const id=PROPS[b.prop];if(r.length&&r[r.length-1].id===id)r[r.length-1].end=i;else r.push({id,start:i,end:i})});return r}
@@ -700,8 +744,8 @@ function propScan(t,i){const a=B[i].start,b=B[i].end,u=W(i,'understand');const p
   bar.style.background=lock?'rgba(57,213,255,.55)':(Math.sin(t*30+j*7)>.6?'rgba(192,75,216,.45)':'rgba(244,243,239,.14)');
   bar.style.transform=lock?'none':`translateX(${(Math.sin(t*40+j)*3).toFixed(1)}px)`;q.textContent=lock?'✓':'???';q.style.color=lock?'var(--lime)':'var(--dusk)'});
  const pct=t<u?Math.round(18+12*Math.sin(t*6)):Math.round(mix(30,96,ease(prog(t,u,.5))));$('undPct').textContent=pct+'%';$('undBar').style.width=pct+'%'}
-const FIXNAME={booknext:'Book the next step',recap:'Same-day recap',theirwords:'Their words',onequest:'One question back',offerlink:'One link to the offer',askedlist:'A list of who asked',sameday:'Same-day quote',checkin:'Check in on day two',yesbtn:'One-click yes',happy:'Ask at the happy moment',onetap:'One tap',revreply:'Reply to every review',asked:'Sell what they ask for',ownlist:'A page + list you own',warmfirst:'Your people first',mapflow:'Map the work',gaps:'Find the real gaps',order:'Build in order',permission:'Ask for 30 seconds',pause:'One question · pause',notnow:'Agree · ask one more',booklink:'Booking link',reminders:'Auto reminders',reschedule:'Easy reschedule',briefctx:'Context + input + task',briefdone:'What done looks like',briefchk:'Checks',domain:'Your own domain',mailauth:'Authentication',cleanlist:'Clean list',offer:'One clear offer',biolink:'One link',nurture:'Follow-up',reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
-const FXID={booknext:'fx_bnext',recap:'fx_recap',theirwords:'fx_words',onequest:'fx_q1',offerlink:'fx_olink',askedlist:'fx_alist',sameday:'fx_same',checkin:'fx_check',yesbtn:'fx_yes',happy:'fx_happy',onetap:'fx_tap',revreply:'fx_rrep',asked:'fx_asked',ownlist:'fx_own',warmfirst:'fx_warm',mapflow:'fx_map',gaps:'fx_gaps',order:'fx_order',permission:'fx_perm',pause:'fx_pause',notnow:'fx_notnow',booklink:'fx_blink',reminders:'fx_remind',reschedule:'fx_resch',briefctx:'fx_bctx',briefdone:'fx_bdone',briefchk:'fx_bchk',domain:'fx_domain',mailauth:'fx_auth',cleanlist:'fx_clean',offer:'fx_offer',biolink:'fx_bio',nurture:'fx_nurture',reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
+const FIXNAME={onphone:'Open it on your phone',everybtn:'Click every button',readloud:'Read it out loud',booknext:'Book the next step',recap:'Same-day recap',theirwords:'Their words',onequest:'One question back',offerlink:'One link to the offer',askedlist:'A list of who asked',sameday:'Same-day quote',checkin:'Check in on day two',yesbtn:'One-click yes',happy:'Ask at the happy moment',onetap:'One tap',revreply:'Reply to every review',asked:'Sell what they ask for',ownlist:'A page + list you own',warmfirst:'Your people first',mapflow:'Map the work',gaps:'Find the real gaps',order:'Build in order',permission:'Ask for 30 seconds',pause:'One question · pause',notnow:'Agree · ask one more',booklink:'Booking link',reminders:'Auto reminders',reschedule:'Easy reschedule',briefctx:'Context + input + task',briefdone:'What done looks like',briefchk:'Checks',domain:'Your own domain',mailauth:'Authentication',cleanlist:'Clean list',offer:'One clear offer',biolink:'One link',nurture:'Follow-up',reply:'Reply fast',touch:'Second touch',category:'Category + hours',photos:'Real photos',headline:'Clear message',nextstep:'One next step',speed:'Fast on mobile',faq:'Answers',sync:'Consistency',reviews:'Reviews',textback:'Instant reply',pipeline:'One pipeline',calendar:'Self-booking'};
+const FXID={onphone:'fx_phone',everybtn:'fx_btns',readloud:'fx_loud',booknext:'fx_bnext',recap:'fx_recap',theirwords:'fx_words',onequest:'fx_q1',offerlink:'fx_olink',askedlist:'fx_alist',sameday:'fx_same',checkin:'fx_check',yesbtn:'fx_yes',happy:'fx_happy',onetap:'fx_tap',revreply:'fx_rrep',asked:'fx_asked',ownlist:'fx_own',warmfirst:'fx_warm',mapflow:'fx_map',gaps:'fx_gaps',order:'fx_order',permission:'fx_perm',pause:'fx_pause',notnow:'fx_notnow',booklink:'fx_blink',reminders:'fx_remind',reschedule:'fx_resch',briefctx:'fx_bctx',briefdone:'fx_bdone',briefchk:'fx_bchk',domain:'fx_domain',mailauth:'fx_auth',cleanlist:'fx_clean',offer:'fx_offer',biolink:'fx_bio',nurture:'fx_nurture',reply:'fx_reply',touch:'fx_touch',category:'fx_cat',photos:'fx_ph',headline:'fx_head',nextstep:'fx_next',speed:'fx_speed',faq:'fx_faq',sync:'fx_sync',reviews:'fx_rev',textback:'fx_text',pipeline:'fx_pipe',calendar:'fx_cal'};
 const FIXES=B.filter(b=>FIXNAME[b.prop]).map((b,k)=>[b.prop,String(k+1).padStart(2,'0'),FIXNAME[b.prop]]);
 // stars + review skeleton cards
 for(let s=0;s<5;s++){$('stars').insertAdjacentHTML('beforeend',`<svg class="star" width="40" height="40" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8z" fill="rgba(244,243,239,.14)"/></svg>`)}
@@ -1064,6 +1108,34 @@ function propDms(t,i){const b0=nb('dms');const g=B.findIndex((b,k)=>k>b0&&b.prop
  $('dmBody').style.transform=x>0?`translateY(${(-20*ease(clamp(x/.5))).toFixed(1)}px)`:'none';
  const pl=$('dmPill');pl.textContent=x>0?'● NO REPLY':(t>=nv?'● SEEN':'● 3 NEW');pl.style.color=x>0?'var(--dusk)':(t>=nv?'var(--red-light)':'var(--glow)');
  const e=$('dmGone'),s=spring(t-el,1.1);e.style.opacity=clamp((t-el)/.1);e.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px)`}
+function propAipage(t,i){const b0=nb('aipage');const g=B.findIndex((b,k)=>k>b0&&b.prop==='aipage');
+ const bl=W(b0,'built'),pg=W(b0,'page'),rd=HIT(b0),gh=g>=0?HIT(g):1e9,bt=g>=0?W(g,'button'):1e9,cu=g>=0?W(g,'customer'):1e9;
+ Q('#p_aipage .aiLn').forEach((l,j)=>{const tt=-.4+j*Math.max(.08,(pg-.0)/5),s=spring(t-tt,1.2);l.style.opacity=clamp((t-tt)/.12).toFixed(2);l.style.transform=`translateY(${(14*(1-s)+Math.sin(t*2.2+j)*1.2).toFixed(1)}px)`});
+ const pl=$('aiPill'),live=t>=pg;pl.textContent=live?'● PUBLISHED':'● BUILDING';pl.style.color=live?'var(--lime)':'var(--glow)';pl.style.transform=`scale(${(1+.3*kick(t-pg,.4)+.12*kick(t-rd,.4)).toFixed(3)})`;
+ const r=$('aiRing'),x0=t-bt;r.style.opacity=x0<0||x0>.6?0:(1-x0/.6).toFixed(2);r.style.transform=`scale(${(.4+2*clamp(x0/.6)).toFixed(3)})`;
+ const b=$('aiBtn');b.style.transform=`scale(${(1-.08*kick(x0,.25)+.03*Math.sin(t*5)*(t<bt?1:0)).toFixed(3)})`;b.style.filter=t>gh?'grayscale(.8)':'none';
+ const no=$('aiNo');no.style.opacity=clamp((t-bt-.2)/.12).toFixed(2);no.style.transform=`translateX(${(Math.sin(t*30)*2*kick(t-bt-.2,.5)).toFixed(1)}px)`;
+ const x=t-gh,st=$('aiStamp');st.style.opacity=x<0?0:1;st.style.transform=`rotate(-10deg) scale(${(x<0?3:1+2*Math.exp(-x*14)*Math.cos(x*20)).toFixed(3)})`;
+ $('aiBody').style.filter=x>0?`saturate(${(1-.7*clamp(x/.3)).toFixed(2)}) blur(${(1.5*clamp(x/.3)).toFixed(1)}px)`:'none';
+ $('p_aipage').style.boxShadow=`0 30px 60px rgba(0,0,0,.45),0 0 ${(10+50*kick(x,.6)+30*kick(t-pg,.5)).toFixed(0)}px rgba(${x>0?'192,75,216':'57,213,255'},${(.18+.35*kick(x,.6)).toFixed(2)})`;
+ const e=$('aiGone'),tz=Math.max(gh+.15,cu-.05),u=spring(t-tz,1.1);e.style.opacity=clamp((t-tz)/.1);e.style.transform=`translateY(${(30*(1-u)).toFixed(1)}px)`}
+function fixPhone(t,i){const op=W(i,'open'),ph=W(i,'phone'),z=ph+.35;const ms=[op,ph,z-.1];
+ const m=$('phMock'),s=spring(t-op+.1,1.15);m.style.transform=`translateY(${(30*(1-s)).toFixed(1)}px) rotate(${(-3+2*Math.sin(t*1.6)).toFixed(2)}deg) scale(${(1+.08*kick(t-ph,.45)).toFixed(3)})`;m.style.borderColor=t>=ph?'rgba(198,244,50,.6)':'rgba(244,243,239,.35)';m.style.boxShadow=t>=ph?`0 0 ${(14+30*kick(t-ph,.5)).toFixed(0)}px rgba(198,244,50,.35)`:'none';
+ const fit=ease(prog(t,ph-.1,.3));$('phLine').style.width=(150-60*fit).toFixed(0)+'%';$('phBtn').style.width=(60+40*fit).toFixed(0)+'%';
+ Q('#fx_phone .ph').forEach((r,j)=>{const tt=ms[j]-.05,on=t>=tt,c=r.querySelector('.chk');c.className='chk'+(on?' on':'');c.innerHTML=on?CHK:'';r.style.opacity=(.45+.55*clamp((t-tt+.1)/.15)).toFixed(2);r.style.borderColor=on?'rgba(198,244,50,.45)':'rgba(244,243,239,.07)';r.style.transform=`translateX(${(Math.sin(t*2.4+j)*2).toFixed(1)}px) scale(${(1+.06*kick(t-tt,.35)).toFixed(3)})`});
+ const k=$('phOk'),z2=z+.1;k.style.opacity=clamp((t-z2)/.1);k.style.transform=`scale(${(.6+.4*spring(t-z2,1.2)).toFixed(3)})`}
+function fixBtns(t,i){const ms=[W(i,'click'),W(i,'every'),W(i,'button')];
+ Q('#fx_btns .bt').forEach((r,j)=>{const tt=ms[j]-.05,on=t>=tt,c=r.querySelector('.chk'),tg=r.lastElementChild;c.className='chk'+(on?' on':'');c.innerHTML=on?CHK:'';
+  r.style.opacity=(.45+.55*clamp((t-tt+.1)/.15)).toFixed(2);tg.style.color=on?'var(--lime)':'var(--slate)';r.style.borderColor=on?'rgba(198,244,50,.45)':'rgba(244,243,239,.07)';
+  r.style.transform=`translateX(${(Math.sin(t*2.4+j)*2+30*(1-spring(t-tt+.05,1.2))*(on?1:0)).toFixed(1)}px) scale(${(1-.05*kick(t-tt,.18)+.06*kick(t-tt-.1,.35)).toFixed(3)})`;r.style.boxShadow=on?`0 0 ${(34*kick(t-tt,.5)).toFixed(0)}px rgba(198,244,50,.4)`:'none'});
+ const z=ms[2]+.25,k=$('btOk');k.style.opacity=clamp((t-z)/.1);k.style.transform=`scale(${(.6+.4*spring(t-z,1.2)).toFixed(3)})`}
+function fixLoud(t,i){const rd=W(i,'read'),lo=W(i,'loud'),a=rd-.1,n=Q('#fx_loud .ld');const step=Math.max(.08,(lo-a)/n.length);
+ n.forEach((w,j)=>{const tt=a+j*step,on=t>=tt;w.style.color=on?'var(--ivory)':'rgba(244,243,239,.35)';w.style.display='inline-block';w.style.transform=`translateY(${(-4*kick(t-tt,.3)).toFixed(1)}px)`});
+ const ty=$('ldTypo'),tf=a+4*step,fx=lo+.1;ty.textContent=t>=fx?'every':'evry';ty.style.background=t>=tf&&t<fx+.3?'rgba(242,160,168,.25)':'transparent';ty.style.color=t>=fx?'var(--lime)':t>=tf?'var(--red-light)':ty.style.color;
+ ty.style.transform=`scale(${(1+.2*kick(t-tf,.35)+.25*kick(t-fx,.4)).toFixed(3)})`;
+ const c=$('ldCard');c.style.boxShadow=`0 0 ${(10+34*kick(t-fx,.5)).toFixed(0)}px rgba(57,213,255,.45)`;
+ const f=$('ldFix');f.style.opacity=clamp((t-fx)/.1);
+ const k=$('ldOk'),z=fx+.15;k.style.opacity=clamp((t-z)/.1);k.style.transform=`scale(${(.6+.4*spring(t-z,1.2)).toFixed(3)})`}
 function propWrap(t,i){const b0=nb('wrap');const g=B.findIndex((b,k)=>k>b0&&b.prop==='wrap');
  const end=W(b0,'Then'),gh=g>=0?HIT(g):1e9,dstart=g>=0?B[g].start:1e9;
  bub('wrA',-1,t,-40);bub('wrB',Math.max(.3,W(b0,'call')-.1),t,40);
@@ -1151,6 +1223,9 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
  if(kind==='onequest')fixQ1(t,i);
  if(kind==='offerlink')fixOlink(t,i);
  if(kind==='askedlist')fixAlist(t,i);
+ if(kind==='onphone')fixPhone(t,i);
+ if(kind==='everybtn')fixBtns(t,i);
+ if(kind==='readloud')fixLoud(t,i);
  if(kind==='booknext')fixBnext(t,i);
  if(kind==='recap')fixRecap(t,i);
  if(kind==='theirwords')fixWords(t,i);
@@ -1197,7 +1272,7 @@ function propFix(t,i){const kind=B[i].prop;const k=FIXES.findIndex(f=>f[0]===kin
 function propReport(t,i){if(CTA.key){$('ctaKey').textContent=CTA.key;$('ctaKicker').textContent=CTA.kicker;$('gLabel').textContent=CTA.gauge;$('ctaTitle').innerHTML=CTA.title;if(CTA.pill)$('ctaPill').textContent=CTA.pill}
  const s=W(i,CTA.gaugeWord||'sees'),c=W(i,'Comment'),g=HIT(i);$('gArc').setAttribute('stroke-dashoffset',(268*(1-ease(prog(t,s-.2,.9)))).toFixed(0));
  const b=$('ctaBtn');const x=t-c;b.style.transform=`scale(${(x<0?.85:.85+.15*spring(x,1.2)+.06*kick(t-g,.4)+.02*Math.sin(t*6)*(t>g?1:0)).toFixed(3)})`;b.style.boxShadow=`0 0 ${(20+40*kick(t-g,.6)+10*Math.sin(t*5)).toFixed(0)}px rgba(57,213,255,.5)`}
-const RUN={wrap:propWrap,booknext:propFix,recap:propFix,theirwords:propFix,dms:propDms,onequest:propFix,offerlink:propFix,askedlist:propFix,quote:propQuote,sameday:propFix,checkin:propFix,yesbtn:propFix,stale:propStale,happy:propFix,onetap:propFix,revreply:propFix,launch:propLaunch,asked:propFix,ownlist:propFix,warmfirst:propFix,apps:propApps,mapflow:propFix,gaps:propFix,order:propFix,dial:propDial,permission:propFix,pause:propFix,notnow:propFix,tag:propTag,booklink:propFix,reminders:propFix,reschedule:propFix,ask:propAsk,briefctx:propFix,briefdone:propFix,briefchk:propFix,mail:propMail,domain:propFix,mailauth:propFix,cleanlist:propFix,fans:propFans,offer:propFix,biolink:propFix,nurture:propFix,lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
+const RUN={aipage:propAipage,onphone:propFix,everybtn:propFix,readloud:propFix,wrap:propWrap,booknext:propFix,recap:propFix,theirwords:propFix,dms:propDms,onequest:propFix,offerlink:propFix,askedlist:propFix,quote:propQuote,sameday:propFix,checkin:propFix,yesbtn:propFix,stale:propStale,happy:propFix,onetap:propFix,revreply:propFix,launch:propLaunch,asked:propFix,ownlist:propFix,warmfirst:propFix,apps:propApps,mapflow:propFix,gaps:propFix,order:propFix,dial:propDial,permission:propFix,pause:propFix,notnow:propFix,tag:propTag,booklink:propFix,reminders:propFix,reschedule:propFix,ask:propAsk,briefctx:propFix,briefdone:propFix,briefchk:propFix,mail:propMail,domain:propFix,mailauth:propFix,cleanlist:propFix,fans:propFans,offer:propFix,biolink:propFix,nurture:propFix,lead:propLead,reply:propFix,touch:propFix,profile:propProfile,category:propFix,photos:propFix,site:propSite,headline:propFix,nextstep:propFix,speed:propFix,chat:propChat,results:propResults,stamp:propResults,calls:propCalls,whip:propWhy,scan:propScan,faq:propFix,sync:propFix,reviews:propFix,textback:propFix,pipeline:propFix,calendar:propFix,report:propReport};
 
 /* ---------- Kai presenter ---------- */
 function pose(p){['Shaka','Build','Point','Shock'].forEach(n=>$('pose'+n).style.display=(n.toLowerCase()===p?'inline':'none'));$('armDownL').style.display=p==='shock'?'none':'inline'}

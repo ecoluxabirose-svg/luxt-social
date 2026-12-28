@@ -177,10 +177,14 @@
   },
   {
    "id": "check-the-build",
-   "status": "todo",
+   "status": "scheduled",
    "track": "E",
    "keyword": "BUILD",
-   "angle": "AI built your page. Check it before anyone sees it: open it on a phone, click every button, read every word out loud."
+   "angle": "AI built your page. Check it before anyone sees it: open it on a phone, click every button, read every word out loud.",
+   "date": "2026-12-29",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-29-kai-check-the-build",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   }
  ]
 }

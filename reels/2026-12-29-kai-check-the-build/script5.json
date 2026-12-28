@@ -1,0 +1,14 @@
+{
+ "title": "Check the Build v5",
+ "keyword": "BUILD",
+ "cta": {"key": "BUILD", "kicker": "LUXT · Free lesson", "gauge": "CHECKED", "title": "Free Build<br>with AI lesson", "gaugeWord": "right"},
+ "beats": [
+  {"id":"hook",    "text":"AI built your page. Is it ready?", "prop":"aipage", "pose":"point", "accent":"ready"},
+  {"id":"problem", "text":"One button does nothing, and a customer finds it first.", "prop":"aipage", "pose":"shock", "accent":"nothing"},
+  {"id":"fix",     "text":"Check it like a pro, brah.", "prop":"whip", "pose":"shaka", "accent":"pro"},
+  {"id":"fix1",    "text":"Fix one: open it on your phone.", "prop":"onphone", "pose":"build", "accent":"phone"},
+  {"id":"fix2",    "text":"Fix two: click every button.", "prop":"everybtn", "pose":"build", "accent":"button"},
+  {"id":"fix3",    "text":"Fix three: read every word out loud.", "prop":"readloud", "pose":"build", "accent":"loud"},
+  {"id":"cta",     "text":"Want to build it right? Comment BUILD for the free Build with AI lesson.", "prop":"report", "pose":"shaka", "accent":"BUILD"}
+ ]
+}
