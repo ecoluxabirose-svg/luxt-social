@@ -1,0 +1,14 @@
+{
+ "title": "Invoice Chase v5",
+ "keyword": "SCORE",
+ "cta": {"key": "SCORE", "kicker": "LUXT · Scorecard", "gauge": "SYSTEM GAPS", "title": "Free Systems<br>Readiness Scorecard", "gaugeWord": "slip"},
+ "beats": [
+  {"id":"hook",    "text":"Job done, still not paid?", "prop":"invoice", "pose":"point", "accent":"paid"},
+  {"id":"problem", "text":"Late invoices pile up, and you end up chasing.", "prop":"invoice", "pose":"shock", "accent":"pile"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: invoice the day you finish.", "prop":"invday", "pose":"build", "accent":"finish"},
+  {"id":"fix2",    "text":"Fix two: put a pay now link on it.", "prop":"paynow", "pose":"build", "accent":"pay"},
+  {"id":"fix3",    "text":"Fix three: let reminders do the chasing.", "prop":"nudge", "pose":"build", "accent":"reminders"},
+  {"id":"cta",     "text":"Where else does money slip? Comment SCORE for your free Scorecard.", "prop":"report", "pose":"shaka", "accent":"SCORE"}
+ ]
+}

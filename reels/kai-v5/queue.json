@@ -185,6 +185,38 @@
    "slot": "09:40 HST",
    "folder": "reels/2026-12-29-kai-check-the-build",
    "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
+  },
+  {
+   "id": "invoice-chase",
+   "status": "scheduled",
+   "track": "B",
+   "keyword": "SCORE",
+   "angle": "Job done, still not paid? Fixes: invoice the day you finish, put a pay-now link on it, let automatic reminders do the chasing.",
+   "date": "2026-12-30",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-30-kai-invoice-chase",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
+  },
+  {
+   "id": "posting-no-sales",
+   "status": "todo",
+   "track": "C",
+   "keyword": "CREATOR",
+   "angle": "Posting every day and nothing sells? Fixes: pick one topic your people ask about, end every post with one clear ask, turn every question in the comments into your next post."
+  },
+  {
+   "id": "too-expensive",
+   "status": "todo",
+   "track": "S",
+   "keyword": "SALES",
+   "angle": "How pros handle 'that's too expensive': ask what they're comparing it to, repeat the problem back in their words, offer a smaller first step. Caption carries the commission-based / never pay / no income promises lines."
+  },
+  {
+   "id": "one-change",
+   "status": "todo",
+   "track": "E",
+   "keyword": "BUILD",
+   "angle": "AI keeps breaking your page? Fixes: ask for one change at a time, say what to keep the same, save a copy before every change."
   }
  ]
 }
