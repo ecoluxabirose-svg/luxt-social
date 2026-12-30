@@ -199,10 +199,14 @@
   },
   {
    "id": "posting-no-sales",
-   "status": "todo",
+   "status": "scheduled",
    "track": "C",
    "keyword": "CREATOR",
-   "angle": "Posting every day and nothing sells? Fixes: pick one topic your people ask about, end every post with one clear ask, turn every question in the comments into your next post."
+   "angle": "Posting every day and nothing sells? Fixes: pick one topic your people ask about, end every post with one clear ask, turn every question in the comments into your next post.",
+   "date": "2026-12-31",
+   "slot": "09:40 HST",
+   "folder": "reels/2026-12-31-kai-posting-no-sales",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "too-expensive",

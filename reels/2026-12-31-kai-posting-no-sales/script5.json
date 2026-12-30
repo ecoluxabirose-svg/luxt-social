@@ -1,0 +1,14 @@
+{
+ "title": "Posting, No Sales v5",
+ "keyword": "CREATOR",
+ "cta": {"key": "CREATOR", "kicker": "LUXT · Creator Signal Report", "gauge": "POSTS TO SALES", "title": "Free Creator<br>Signal Report", "gaugeWord": "sales"},
+ "beats": [
+  {"id":"hook",    "text":"Posting every day, and nothing sells?", "prop":"feed", "pose":"point", "accent":"sells"},
+  {"id":"problem", "text":"Likes roll in, but nobody buys.", "prop":"feed", "pose":"shock", "accent":"nobody"},
+  {"id":"fix",     "text":"Here's the fix, brah.", "prop":"whip", "pose":"shaka", "accent":"fix"},
+  {"id":"fix1",    "text":"Fix one: pick one topic your people ask about.", "prop":"onetopic", "pose":"build", "accent":"topic"},
+  {"id":"fix2",    "text":"Fix two: end every post with one clear ask.", "prop":"oneask", "pose":"build", "accent":"ask"},
+  {"id":"fix3",    "text":"Fix three: turn their questions into your next post.", "prop":"nextpost", "pose":"build", "accent":"questions"},
+  {"id":"cta",     "text":"Still no sales? Comment CREATOR for your free Creator Signal Report.", "prop":"report", "pose":"shaka", "accent":"CREATOR"}
+ ]
+}
