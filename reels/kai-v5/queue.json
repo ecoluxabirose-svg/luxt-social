@@ -210,10 +210,14 @@
   },
   {
    "id": "too-expensive",
-   "status": "todo",
+   "status": "scheduled",
    "track": "S",
    "keyword": "SALES",
-   "angle": "How pros handle 'that's too expensive': ask what they're comparing it to, repeat the problem back in their words, offer a smaller first step. Caption carries the commission-based / never pay / no income promises lines."
+   "angle": "How pros handle 'that's too expensive': ask what they're comparing it to, repeat the problem back in their words, offer a smaller first step. Caption carries the commission-based / never pay / no income promises lines.",
+   "date": "2027-01-01",
+   "slot": "09:40 HST",
+   "folder": "reels/2027-01-01-kai-too-expensive",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   },
   {
    "id": "one-change",
