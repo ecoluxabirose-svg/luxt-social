@@ -221,10 +221,14 @@
   },
   {
    "id": "one-change",
-   "status": "todo",
+   "status": "scheduled",
    "track": "E",
    "keyword": "BUILD",
-   "angle": "AI keeps breaking your page? Fixes: ask for one change at a time, say what to keep the same, save a copy before every change."
+   "angle": "AI keeps breaking your page? Fixes: ask for one change at a time, say what to keep the same, save a copy before every change.",
+   "date": "2027-01-02",
+   "slot": "09:40 HST",
+   "folder": "reels/2027-01-02-kai-one-change",
+   "approval": "Waiting for Ty's yes (START HERE rule, 19 Dec: nothing is posted without his yes)"
   }
  ]
 }

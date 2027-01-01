@@ -1,0 +1,14 @@
+{
+ "title": "One Change v5",
+ "keyword": "BUILD",
+ "cta": {"key": "BUILD", "kicker": "LUXT · Free lesson", "gauge": "STEADY", "title": "Free Build<br>with AI lesson", "gaugeWord": "right"},
+ "beats": [
+  {"id":"hook",    "text":"AI keeps breaking your page?", "prop":"redo", "pose":"point", "accent":"breaking"},
+  {"id":"problem", "text":"You ask for one fix, and it rewrites everything.", "prop":"redo", "pose":"shock", "accent":"everything"},
+  {"id":"fix",     "text":"Builders do three things, brah.", "prop":"whip", "pose":"shaka", "accent":"three"},
+  {"id":"fix1",    "text":"Fix one: ask for one change at a time.", "prop":"onechg", "pose":"build", "accent":"change"},
+  {"id":"fix2",    "text":"Fix two: say what stays the same.", "prop":"keepsame", "pose":"build", "accent":"same"},
+  {"id":"fix3",    "text":"Fix three: save a copy before every change.", "prop":"savecopy", "pose":"build", "accent":"copy"},
+  {"id":"cta",     "text":"Want to build it right? Comment BUILD for the free Build with AI lesson.", "prop":"report", "pose":"shaka", "accent":"BUILD"}
+ ]
+}
